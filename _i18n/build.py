@@ -135,11 +135,16 @@ def page_url(lang, name):
 def rel_href(cur, target, name):
     return ("" if cur == "en" else "../") + LANGS[target]["folder"] + name
 
+FLAG = {"en":"gb","ar":"ae","hi":"in","fr":"fr","es":"es","ru":"ru","zh":"cn","tl":"ph","id":"id","ur":"pk","ne":"np","si":"lk","th":"th","lg":"ug"}
+
+def flag_img(cur, code):
+    return '<img class="lf" src="%sassets/flags/%s.svg" alt="" width="20" height="14">' % ("" if cur == "en" else "../", FLAG[code])
+
 def menu_html(cur, name):
-    links = "".join('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (rel_href(cur, t, name), LANGS[t]["tag"], LANGS[t]["tag"],
-                    ' aria-current="true"' if t == cur else "", LANGS[t]["name"]) for t in LANGS)
+    links = "".join('<a href="%s" hreflang="%s" lang="%s"%s>%s<span>%s</span></a>' % (rel_href(cur, t, name), LANGS[t]["tag"], LANGS[t]["tag"],
+                    ' aria-current="true"' if t == cur else "", flag_img(cur, t), LANGS[t]["name"]) for t in LANGS)
     return ('<details class="lang-menu"><summary aria-label="Language">%s<span lang="%s">%s</span></summary>'
-            '<div class="lang-list">%s</div></details>') % (GLOBE_SVG, LANGS[cur]["tag"], LANGS[cur]["name"], links)
+            '<div class="lang-list">%s</div></details>') % (flag_img(cur, cur), LANGS[cur]["tag"], LANGS[cur]["name"], links)
 
 def head_links(cur, name):
     alts = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (LANGS[l]["tag"], page_url(l, name)) for l in LANGS)
@@ -156,13 +161,15 @@ MENU_CSS = """.nav details.lang-menu { position: relative; border: 0; padding: 0
 .lang-menu summary::after, .lang-menu[open] summary::after { content: ""; flex: none; width: 6px; height: 6px; border-inline-end: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-inline-start: 2px; color: inherit; font-size: 0; }
 .lang-menu summary:hover, .lang-menu[open] summary { border-color: var(--lav); }
 .lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 30; display: grid; grid-template-columns: repeat(2, max-content); gap: 2px 4px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 30px rgba(40,30,100,.14); }
-.nav .lang-list a { padding: 9px 12px; border-bottom: 0; border-radius: 9px; white-space: nowrap; }
+.nav .lang-list a { padding: 9px 12px; border-bottom: 0; border-radius: 9px; white-space: nowrap; display: flex; align-items: center; gap: 9px; }
+.lang-menu .lf { width: 20px; height: 14px; object-fit: cover; border-radius: 2px; flex: none; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
 .nav .lang-list a:hover, .nav .lang-list a[aria-current="true"] { background: var(--lav-soft); }
 """
 MENU_CSS_MOBILE = """  .lang-menu summary { display: flex; border: 0; border-radius: 10px; padding: 12px 14px; font-size: inherit; }
   .lang-menu summary::after { margin-inline-start: auto; }
   .lang-list { position: static; grid-template-columns: 1fr 1fr; box-shadow: none; border: 0; background: transparent; padding: 0; padding-inline: 14px 0; }
-  .nav .lang-list a { padding: 12px 14px; }
+  .lang-list { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .nav .lang-list a { padding: 12px 10px; gap: 8px; min-width: 0; white-space: normal; }
 """
 MENU_JS = '<script>document.addEventListener("click",function(e){document.querySelectorAll(".lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});</script>'
 
