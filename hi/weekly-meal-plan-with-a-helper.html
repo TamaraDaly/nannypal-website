@@ -10,7 +10,27 @@
 <link href="https://getnannypal.app/ar/weekly-meal-plan-with-a-helper.html" hreflang="ar" rel="alternate"/>
 <link href="https://getnannypal.app/hi/weekly-meal-plan-with-a-helper.html" hreflang="hi" rel="alternate"/>
 <link href="https://getnannypal.app/fr/weekly-meal-plan-with-a-helper.html" hreflang="fr" rel="alternate"/>
+<link href="https://getnannypal.app/es/weekly-meal-plan-with-a-helper.html" hreflang="es" rel="alternate"/>
+<link href="https://getnannypal.app/ru/weekly-meal-plan-with-a-helper.html" hreflang="ru" rel="alternate"/>
+<link href="https://getnannypal.app/zh/weekly-meal-plan-with-a-helper.html" hreflang="zh-CN" rel="alternate"/>
+<link href="https://getnannypal.app/tl/weekly-meal-plan-with-a-helper.html" hreflang="tl" rel="alternate"/>
+<link href="https://getnannypal.app/id/weekly-meal-plan-with-a-helper.html" hreflang="id" rel="alternate"/>
+<link href="https://getnannypal.app/ur/weekly-meal-plan-with-a-helper.html" hreflang="ur" rel="alternate"/>
+<link href="https://getnannypal.app/ne/weekly-meal-plan-with-a-helper.html" hreflang="ne" rel="alternate"/>
+<link href="https://getnannypal.app/si/weekly-meal-plan-with-a-helper.html" hreflang="si" rel="alternate"/>
+<link href="https://getnannypal.app/th/weekly-meal-plan-with-a-helper.html" hreflang="th" rel="alternate"/>
+<link href="https://getnannypal.app/lg/weekly-meal-plan-with-a-helper.html" hreflang="lg" rel="alternate"/>
 <link href="https://getnannypal.app/weekly-meal-plan-with-a-helper.html" hreflang="x-default" rel="alternate"/>
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27,6 +47,26 @@
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="ar_AR" property="og:locale:alternate"/>
 <meta content="fr_FR" property="og:locale:alternate"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="ru_RU" property="og:locale:alternate"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="tl_PH" property="og:locale:alternate"/>
+<meta content="id_ID" property="og:locale:alternate"/>
+<meta content="ur_PK" property="og:locale:alternate"/>
+<meta content="ne_NP" property="og:locale:alternate"/>
+<meta content="si_LK" property="og:locale:alternate"/>
+<meta content="th_TH" property="og:locale:alternate"/>
+<meta content="lg_UG" property="og:locale:alternate"/>
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +86,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "होम", "item": "https://getnannypal.app/hi/"}, {"@type": "ListItem", "position": 2, "name": "गाइड", "item": "https://getnannypal.app/hi/guides.html"}, {"@type": "ListItem", "position": 3, "name": "घरेलू हेल्पर के साथ पूरे हफ़्ते के खाने की योजना कैसे बनाएँ", "item": "https://getnannypal.app/hi/weekly-meal-plan-with-a-helper.html"}]}</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=Figtree:wght@400;500;600&amp;family=Noto+Sans+Arabic:wght@400;500&amp;family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=Figtree:wght@400;500;600&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 /* Layout: left-aligned editorial pages on a lavender-tinted ground. Lavender = parent, teal = helper, used the same way the app uses them. */
 :root {
@@ -121,7 +161,7 @@ footer .brand-logo { height: 34px; }
 .lang-menu summary::-webkit-details-marker { display: none; }
 .lang-menu summary::after, .lang-menu[open] summary::after { content: ""; flex: none; width: 6px; height: 6px; border-inline-end: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-inline-start: 2px; color: inherit; font-size: 0; }
 .lang-menu summary:hover, .lang-menu[open] summary { border-color: var(--lav); }
-.lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 30; min-width: 150px; display: flex; flex-direction: column; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 30px rgba(40,30,100,.14); }
+.lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 30; display: grid; grid-template-columns: repeat(2, max-content); gap: 2px 4px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 30px rgba(40,30,100,.14); }
 .nav .lang-list a { padding: 9px 12px; border-bottom: 0; border-radius: 9px; white-space: nowrap; }
 .nav .lang-list a:hover, .nav .lang-list a[aria-current="true"] { background: var(--lav-soft); }
 .nav .pill:hover { background: var(--lav-ink); color: var(--btn-ink); }
@@ -272,26 +312,25 @@ footer p { color: var(--muted); }
   .nav a { padding: 12px 14px; border-bottom: 0; border-radius: 10px; }
   .lang-menu summary { display: flex; border: 0; border-radius: 10px; padding: 12px 14px; font-size: inherit; }
   .lang-menu summary::after { margin-inline-start: auto; }
-  .lang-list { position: static; min-width: 0; box-shadow: none; border: 0; background: transparent; padding: 0; padding-inline: 14px 0; }
+  .lang-list { position: static; grid-template-columns: 1fr 1fr; box-shadow: none; border: 0; background: transparent; padding: 0; padding-inline: 14px 0; }
   .nav .lang-list a { padding: 12px 14px; }
   .nav a:hover, .nav a[aria-current="page"] { background: var(--lav-soft); }
   .nav .pill { margin-top: 6px; text-align: center; padding: 13px 16px; }
   .nav .pill:hover { background: var(--lav-ink); }
 }
 
-/* Hindi (Devanagari) */
+/* हिन्दी */
 html[lang="hi"] { --font-display: "Bricolage Grotesque", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mukta", system-ui, sans-serif; --font-body: "Figtree", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mukta", system-ui, sans-serif; }
 html[lang="hi"] body { line-height: 1.75; }
 html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3, html[lang="hi"] h4 { letter-spacing: 0; line-height: 1.35; }
 html[lang="hi"] .eyebrow, html[lang="hi"] .who-tag, html[lang="hi"] footer h4 { letter-spacing: 0; text-transform: none; }
-html[lang="hi"] .lead, html[lang="hi"] p.lead { line-height: 1.75; }
 </style>
 </head>
 <body id="top">
 <div class="site-bar"><header class="site-header wrap">
 <a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/logo-header-dark.svg"/><img alt="NannyPal" class="brand-logo" height="40" src="../assets/logo-header.svg" width="210"/></picture></a>
 <button aria-controls="site-nav" aria-expanded="false" aria-label="मेन्यू" class="nav-toggle" type="button"><span></span></button>
-<nav aria-label="मुख्य" class="nav" id="site-nav"><a href="index.html">होम</a><a aria-current="page" href="guides.html">गाइड</a><a href="faq.html">सवाल-जवाब</a><details class="lang-menu"><summary aria-label="भाषा"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"></path></svg><span lang="hi">हिन्दी</span></summary><div class="lang-list"><a href="../weekly-meal-plan-with-a-helper.html" hreflang="en" lang="en">English</a><a href="../ar/weekly-meal-plan-with-a-helper.html" hreflang="ar" lang="ar">العربية</a><a aria-current="true" href="../hi/weekly-meal-plan-with-a-helper.html" hreflang="hi" lang="hi">हिन्दी</a><a href="../fr/weekly-meal-plan-with-a-helper.html" hreflang="fr" lang="fr">Français</a></div></details><a class="pill" href="index.html#waitlist">वेटलिस्ट में जुड़ें</a></nav>
+<nav aria-label="मुख्य" class="nav" id="site-nav"><a href="index.html">होम</a><a aria-current="page" href="guides.html">गाइड</a><a href="faq.html">सवाल-जवाब</a><details class="lang-menu"><summary aria-label="भाषा"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"></path></svg><span lang="hi">हिन्दी</span></summary><div class="lang-list"><a href="../weekly-meal-plan-with-a-helper.html" hreflang="en" lang="en">English</a><a href="../ar/weekly-meal-plan-with-a-helper.html" hreflang="ar" lang="ar">العربية</a><a aria-current="true" href="../hi/weekly-meal-plan-with-a-helper.html" hreflang="hi" lang="hi">हिन्दी</a><a href="../fr/weekly-meal-plan-with-a-helper.html" hreflang="fr" lang="fr">Français</a><a href="../es/weekly-meal-plan-with-a-helper.html" hreflang="es" lang="es">Español</a><a href="../ru/weekly-meal-plan-with-a-helper.html" hreflang="ru" lang="ru">Русский</a><a href="../zh/weekly-meal-plan-with-a-helper.html" hreflang="zh-CN" lang="zh-CN">中文</a><a href="../tl/weekly-meal-plan-with-a-helper.html" hreflang="tl" lang="tl">Tagalog</a><a href="../id/weekly-meal-plan-with-a-helper.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ur/weekly-meal-plan-with-a-helper.html" hreflang="ur" lang="ur">اردو</a><a href="../ne/weekly-meal-plan-with-a-helper.html" hreflang="ne" lang="ne">नेपाली</a><a href="../si/weekly-meal-plan-with-a-helper.html" hreflang="si" lang="si">සිංහල</a><a href="../th/weekly-meal-plan-with-a-helper.html" hreflang="th" lang="th">ไทย</a><a href="../lg/weekly-meal-plan-with-a-helper.html" hreflang="lg" lang="lg">Luganda</a></div></details><a class="pill" href="index.html#waitlist">वेटलिस्ट में जुड़ें</a></nav>
 </header></div>
 <main class="wrap"><div class="narrow">
 <p class="crumbs"><a href="index.html">होम</a> / <a href="guides.html">गाइड</a></p>

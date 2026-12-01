@@ -111,10 +111,20 @@ GLOBE_SVG = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke
              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'
              '<path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg>')
 LANGS = {
- "en": {"name": "English",  "locale": "en_US", "dir": "ltr", "folder": ""},
- "ar": {"name": "العربية",  "locale": "ar_AR", "dir": "rtl", "folder": "ar/"},
- "hi": {"name": "हिन्दी",     "locale": "hi_IN", "dir": "ltr", "folder": "hi/"},
- "fr": {"name": "Français", "locale": "fr_FR", "dir": "ltr", "folder": "fr/"},
+ "en": {"name": "English",   "locale": "en_US", "dir": "ltr", "folder": "",    "tag": "en"},
+ "ar": {"name": "العربية",   "locale": "ar_AR", "dir": "rtl", "folder": "ar/", "tag": "ar"},
+ "hi": {"name": "हिन्दी",      "locale": "hi_IN", "dir": "ltr", "folder": "hi/", "tag": "hi"},
+ "fr": {"name": "Français",  "locale": "fr_FR", "dir": "ltr", "folder": "fr/", "tag": "fr"},
+ "es": {"name": "Español",   "locale": "es_ES", "dir": "ltr", "folder": "es/", "tag": "es"},
+ "ru": {"name": "Русский",   "locale": "ru_RU", "dir": "ltr", "folder": "ru/", "tag": "ru"},
+ "zh": {"name": "中文",       "locale": "zh_CN", "dir": "ltr", "folder": "zh/", "tag": "zh-CN"},
+ "tl": {"name": "Tagalog",   "locale": "tl_PH", "dir": "ltr", "folder": "tl/", "tag": "tl"},
+ "id": {"name": "Bahasa Indonesia", "locale": "id_ID", "dir": "ltr", "folder": "id/", "tag": "id"},
+ "ur": {"name": "اردو",      "locale": "ur_PK", "dir": "rtl", "folder": "ur/", "tag": "ur"},
+ "ne": {"name": "नेपाली",     "locale": "ne_NP", "dir": "ltr", "folder": "ne/", "tag": "ne"},
+ "si": {"name": "සිංහල",    "locale": "si_LK", "dir": "ltr", "folder": "si/", "tag": "si"},
+ "th": {"name": "ไทย",       "locale": "th_TH", "dir": "ltr", "folder": "th/", "tag": "th"},
+ "lg": {"name": "Luganda",   "locale": "lg_UG", "dir": "ltr", "folder": "lg/", "tag": "lg"},
 }
 TARGETS = [l for l in LANGS if l != "en"]
 
@@ -126,13 +136,13 @@ def rel_href(cur, target, name):
     return ("" if cur == "en" else "../") + LANGS[target]["folder"] + name
 
 def menu_html(cur, name):
-    links = "".join('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (rel_href(cur, t, name), t, t,
+    links = "".join('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (rel_href(cur, t, name), LANGS[t]["tag"], LANGS[t]["tag"],
                     ' aria-current="true"' if t == cur else "", LANGS[t]["name"]) for t in LANGS)
     return ('<details class="lang-menu"><summary aria-label="Language">%s<span lang="%s">%s</span></summary>'
-            '<div class="lang-list">%s</div></details>') % (GLOBE_SVG, cur, LANGS[cur]["name"], links)
+            '<div class="lang-list">%s</div></details>') % (GLOBE_SVG, LANGS[cur]["tag"], LANGS[cur]["name"], links)
 
 def head_links(cur, name):
-    alts = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (l, page_url(l, name)) for l in LANGS)
+    alts = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (LANGS[l]["tag"], page_url(l, name)) for l in LANGS)
     alts += '\n<link rel="alternate" hreflang="x-default" href="%s">' % page_url("en", name)
     return alts
 
@@ -145,13 +155,13 @@ MENU_CSS = """.nav details.lang-menu { position: relative; border: 0; padding: 0
 .lang-menu summary::-webkit-details-marker { display: none; }
 .lang-menu summary::after, .lang-menu[open] summary::after { content: ""; flex: none; width: 6px; height: 6px; border-inline-end: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-inline-start: 2px; color: inherit; font-size: 0; }
 .lang-menu summary:hover, .lang-menu[open] summary { border-color: var(--lav); }
-.lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 30; min-width: 150px; display: flex; flex-direction: column; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 30px rgba(40,30,100,.14); }
+.lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 30; display: grid; grid-template-columns: repeat(2, max-content); gap: 2px 4px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 30px rgba(40,30,100,.14); }
 .nav .lang-list a { padding: 9px 12px; border-bottom: 0; border-radius: 9px; white-space: nowrap; }
 .nav .lang-list a:hover, .nav .lang-list a[aria-current="true"] { background: var(--lav-soft); }
 """
 MENU_CSS_MOBILE = """  .lang-menu summary { display: flex; border: 0; border-radius: 10px; padding: 12px 14px; font-size: inherit; }
   .lang-menu summary::after { margin-inline-start: auto; }
-  .lang-list { position: static; min-width: 0; box-shadow: none; border: 0; background: transparent; padding: 0; padding-inline: 14px 0; }
+  .lang-list { position: static; grid-template-columns: 1fr 1fr; box-shadow: none; border: 0; background: transparent; padding: 0; padding-inline: 14px 0; }
   .nav .lang-list a { padding: 12px 14px; }
 """
 MENU_JS = '<script>document.addEventListener("click",function(e){document.querySelectorAll(".lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});</script>'
@@ -186,33 +196,36 @@ def prep():
         if s != o: open(p, "w", encoding="utf-8").write(s); print("updated", p)
 
 # ---------- build ----------
-ARABIC_CSS = """
-/* Arabic (right-to-left) */
-html[lang="ar"] { --font-display: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", system-ui, sans-serif; --font-body: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", system-ui, sans-serif; }
-html[lang="ar"] body { line-height: 1.85; }
-html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4, html[lang="ar"] .brand { letter-spacing: 0; line-height: 1.4; }
-html[lang="ar"] .eyebrow, html[lang="ar"] .who-tag, html[lang="ar"] footer h4 { letter-spacing: 0; text-transform: none; }
-html[lang="ar"] .step-text[dir="rtl"] { font-size: 1.15rem; }
-html[lang="ar"] .lead, html[lang="ar"] p.lead { line-height: 1.8; }
-"""
-HINDI_CSS = """
-/* Hindi (Devanagari) */
-html[lang="hi"] { --font-display: "Bricolage Grotesque", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mukta", system-ui, sans-serif; --font-body: "Figtree", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mukta", system-ui, sans-serif; }
-html[lang="hi"] body { line-height: 1.75; }
-html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3, html[lang="hi"] h4 { letter-spacing: 0; line-height: 1.35; }
-html[lang="hi"] .eyebrow, html[lang="hi"] .who-tag, html[lang="hi"] footer h4 { letter-spacing: 0; text-transform: none; }
-html[lang="hi"] .lead, html[lang="hi"] p.lead { line-height: 1.75; }
-"""
-FRENCH_CSS = """
-/* French: longer words, so allow hyphenation on narrow screens only */
-html[lang="fr"] body { overflow-wrap: break-word; }
-@media (max-width: 640px) { html[lang="fr"] p, html[lang="fr"] li { hyphens: auto; -webkit-hyphens: auto; } }
-"""
-LANG_CSS = {"ar": ARABIC_CSS, "hi": HINDI_CSS, "fr": FRENCH_CSS}
-FONT_SWAP = {  # extra Google Fonts families / weights per language
- "ar": ("Noto+Sans+Arabic:wght@400;500", "Noto+Sans+Arabic:wght@400;500;600;700"),
- "hi": ("Noto+Sans+Arabic:wght@400;500", "Noto+Sans+Arabic:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;600;700"),
-}
+def lang_css(code):
+    tag = LANGS[code]["tag"]; sel = 'html[lang="%s"]' % tag
+    stacks = {
+     "hi": '"Noto Sans Devanagari", "Kohinoor Devanagari", "Mukta"', "ne": '"Noto Sans Devanagari", "Kohinoor Devanagari", "Mukta"',
+     "si": '"Noto Sans Sinhala", "Sinhala Sangam MN", "Iskoola Pota"', "th": '"Noto Sans Thai", "Thonburi", "Tahoma"',
+     "zh": '"Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei"', "ru": '"Noto Sans"',
+    }
+    css = "\n/* %s */\n" % LANGS[code]["name"]
+    if code in ("ar", "ur"):
+        f = '"Noto Sans Arabic", "Segoe UI", "Geeza Pro", system-ui, sans-serif'
+        css += sel + " { --font-display: %s; --font-body: %s; }\n" % (f, f)
+        css += sel + " body { line-height: 1.85; }\n"
+        css += ", ".join(sel + " " + t for t in ("h1", "h2", "h3", "h4", ".brand")) + " { letter-spacing: 0; line-height: 1.4; }\n"
+        css += ", ".join(sel + " " + t for t in (".eyebrow", ".who-tag", "footer h4")) + " { letter-spacing: 0; text-transform: none; }\n"
+        css += sel + ' .step-text[dir="rtl"] { font-size: 1.15rem; }\n' + sel + " .lead, " + sel + " p.lead { line-height: 1.8; }\n"
+    elif code in stacks:
+        css += sel + ' { --font-display: "Bricolage Grotesque", %s, system-ui, sans-serif; --font-body: "Figtree", %s, system-ui, sans-serif; }\n' % (stacks[code], stacks[code])
+        if code != "ru":
+            lh = {"hi": 1.75, "ne": 1.75, "si": 1.8, "th": 1.8, "zh": 1.8}[code]
+            css += sel + " body { line-height: %s; }\n" % lh
+            css += ", ".join(sel + " " + t for t in ("h1", "h2", "h3", "h4")) + " { letter-spacing: 0; line-height: 1.35; }\n"
+            css += ", ".join(sel + " " + t for t in (".eyebrow", ".who-tag", "footer h4")) + " { letter-spacing: 0; text-transform: none; }\n"
+    else:
+        css += sel + " body { overflow-wrap: break-word; }\n"
+        css += "@media (max-width: 640px) { %s p, %s li { hyphens: auto; -webkit-hyphens: auto; } }\n" % (sel, sel)
+    return css
+
+FONT_EXTRA = {"ar": "", "ur": "", "hi": "&family=Noto+Sans+Devanagari:wght@400;500;600;700", "ne": "&family=Noto+Sans+Devanagari:wght@400;500;600;700",
+              "si": "&family=Noto+Sans+Sinhala:wght@400;500;600;700", "th": "&family=Noto+Sans+Thai:wght@400;500;600;700",
+              "zh": "&family=Noto+Sans+SC:wght@400;500;700", "ru": "&family=Noto+Sans:wght@400;500;600;700"}
 FORM_MSG = {
  "ar": {
   "Add a valid email address first.": "أدخل عنوان بريد إلكتروني صحيحاً أولاً.",
@@ -236,6 +249,23 @@ FORM_MSG = {
   "That didn't go through. Please try again in a moment.": "Ça n’a pas fonctionné. Réessayez dans un instant.",
  },
 }
+
+
+FORM_MSG.update({
+ "es": ["Escribe primero una dirección de correo válida.", "La lista de espera aún no está activada. Vuelve pronto.", "Enviando...", "Ya estás en la lista. Te escribiremos al lanzamiento.", "No se pudo enviar. Inténtalo de nuevo en un momento."],
+ "ru": ["Сначала введите действительный адрес эл. почты.", "Список ожидания ещё не открыт. Загляните позже.", "Отправляем...", "Вы в списке. Мы напишем вам при запуске.", "Не получилось. Попробуйте ещё раз через минуту."],
+ "zh": ["请先输入有效的电子邮件地址。", "候补名单尚未开放，请稍后再来。", "发送中...", "你已加入名单，上线时我们会发邮件通知你。", "没有成功，请稍后再试。"],
+ "tl": ["Maglagay muna ng wastong email address.", "Hindi pa bukas ang waitlist. Balik ka ulit sa lalong madaling panahon.", "Ipinapadala...", "Nasa listahan ka na. Mag-eemail kami sa iyo sa paglulunsad.", "Hindi natuloy. Pakisubukang muli sa ilang sandali."],
+ "id": ["Masukkan alamat email yang valid terlebih dahulu.", "Daftar tunggu belum dibuka. Silakan cek lagi nanti.", "Mengirim...", "Kamu sudah masuk daftar. Kami akan mengirim email saat peluncuran.", "Gagal terkirim. Silakan coba lagi sebentar lagi."],
+ "ur": ["پہلے درست ای میل ایڈریس درج کریں۔", "ویٹ لسٹ ابھی شروع نہیں ہوئی۔ کچھ دیر بعد دوبارہ دیکھیں۔", "بھیجا جا رہا ہے...", "آپ فہرست میں شامل ہو گئے ہیں۔ لانچ پر ہم آپ کو ای میل کریں گے۔", "یہ مکمل نہیں ہو سکا۔ براہِ کرم کچھ دیر بعد دوبارہ کوشش کریں۔"],
+ "ne": ["पहिले मान्य इमेल ठेगाना हाल्नुहोस्।", "प्रतीक्षा सूची अझै सुरु भएको छैन। केही समयपछि फेरि हेर्नुहोस्।", "पठाइँदै छ...", "तपाईं सूचीमा हुनुहुन्छ। सुरु हुँदा हामी तपाईंलाई इमेल गर्नेछौं।", "यो हुन सकेन। कृपया केही बेरपछि फेरि प्रयास गर्नुहोस्।"],
+ "si": ["මුලින් වලංගු ඊමේල් ලිපිනයක් ඇතුළත් කරන්න.", "පොරොත්තු ලැයිස්තුව තවම ආරම්භ කර නැත. ටික වේලාවකින් නැවත බලන්න.", "යවමින්...", "ඔබ ලැයිස්තුවේ සිටී. දියත් කරන විට අපි ඔබට ඊමේල් කරන්නෙමු.", "මෙය සිදු නොවීය. කරුණාකර මද වේලාවකින් නැවත උත්සාහ කරන්න."],
+ "th": ["กรุณากรอกอีเมลที่ถูกต้องก่อน", "รายชื่อรอยังไม่เปิด โปรดกลับมาดูใหม่เร็ว ๆ นี้", "กำลังส่ง...", "คุณอยู่ในรายชื่อแล้ว เราจะส่งอีเมลหาคุณตอนเปิดตัว", "ไม่สำเร็จ โปรดลองอีกครั้งในอีกสักครู่"],
+ "lg": ["Sooka okuyingiza endagiriro ya email entuufu.", "Olukalala lw’okulinda terunnaggulwawo. Ddamu oyite mu kaseera katono.", "Kiweerezebwa...", "Oli ku lukalala. Tujja kukuweereza email nga tutandise.", "Tekikoze. Gezaako nate mu kaseera katono."],
+})
+_EN_MSG = list(FORM_MSG["ar"].keys())
+for _k, _v in list(FORM_MSG.items()):
+    if isinstance(_v, list): FORM_MSG[_k] = dict(zip(_EN_MSG, _v))
 
 def set_inner(el, html):
     el.clear()
@@ -275,17 +305,17 @@ def build_lang(lang):
                             nm = v[len(BASE):] or "index.html"
                             if nm in PAGES: o[k] = page_url(lang, nm)
                         else: walk(v, k)
-                    if o.get("inLanguage") == "en": o["inLanguage"] = lang
+                    if o.get("inLanguage") == "en": o["inLanguage"] = cfg["tag"]
                 elif isinstance(o, list):
                     for x in o: walk(x, key)
             tmp = []; ld_strings(d, tmp)
             for t in tmp:
                 if norm(t) not in tr: missing.setdefault(p, []).append(t)
             walk(d)
-            if d.get("@type") == "FAQPage": d["inLanguage"] = lang
+            if d.get("@type") == "FAQPage": d["inLanguage"] = cfg["tag"]
             s.string = json.dumps(d, ensure_ascii=False)
         # document language and direction
-        html = soup.html; html["lang"] = lang; html["dir"] = cfg["dir"]
+        html = soup.html; html["lang"] = cfg["tag"]; html["dir"] = cfg["dir"]
         # head: canonical, hreflang, og
         can = soup.find("link", rel="canonical"); can["href"] = page_url(lang, p)
         for l in soup.find_all("link", rel="alternate", hreflang=True): l.decompose()
@@ -294,12 +324,10 @@ def build_lang(lang):
         for m in soup.find_all("meta", property="og:url"): m["content"] = page_url(lang, p)
         og = soup.find("meta", property="og:site_name")
         og.insert_after(BeautifulSoup(head_og(lang), "html.parser"))
-        # fonts
-        if lang in FONT_SWAP:
-            a, b = FONT_SWAP[lang]
-            for l in soup.find_all("link", href=re.compile("fonts.googleapis.com/css2")):
-                l["href"] = l["href"].replace(a, b)
-        st = soup.find("style"); st.string = st.string + LANG_CSS[lang]
+        # fonts: heavier Arabic weights, plus the script font for this language
+        for l in soup.find_all("link", href=re.compile("fonts.googleapis.com/css2")):
+            l["href"] = l["href"].replace("Noto+Sans+Arabic:wght@400;500", "Noto+Sans+Arabic:wght@400;500;600;700" + FONT_EXTRA.get(lang, ""))
+        st = soup.find("style"); st.string = st.string + lang_css(lang)
         # relative links: pages stay relative (same folder), everything else lives one level up
         def fix(v):
             if not v or re.match(r"^(https?:|mailto:|tel:|#|data:|/)", v): return v
