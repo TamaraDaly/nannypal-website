@@ -464,5 +464,6 @@ h.querySelectorAll(".nav a").forEach(function(a){a.addEventListener("click",func
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){h.classList.remove("open");b.setAttribute("aria-expanded","false");}});})();
 </script>
 <script>(function(){var b=document.querySelector(".site-bar");if(!b)return;function f(){b.classList.toggle("is-stuck",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
+<script>document.addEventListener("click",function(e){document.querySelectorAll(".lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll(".lang-menu[open]").forEach(function(d){d.removeAttribute("open");});});</script>
 </body>
 </html>

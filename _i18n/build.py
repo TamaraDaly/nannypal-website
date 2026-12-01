@@ -171,7 +171,7 @@ MENU_CSS_MOBILE = """  .lang-menu summary { display: flex; border: 0; border-rad
   .lang-list { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
   .nav .lang-list a { padding: 12px 10px; gap: 8px; min-width: 0; white-space: normal; }
 """
-MENU_JS = '<script>document.addEventListener("click",function(e){document.querySelectorAll(".lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});</script>'
+MENU_JS = '<script>document.addEventListener("click",function(e){document.querySelectorAll(".lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll(".lang-menu[open]").forEach(function(d){d.removeAttribute("open");});});</script>'
 
 def prep():
     """English pages: swap the old one-link switch for the language menu, refresh hreflang and og:locale tags. Idempotent."""
@@ -181,7 +181,7 @@ def prep():
         s = re.sub(r"\.nav a\.lang-switch \{[^\n]*\}\n\.nav a\.lang-switch:hover \{[^\n]*\}\n", "", s)
         s = re.sub(r"  \.nav a\.lang-switch \{[^\n]*\}\n", "", s)
         s = re.sub(r"(?:\.nav details\.lang-menu|\.lang-menu) \{.*?\.nav \.lang-list a:hover[^\n]*\n", "", s, count=1, flags=re.S)
-        s = re.sub(r"  \.lang-menu summary \{ display: flex[^\n]*\n  \.lang-menu summary::after[^\n]*\n  \.lang-list \{[^\n]*\n  \.nav \.lang-list a \{[^\n]*\n", "", s, count=1)
+        s = re.sub(r"^  (?:\.lang-menu summary \{ display: flex|\.lang-menu summary::after \{ margin|\.lang-list \{|\.nav \.lang-list a \{)[^\n]*\n", "", s, flags=re.M)
         s = s.replace(".nav .pill:hover {", MENU_CSS + ".nav .pill:hover {", 1)
         m = "  .nav a:hover, .nav a[aria-current=\"page\"] { background: var(--lav-soft); }\n"
         assert m in s, p
@@ -198,8 +198,8 @@ def prep():
         s = s.replace(c, c + head_links("en", p), 1)
         m = '<meta property="og:site_name" content="NannyPal">'; assert m in s, p
         s = s.replace(m, m + head_og("en"), 1)
-        if "lang-menu[open]" not in s:
-            s = s.replace("</body>", MENU_JS + "\n</body>", 1)
+        s = re.sub(r'<script>document\.addEventListener\("click",function\(e\)\{document\.querySelectorAll\("\.lang-menu\[open\]"\).*?</script>\n?', "", s, flags=re.S)
+        s = s.replace("</body>", MENU_JS + "\n</body>", 1)
         if s != o: open(p, "w", encoding="utf-8").write(s); print("updated", p)
 
 # ---------- build ----------
