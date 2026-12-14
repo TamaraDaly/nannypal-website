@@ -117,5 +117,16 @@
  "The recipe as it is. Nothing to change.": "Ang recipe ay gaya ng dati. Walang babaguhin.",
  "<em>Example. Final app wording may differ.</em>": "<em>Halimbawa. Maaaring iba ang huling wording sa app.</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "Isinusulat muna ang mga recipe sa simpleng salita, saka ipinapakita sa wika ng katulong ninyo.",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Igisa ang tinadtad na sibuyas hanggang maging transparent, saka i-deglaze.</span><br/>Lutuin ang sibuyas sa mantika nang 5 minuto. Dagdagan ng kaunting sabaw."
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Igisa ang tinadtad na sibuyas hanggang maging transparent, saka i-deglaze.</span><br/>Lutuin ang sibuyas sa mantika nang 5 minuto. Dagdagan ng kaunting sabaw.",
+ "Be first to know": "Maging unang makaalam",
+ "Dinner, sorted for everyone at the table.": "Ayos na ang hapunan para sa lahat sa mesa.",
+ "Leave your email and we'll send one message when NannyPal launches.": "Iwan ang email mo at magpapadala kami ng isang mensahe sa paglulunsad ng NannyPal.",
+ "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "Magkasamang tumitingin sa telepono ang isang ina at ang katulong ng pamilya sa maliwanag na kusina, habang nakaupo ang sanggol sa high chair at karga ng ama ang isang toddler",
+ "A smiling baby in a high chair holding a soft finger of carrot": "Nakangiting sanggol sa high chair na may hawak na malambot na piraso ng carrot",
+ "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "Kumakain ang isang toddler ng maliliit at malalambot na piraso sa mababang mesa, katabi ang katulong ng pamilya",
+ "A family and their helper sharing dinner around the table": "Magkasalo sa hapunan ang isang pamilya at ang kanilang katulong sa mesa",
+ "A mother resting on the sofa with her sleeping baby, looking at her phone": "Nagpapahinga ang isang ina sa sofa kasama ang natutulog niyang sanggol habang nakatingin sa telepono",
+ "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "Nagluluto ang katulong na may hawak na telepono, at may tatlong maliit na mangkok ng purée, pagkaing hawak-kamay at maliliit na piraso sa counter",
+ "The helper shopping for vegetables in a supermarket with a phone and a basket": "Namimili ng gulay ang katulong sa supermarket na may telepono at basket",
+ "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "Magkakasamang nakangiti sa kusina ang isang ama, ina, ang kanilang katulong, isang sanggol at isang toddler"
 }

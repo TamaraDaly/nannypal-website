@@ -117,5 +117,16 @@
  "The recipe as it is. Nothing to change.": "रेसिपी जस्ताको तस्तै। केही बदल्नु पर्दैन।",
  "<em>Example. Final app wording may differ.</em>": "<em>उदाहरण। एपमा अन्तिम शब्द फरक हुन सक्छ।</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "रेसिपीहरू पहिले सरल शब्दमा फेरि लेखिन्छन्, त्यसपछि तपाईंको सहयोगीको भाषामा देखाइन्छ।",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">टुक्रा पारेको प्याजलाई पारदर्शी नभएसम्म भुट्नुहोस्, त्यसपछि स्टक हालेर खुर्कनुहोस्।</span><br/>प्याजलाई तेलमा ५ मिनेट पकाउनुहोस्। अलिकति स्टक हाल्नुहोस्।"
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">टुक्रा पारेको प्याजलाई पारदर्शी नभएसम्म भुट्नुहोस्, त्यसपछि स्टक हालेर खुर्कनुहोस्।</span><br/>प्याजलाई तेलमा ५ मिनेट पकाउनुहोस्। अलिकति स्टक हाल्नुहोस्।",
+ "Be first to know": "सबैभन्दा पहिले थाहा पाउनेमा रहनुहोस्",
+ "Dinner, sorted for everyone at the table.": "खानाको टेबलमा सबैका लागि बेलुकाको खाना तयार।",
+ "Leave your email and we'll send one message when NannyPal launches.": "आफ्नो इमेल छोड्नुहोस्, NannyPal सुरु हुँदा हामी एउटा मात्र सन्देश पठाउँछौं।",
+ "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "उज्यालो भान्सामा आमा र घरको सहयोगीले सँगै फोन हेर्दै छन्, शिशु हाई चेयरमा बसेको छ र बुबाले सानो बच्चालाई समातेका छन्",
+ "A smiling baby in a high chair holding a soft finger of carrot": "हाई चेयरमा मुस्कुराइरहेको शिशुले गाजरको नरम टुक्रा समातेको",
+ "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "सानो बच्चा होचो टेबलमा नरम साना टुक्रा खाँदै छ, छेउमा घरको सहयोगी बसेका छन्",
+ "A family and their helper sharing dinner around the table": "एउटा परिवार र उनीहरूको सहयोगी टेबलमा सँगै बेलुकाको खाना खाँदै",
+ "A mother resting on the sofa with her sleeping baby, looking at her phone": "आमा सोफामा सुतिरहेको शिशुसँग आराम गर्दै फोन हेर्दै छिन्",
+ "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "सहयोगी हातमा फोन लिएर खाना पकाउँदै छन्, काउन्टरमा प्युरी, हातले समात्ने टुक्रा र साना टुक्राका तीन सानो कचौरा छन्",
+ "The helper shopping for vegetables in a supermarket with a phone and a basket": "सहयोगी फोन र टोकरी लिएर सुपरमार्केटमा तरकारी किन्दै छन्",
+ "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "बुबा, आमा, उनीहरूका सहयोगी, एउटा शिशु र एउटा सानो बच्चा भान्सामा सँगै मुस्कुराउँदै छन्"
 }

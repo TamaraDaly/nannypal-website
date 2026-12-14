@@ -239,6 +239,22 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 .mini-ex { font-size: 0.95rem; }
 @media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
+
+.ph-img { display: block; width: 100%; object-fit: cover; border-radius: 24px; box-shadow: 0 18px 40px rgba(122,75,30,.18); }
+.age-card .ph-img { border-radius: 16px; box-shadow: none; height: 200px; aspect-ratio: auto !important; }
+.steps2 li .ph-img { border-radius: 20px; box-shadow: none; margin-bottom: 10px; }
+.band .ph-img { border-radius: 0; box-shadow: none; height: 100%; aspect-ratio: auto !important; min-height: 320px; }
+
+.hero2 { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 48px; align-items: center; padding-block: 32px 72px; }
+.hero2 .stack { position: relative; }
+.hero2 .stack .phones { position: absolute; right: -14px; bottom: -34px; width: 38%; filter: drop-shadow(0 18px 24px rgba(60,45,130,.25)); }
+.hero2 .stack .phones img { width: 100%; height: auto; display: block; }
+.hero2 p.lead { font-size: 1.2rem; color: var(--muted); margin-top: 20px; max-width: 34em; }
+.hero2 h1 span.t { color: var(--teal); }
+.band { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 0; border-radius: 28px; overflow: hidden; background: var(--lav-soft); }
+.band .txt { padding: 40px; display: grid; gap: 14px; align-content: center; }
+.band .txt p { color: var(--muted); }
+@media (max-width: 900px) { .hero2, .band { grid-template-columns: minmax(0,1fr); } .hero2 .stack .phones { right: 0; } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -366,8 +382,7 @@ html[lang="id"] body { overflow-wrap: break-word; }
 <nav aria-label="Utama" class="nav" id="site-nav"><a aria-current="page" href="index.html">Beranda</a><a href="guides.html">Panduan</a><a href="faq.html">FAQ</a><details class="lang-menu"><summary aria-label="Bahasa"><img alt="" class="lf" height="14" src="../assets/flags/id.svg" width="20"/><span lang="id">Bahasa Indonesia</span></summary><div class="lang-list"><a href="../index.html" hreflang="en" lang="en"><img alt="" class="lf" height="14" src="../assets/flags/gb.svg" width="20"/><span>English</span></a><a href="../ar/index.html" hreflang="ar" lang="ar"><img alt="" class="lf" height="14" src="../assets/flags/ae.svg" width="20"/><span>العربية</span></a><a href="../hi/index.html" hreflang="hi" lang="hi"><img alt="" class="lf" height="14" src="../assets/flags/in.svg" width="20"/><span>हिन्दी</span></a><a href="../fr/index.html" hreflang="fr" lang="fr"><img alt="" class="lf" height="14" src="../assets/flags/fr.svg" width="20"/><span>Français</span></a><a href="../es/index.html" hreflang="es" lang="es"><img alt="" class="lf" height="14" src="../assets/flags/es.svg" width="20"/><span>Español</span></a><a href="../ru/index.html" hreflang="ru" lang="ru"><img alt="" class="lf" height="14" src="../assets/flags/ru.svg" width="20"/><span>Русский</span></a><a href="../zh/index.html" hreflang="zh-CN" lang="zh-CN"><img alt="" class="lf" height="14" src="../assets/flags/cn.svg" width="20"/><span>中文</span></a><a href="../tl/index.html" hreflang="tl" lang="tl"><img alt="" class="lf" height="14" src="../assets/flags/ph.svg" width="20"/><span>Tagalog</span></a><a aria-current="true" href="../id/index.html" hreflang="id" lang="id"><img alt="" class="lf" height="14" src="../assets/flags/id.svg" width="20"/><span>Bahasa Indonesia</span></a><a href="../ur/index.html" hreflang="ur" lang="ur"><img alt="" class="lf" height="14" src="../assets/flags/pk.svg" width="20"/><span>اردو</span></a><a href="../ne/index.html" hreflang="ne" lang="ne"><img alt="" class="lf" height="14" src="../assets/flags/np.svg" width="20"/><span>नेपाली</span></a><a href="../si/index.html" hreflang="si" lang="si"><img alt="" class="lf" height="14" src="../assets/flags/lk.svg" width="20"/><span>සිංහල</span></a><a href="../th/index.html" hreflang="th" lang="th"><img alt="" class="lf" height="14" src="../assets/flags/th.svg" width="20"/><span>ไทย</span></a><a href="../lg/index.html" hreflang="lg" lang="lg"><img alt="" class="lf" height="14" src="../assets/flags/ug.svg" width="20"/><span>Luganda</span></a></div></details><a class="pill" href="index.html#waitlist">Gabung daftar tunggu</a></nav>
 </header></div>
 <main>
-<div class="wrap hero">
-<div>
+<div class="wrap hero2"><div>
 <p class="eyebrow">Perencana menu untuk bayi, anak, dan seluruh rumah tangga</p>
 <h1 style="margin-top:14px">Rencana Anda, dalam <span class="t">bahasa</span> mereka.</h1>
 <p class="lead">NannyPal adalah perencana makanan untuk keluarga yang memiliki asisten rumah tangga. Pilih resep apa saja, dan aplikasi menyesuaikannya untuk bayi, balita, dan orang dewasa, supaya asisten Anda tahu persis cara menyiapkannya dengan aman. Langkah-langkahnya datang dengan kata-kata sederhana dan dalam bahasa asisten Anda, dan daftar belanja tersusun sendiri.</p>
@@ -378,9 +393,8 @@ html[lang="id"] body { overflow-wrap: break-word; }
 </form>
 <p class="form-note" data-default="No spam. One email at launch." id="form-note">Tanpa spam. Hanya satu email saat peluncuran.</p>
 </div>
-<div class="hero-img">
-<picture><source srcset="../assets/hero-phones.webp" type="image/webp"/><img alt="Dua iPhone: rencana menu mingguan dengan foto resep, dan satu langkah resep ditampilkan dalam bahasa Inggris untuk orang tua dan dalam bahasa Indonesia untuk asisten" height="983" src="../assets/hero-phones.png" width="770"/></picture>
-<p class="caption"><em>Hanya ilustrasi. Tampilan layar aplikasi akhir bisa berbeda.</em></p>
+<div class="stack"><img alt="Seorang ibu dan asisten keluarga melihat ponsel bersama di dapur yang terang, sementara bayi duduk di kursi makan dan seorang ayah menggendong balita" class="ph-img i1" loading="lazy" src="../assets/photos/hero.webp" style="aspect-ratio:4 / 3.4;object-position:50% 40%"/>
+<div class="phones"><picture><source srcset="../assets/hero-phones.webp" type="image/webp"/><img alt="Dua iPhone: rencana menu mingguan dengan foto resep, dan satu langkah resep ditampilkan dalam bahasa Inggris untuk orang tua dan dalam bahasa Indonesia untuk asisten" height="983" src="../assets/hero-phones.png" width="770"/></picture></div>
 </div>
 </div>
 <section class="tint">
@@ -389,12 +403,12 @@ html[lang="id"] body { overflow-wrap: break-word; }
 <p>Pilih satu hidangan atau bawa resep Anda sendiri. NannyPal memilah hal-hal penting untuk tiap usia, sehingga asisten Anda tahu persis apa yang harus dilakukan untuk setiap orang di meja makan. Anda tidak perlu menjelaskan cara menyiapkan makanan untuk si kecil.</p></div>
 <div class="ex-head"><span class="ex-chip">Contoh</span><strong>Ayam cacciatore</strong><span class="ex-sub">Satu resep, tiga versi</span></div>
 <div class="age-grid ex">
-<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>Bayi</h3></div>
+<div class="age-card a1"><img alt="Bayi tersenyum di kursi makan memegang sepotong wortel yang lunak" class="ph-img i2" loading="lazy" src="../assets/photos/baby.webp" style="aspect-ratio:16 / 10;object-position:50% 30%"/><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>Bayi</h3></div>
 <div class="box"><span class="box-tag">Puree</span><p>Blender semuanya sampai benar-benar halus. Jika terlalu kental, tambahkan sedikit ASI, susu formula, atau air, satu sendok setiap kali. Biarkan dingin dan periksa suhunya sebelum disajikan.</p></div>
 <div class="box"><span class="box-tag">Baby-led weaning</span><p>Sajikan dada ayam dengan paprika merah dalam saus tomat.</p><ul class="fn"><li><b>Dada ayam:</b> potongan panjang yang besar dan lunak, atau satu potongan besar untuk dipegang. Daging sangat empuk, tidak pernah kering.</li><li><b>Paprika merah:</b> dimasak sampai lunak, lalu dipotong memanjang tipis seukuran panjang dan tebal jari orang dewasa.</li><li><b>Roti:</b> tanpa kulit, dihangatkan sampai lunak, dipotong selebar dua jari orang dewasa, untuk dicelup ke ayam cacciatore. Jangan sampai renyah. Di bawah 12 bulan, beri hanya sepotong kecil.</li></ul></div></div>
-<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>Balita</h3></div>
+<div class="age-card a2"><img alt="Seorang balita makan potongan kecil yang lunak di meja rendah, ditemani asisten keluarga di sampingnya" class="ph-img i3" loading="lazy" src="../assets/photos/toddler.webp" style="aspect-ratio:16 / 10;object-position:50% 45%"/><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>Balita</h3></div>
 <div class="box"><span class="box-tag">Balita</span><p>Sajikan dada ayam dengan paprika merah dalam saus tomat.</p><ul class="fn"><li><b>Dada ayam:</b> irisan tipis, suwiran, atau potongan kecil yang empuk.</li><li><b>Paprika merah:</b> dimasak sampai lunak, lalu dipotong kecil-kecil yang lunak sekitar 1 cm.</li><li><b>Roti:</b> dihangatkan sampai lunak, dipotong memanjang atau kotak kecil sekitar 2 cm, untuk dicelup ke ayam cacciatore.</li></ul></div></div>
-<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>Dewasa</h3></div>
+<div class="age-card a3"><img alt="Sebuah keluarga dan asistennya makan malam bersama di meja makan" class="ph-img i4" loading="lazy" src="../assets/photos/dinner.webp" style="aspect-ratio:16 / 10;object-position:50% 45%"/><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>Dewasa</h3></div>
 <div class="box"><span class="box-tag">Makan malam keluarga</span><p>Sajikan ayam cacciatore dengan roti hangat.</p><p class="adult-note">Resep apa adanya. Tidak ada yang perlu diubah.</p></div></div>
 </div>
 <p class="caption" style="margin-top:14px"><em>Contoh. Kata-kata di aplikasi akhir bisa berbeda.</em></p>
@@ -403,10 +417,10 @@ html[lang="id"] body { overflow-wrap: break-word; }
 <section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">Cara kerja</p><h2>Rencanakan sekali. Semua orang tahu menu makan malam.</h2></div>
-<ol class="steps">
-<li><h3>Anda merencanakan minggunya</h3><p>Pilih resep atau biarkan aplikasi menyarankan, atau tambahkan resep Anda sendiri. Alergen dilewati otomatis.</p></li>
-<li><h3>Aplikasi menyesuaikan setiap resep</h3><p>Versi untuk bayi, balita, dan orang dewasa, dengan kata-kata sederhana dan dalam bahasa asisten Anda.</p></li>
-<li><h3>Asisten Anda memasak dan berbelanja</h3><p>Mereka mengikuti langkah-langkahnya dan mencentang daftar belanja. Anda hanya perlu kembali jika ada yang berubah.</p></li>
+<ol class="steps steps2">
+<li><img alt="Seorang ibu beristirahat di sofa bersama bayinya yang tertidur sambil melihat ponsel" class="ph-img i5" loading="lazy" src="../assets/photos/plan.webp" style="aspect-ratio:4 / 3;object-position:50% 55%"/><h3>Anda merencanakan minggunya</h3><p>Pilih resep atau biarkan aplikasi menyarankan, atau tambahkan resep Anda sendiri. Alergen dilewati otomatis.</p></li>
+<li><img alt="Asisten memasak sambil memegang ponsel, dengan tiga mangkuk kecil puree, makanan jari, dan potongan kecil di meja dapur" class="ph-img i6" loading="lazy" src="../assets/photos/adapt.webp" style="aspect-ratio:4 / 3;object-position:50% 40%"/><h3>Aplikasi menyesuaikan setiap resep</h3><p>Versi untuk bayi, balita, dan orang dewasa, dengan kata-kata sederhana dan dalam bahasa asisten Anda.</p></li>
+<li><img alt="Asisten berbelanja sayur di supermarket dengan ponsel dan keranjang" class="ph-img i7" loading="lazy" src="../assets/photos/shop.webp" style="aspect-ratio:4 / 3;object-position:50% 30%"/><h3>Asisten Anda memasak dan berbelanja</h3><p>Mereka mengikuti langkah-langkahnya dan mencentang daftar belanja. Anda hanya perlu kembali jika ada yang berubah.</p></li>
 </ol>
 </div>
 </section>
@@ -459,6 +473,7 @@ html[lang="id"] body { overflow-wrap: break-word; }
 <li>Pembuat aslinya dicantumkan dan ditautkan, hanya untuk rumah tangga Anda</li></ul></div>
 </div>
 </section>
+<section><div class="wrap"><div class="band"><img alt="Seorang ayah, ibu, asisten mereka, bayi, dan balita tersenyum bersama di dapur" class="ph-img i8" loading="lazy" src="../assets/photos/closing.webp" style="aspect-ratio:4 / 3;object-position:50% 50%"/><div class="txt"><p class="eyebrow">Jadi yang pertama tahu</p><h2>Makan malam beres untuk semua orang di meja.</h2><p>Tinggalkan email Anda dan kami akan mengirim satu pesan saat NannyPal diluncurkan.</p><a class="btn" href="#waitlist" style="justify-self:start">Gabung daftar tunggu</a></div></div></div></section>
 <section id="plans">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">Paket</p><h2>Coba semuanya gratis selama 3 hari</h2>

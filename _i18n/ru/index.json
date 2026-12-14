@@ -117,5 +117,16 @@
  "The recipe as it is. Nothing to change.": "Рецепт как есть. Ничего менять не нужно.",
  "<em>Example. Final app wording may differ.</em>": "<em>Пример. Итоговый текст в приложении может отличаться.</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "Рецепты сначала переписываются простыми словами, а затем показываются на языке вашего помощника.",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Спассеруйте нарезанный кубиками лук до прозрачности, затем деглазируйте.</span><br/>Обжаривайте лук в масле 5 минут. Добавьте немного бульона."
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Спассеруйте нарезанный кубиками лук до прозрачности, затем деглазируйте.</span><br/>Обжаривайте лук в масле 5 минут. Добавьте немного бульона.",
+ "Be first to know": "Узнайте о запуске первыми",
+ "Dinner, sorted for everyone at the table.": "Ужин решён для всех за столом.",
+ "Leave your email and we'll send one message when NannyPal launches.": "Оставьте свою почту, и мы отправим одно письмо, когда NannyPal запустится.",
+ "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "Мама и помощник семьи вместе смотрят в телефон на светлой кухне, пока малыш сидит в стульчике для кормления, а папа держит ребёнка постарше",
+ "A smiling baby in a high chair holding a soft finger of carrot": "Улыбающийся малыш в стульчике держит мягкую морковную палочку",
+ "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "Ребёнок постарше ест маленькие мягкие кусочки за низким столиком, рядом сидит помощник семьи",
+ "A family and their helper sharing dinner around the table": "Семья и их помощник вместе ужинают за столом",
+ "A mother resting on the sofa with her sleeping baby, looking at her phone": "Мама отдыхает на диване со спящим малышом и смотрит в телефон",
+ "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "Помощник готовит с телефоном в руке, на столешнице три маленькие миски: пюре, палочки и мелкие кусочки",
+ "The helper shopping for vegetables in a supermarket with a phone and a basket": "Помощник покупает овощи в супермаркете с телефоном и корзиной",
+ "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "Папа, мама, их помощник, малыш и ребёнок постарше улыбаются вместе на кухне"
 }

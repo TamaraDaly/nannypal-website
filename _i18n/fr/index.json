@@ -117,5 +117,16 @@
  "The recipe as it is. Nothing to change.": "La recette telle quelle. Rien à changer.",
  "<em>Example. Final app wording may differ.</em>": "<em>Exemple. Le texte final de l'appli peut différer.</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "Les recettes sont d'abord réécrites en mots simples, puis affichées dans la langue de votre aide.",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Faites suer l'oignon coupé en dés jusqu'à ce qu'il soit translucide, puis déglacez.</span><br/>Faites cuire l'oignon dans l'huile pendant 5 minutes. Ajoutez un peu de bouillon."
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Faites suer l'oignon coupé en dés jusqu'à ce qu'il soit translucide, puis déglacez.</span><br/>Faites cuire l'oignon dans l'huile pendant 5 minutes. Ajoutez un peu de bouillon.",
+ "Be first to know": "Soyez la première personne informée",
+ "Dinner, sorted for everyone at the table.": "Le dîner réglé pour toute la table.",
+ "Leave your email and we'll send one message when NannyPal launches.": "Laissez votre e-mail et nous vous enverrons un seul message au lancement de NannyPal.",
+ "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "Une mère et l'aide de la famille regardent un téléphone ensemble dans une cuisine lumineuse, pendant qu'un bébé est dans sa chaise haute et qu'un père porte un jeune enfant",
+ "A smiling baby in a high chair holding a soft finger of carrot": "Un bébé souriant dans sa chaise haute tient un bâtonnet de carotte tendre",
+ "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "Un jeune enfant mange de petits morceaux tendres à une table basse, avec l'aide de la famille assise à côté de lui",
+ "A family and their helper sharing dinner around the table": "Une famille et son aide partagent le dîner autour de la table",
+ "A mother resting on the sofa with her sleeping baby, looking at her phone": "Une mère se repose sur le canapé avec son bébé endormi, en regardant son téléphone",
+ "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "L'aide cuisine un téléphone à la main, avec trois petits bols de purée, de morceaux à saisir et de petits morceaux sur le plan de travail",
+ "The helper shopping for vegetables in a supermarket with a phone and a basket": "L'aide fait ses courses de légumes au supermarché avec un téléphone et un panier",
+ "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "Un père, une mère, leur aide, un bébé et un jeune enfant sourient ensemble dans la cuisine"
 }
