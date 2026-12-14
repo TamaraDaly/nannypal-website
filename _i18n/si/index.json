@@ -117,17 +117,5 @@
  "The recipe as it is. Nothing to change.": "වට්ටෝරුව තිබෙන ලෙසමයි. වෙනස් කරන්න දෙයක් නැත.",
  "<em>Example. Final app wording may differ.</em>": "<em>උදාහරණයකි. යෙදුමේ අවසන් වචන වෙනස් විය හැකිය.</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "වට්ටෝරු මුලින්ම සරල වචනවලින් නැවත ලියා, ඉන්පසු ඔබේ උදව්කරුගේ භාෂාවෙන් පෙන්වයි.",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">කපපු ළූණු විනිවිද පෙනෙන තුරු තම්බා, ඉන්පසු ස්ටොක් දමා අඹරන්න.</span><br/>ළූණු තෙල්වල විනාඩි 5ක් පිසින්න. ස්ටොක් ටිකක් දමන්න.",
- "Be first to know": "පළමුවෙන්ම දැනගන්න අයගෙන් කෙනෙකු වන්න",
- "Dinner, sorted for everyone at the table.": "මේසයේ සිටින සැමට රාත්‍රී ආහාරය සූදානම්.",
- "Leave your email and we'll send one message when NannyPal launches.": "ඔබේ විද්‍යුත් තැපෑල තබන්න, NannyPal දියත් වන විට අපි පණිවිඩයක් පමණක් එවන්නෙමු.",
- "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "දීප්තිමත් කුස්සියක අම්මා සහ පවුලේ උදව්කරු එකට දුරකථනයක් බලමින් සිටින අතර, ළදරුවා ඉහළ පුටුවේ වාඩි වී සිටින අතර තාත්තා කුඩා දරුවෙකු ඔසවාගෙන සිටී",
- "A smiling baby in a high chair holding a soft finger of carrot": "ඉහළ පුටුවේ සිනාසෙන ළදරුවා කැරට් කෑල්ලක් අල්ලාගෙන",
- "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "කුඩා දරුවෙකු පහත් මේසයක මෘදු කුඩා කෑලි අනුභව කරමින්, පැත්තේ පවුලේ උදව්කරු වාඩි වී සිටී",
- "A family and their helper sharing dinner around the table": "පවුලක් සහ ඔවුන්ගේ උදව්කරු මේසය වටා රාත්‍රී ආහාරය බෙදාගනිමින්",
- "A mother resting on the sofa with her sleeping baby, looking at her phone": "අම්මා නිදාගත් ළදරුවා සමඟ සෝෆාවේ විවේක ගනිමින් දුරකථනය බලයි",
- "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "උදව්කරු දුරකථනයක් අතින් ගෙන ආහාර පිසිමින්, කවුන්ටරයේ පියුරේ, අතින් අල්ලා කෑමට ගත හැකි කෑලි සහ කුඩා කෑලි සහිත කුඩා පාත්‍ර තුනක් ඇත",
- "The helper shopping for vegetables in a supermarket with a phone and a basket": "උදව්කරු දුරකථනයක් සහ කූඩයක් සමඟ සුපිරි වෙළඳසැලක එළවළු මිලදී ගනිමින්",
- "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "තාත්තා, අම්මා, ඔවුන්ගේ උදව්කරු, ළදරුවෙකු සහ කුඩා දරුවෙකු කුස්සියේ එකට සිනාසෙමින්",
- "A mother arriving home to a joyful welcome from her toddler, while the father, the helper and the baby wait by the set dinner table": "අම්මා ගෙදර පැමිණෙන විට කුඩා දරුවා සතුටින් පිළිගන්නා අතර, තාත්තා, පවුලේ උදව්කරු සහ ළදරුවා සකස් කළ කෑම මේසය අසල බලා සිටී"
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">කපපු ළූණු විනිවිද පෙනෙන තුරු තම්බා, ඉන්පසු ස්ටොක් දමා අඹරන්න.</span><br/>ළූණු තෙල්වල විනාඩි 5ක් පිසින්න. ස්ටොක් ටිකක් දමන්න."
 }

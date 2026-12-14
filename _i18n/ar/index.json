@@ -117,17 +117,5 @@
  "The recipe as it is. Nothing to change.": "الوصفة كما هي. لا شيء يحتاج إلى تغيير.",
  "<em>Example. Final app wording may differ.</em>": "<em>مثال. قد يختلف النص النهائي في التطبيق.</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "تُعاد كتابة الوصفات أولاً بكلمات بسيطة، ثم تظهر بلغة من يساعدكم.",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">قلّبوا البصل المقطع مكعبات حتى يصبح شفافاً، ثم أضيفوا المرق لتفكيك القاع.</span><br/>اطهوا البصل في الزيت لمدة 5 دقائق. أضيفوا قليلاً من المرق.",
- "Be first to know": "كونوا أول من يعلم",
- "Dinner, sorted for everyone at the table.": "العشاء جاهز لكل من على المائدة.",
- "Leave your email and we'll send one message when NannyPal launches.": "اتركوا بريدكم الإلكتروني وسنرسل لكم رسالة واحدة عند إطلاق NannyPal.",
- "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "أم ومن يساعد العائلة ينظران إلى هاتف معاً في مطبخ مضيء، بينما يجلس رضيع في كرسي الطعام ويحمل أب طفلاً صغيراً",
- "A smiling baby in a high chair holding a soft finger of carrot": "رضيع مبتسم في كرسي الطعام يمسك بعود جزر طري",
- "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "طفل صغير يأكل قطعاً صغيرة طرية على طاولة منخفضة، وبجانبه من يساعد العائلة",
- "A family and their helper sharing dinner around the table": "عائلة ومن يساعدها يتشاركون العشاء حول المائدة",
- "A mother resting on the sofa with her sleeping baby, looking at her phone": "أم تستريح على الأريكة مع رضيعها النائم وهي تنظر إلى هاتفها",
- "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "من يساعد في المنزل يطبخ وفي يده هاتف، وعلى الطاولة ثلاثة أوعية صغيرة: هريس وأصابع طعام وقطع صغيرة",
- "The helper shopping for vegetables in a supermarket with a phone and a basket": "من يساعد في المنزل يتسوق الخضروات في سوبرماركت ومعه هاتف وسلة",
- "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "أب وأم ومن يساعدهم ورضيع وطفل صغير يبتسمون معاً في المطبخ",
- "A mother arriving home to a joyful welcome from her toddler, while the father, the helper and the baby wait by the set dinner table": "أم تصل إلى البيت ويستقبلها طفلها الصغير بفرح، بينما ينتظر الأب ومن يساعد العائلة والرضيع قرب مائدة العشاء الجاهزة"
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">قلّبوا البصل المقطع مكعبات حتى يصبح شفافاً، ثم أضيفوا المرق لتفكيك القاع.</span><br/>اطهوا البصل في الزيت لمدة 5 دقائق. أضيفوا قليلاً من المرق."
 }

@@ -117,17 +117,5 @@
  "The recipe as it is. Nothing to change.": "La receta tal cual. Nada que cambiar.",
  "<em>Example. Final app wording may differ.</em>": "<em>Ejemplo. El texto final de la app puede ser distinto.</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "Las recetas se reescriben primero con palabras sencillas y después se muestran en el idioma de tu ayudante.",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Sofríe la cebolla en dados hasta que esté translúcida y desglasa.</span><br/>Cocina la cebolla en aceite durante 5 minutos. Añade un poco de caldo.",
- "Be first to know": "Sé de las primeras personas en saberlo",
- "Dinner, sorted for everyone at the table.": "La cena resuelta para todos en la mesa.",
- "Leave your email and we'll send one message when NannyPal launches.": "Deja tu correo y te enviaremos un solo mensaje cuando NannyPal se lance.",
- "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "Una madre y la persona que ayuda en casa miran un móvil juntas en una cocina luminosa, mientras un bebé está en su trona y un padre sostiene a un niño pequeño",
- "A smiling baby in a high chair holding a soft finger of carrot": "Un bebé sonriente en su trona sostiene un palito de zanahoria blando",
- "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "Un niño pequeño come trocitos blandos en una mesa baja, con la persona que ayuda en casa sentada a su lado",
- "A family and their helper sharing dinner around the table": "Una familia y la persona que les ayuda comparten la cena alrededor de la mesa",
- "A mother resting on the sofa with her sleeping baby, looking at her phone": "Una madre descansa en el sofá con su bebé dormido, mirando el móvil",
- "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "Quien ayuda en casa cocina con el móvil en la mano, con tres cuencos pequeños de puré, comida para agarrar y trocitos sobre la encimera",
- "The helper shopping for vegetables in a supermarket with a phone and a basket": "Quien ayuda en casa compra verduras en un supermercado con un móvil y una cesta",
- "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "Un padre, una madre, quien les ayuda en casa, un bebé y un niño pequeño sonríen juntos en la cocina",
- "A mother arriving home to a joyful welcome from her toddler, while the father, the helper and the baby wait by the set dinner table": "Una madre llega a casa y su niño pequeño la recibe con alegría, mientras el padre, la persona que ayuda en casa y el bebé esperan junto a la mesa puesta"
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">Sofríe la cebolla en dados hasta que esté translúcida y desglasa.</span><br/>Cocina la cebolla en aceite durante 5 minutos. Añade un poco de caldo."
 }

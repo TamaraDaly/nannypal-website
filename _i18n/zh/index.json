@@ -117,17 +117,5 @@
  "The recipe as it is. Nothing to change.": "菜谱保持原样，不用改动。",
  "<em>Example. Final app wording may differ.</em>": "<em>示例。应用中的最终文字可能会有所不同。</em>",
  "Recipes are rewritten in plain, simple words first, then shown in your helper's language.": "菜谱先改写成简单易懂的话，再显示为你的帮手的语言。",
- "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">洋葱切丁炒至透明，再加汤汁溶解锅底。</span><br/>用油把洋葱炒5分钟。加一点汤。",
- "Be first to know": "第一时间知道上线消息",
- "Dinner, sorted for everyone at the table.": "让餐桌上的每个人都有晚餐。",
- "Leave your email and we'll send one message when NannyPal launches.": "留下你的邮箱，NannyPal 上线时我们只会发一封邮件。",
- "A mother and the family's helper look at a phone together in a bright kitchen, while a baby sits in a high chair and a father holds a toddler": "在明亮的厨房里，妈妈和家里的帮手一起看着手机，宝宝坐在餐椅上，爸爸抱着幼儿",
- "A smiling baby in a high chair holding a soft finger of carrot": "餐椅上微笑的宝宝拿着一根软软的胡萝卜条",
- "A toddler eating small soft pieces at a low table, with the family's helper sitting beside him": "幼儿坐在矮桌旁吃小块软食，家里的帮手坐在他身边",
- "A family and their helper sharing dinner around the table": "一家人和家里的帮手围着餐桌一起吃晚饭",
- "A mother resting on the sofa with her sleeping baby, looking at her phone": "妈妈靠在沙发上，怀里抱着熟睡的宝宝，看着手机",
- "The helper cooking with a phone in hand, with three small bowls of purée, finger food and small pieces on the counter": "帮手一手拿着手机做饭，台面上放着三个小碗：泥糊、手抓条状食物和小块食物",
- "The helper shopping for vegetables in a supermarket with a phone and a basket": "帮手拿着手机和篮子在超市里挑选蔬菜",
- "A father, a mother, their helper, a baby and a toddler smiling together in the kitchen": "爸爸、妈妈、家里的帮手、宝宝和幼儿在厨房里一起微笑",
- "A mother arriving home to a joyful welcome from her toddler, while the father, the helper and the baby wait by the set dinner table": "妈妈回到家，幼儿开心地迎接她，爸爸、家里的帮手和宝宝在摆好饭菜的餐桌旁等着"
+ "<span style=\"color:var(--muted);text-decoration:line-through\">Sauté the diced onion until translucent, then deglaze.</span><br/>Cook the onion in oil for 5 minutes. Add a little stock.": "<span style=\"color:var(--muted);text-decoration:line-through\">洋葱切丁炒至透明，再加汤汁溶解锅底。</span><br/>用油把洋葱炒5分钟。加一点汤。"
 }
