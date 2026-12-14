@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -350,7 +372,7 @@ html[lang="zh-CN"] .eyebrow, html[lang="zh-CN"] .who-tag, html[lang="zh-CN"] foo
 <div>
 <p class="eyebrow">为宝宝、孩子和全家人规划饮食</p>
 <h1 style="margin-top:14px">你的计划，用<span class="t">对方的</span>语言。</h1>
-<p class="lead">NannyPal是为有保姆或家庭帮佣的家庭设计的膳食规划工具。你只需规划一次一周的饭菜。每道食谱都会针对宝宝、幼儿和大人做好调整，用简单的词语重写，并用你的帮佣的语言呈现。不用交代，不用翻译，购物清单也会自动生成。</p>
+<p class="lead">NannyPal 是为有家庭帮手的家庭设计的饮食计划应用。选一道菜谱，应用会为宝宝、幼儿和大人分别调整，让你的帮手清楚知道怎样安全地做。步骤用简单的话写成，并显示为帮手的语言，购物清单也会自动生成。</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">电子邮箱</label>
 <input autocomplete="email" id="email" name="email" placeholder="你的电子邮箱" type="email"/>
@@ -363,7 +385,24 @@ html[lang="zh-CN"] .eyebrow, html[lang="zh-CN"] .who-tag, html[lang="zh-CN"] foo
 <p class="caption"><em>仅为示意。最终的应用界面可能不同。</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">与众不同之处</p><h2>一道食谱，适合每个年龄</h2>
+<p>选一道菜，或导入你自己的食谱。NannyPal会挑出每个年龄最重要的部分，让你的帮佣清楚知道该为桌上的每个人怎么做。你不必再解释怎样为小宝宝准备食物。</p></div>
+<div class="ex-head"><span class="ex-chip">示例</span><strong>意式猎人鸡</strong><span class="ex-sub">一道菜谱，三个版本</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>宝宝</h3></div>
+<div class="box"><span class="box-tag">泥糊</span><p>全部打成完全细腻的泥。如果太稠，一次加一勺母乳、配方奶或水。放凉，上桌前先试温度。</p></div>
+<div class="box"><span class="box-tag">自主进食</span><p>把鸡胸肉和红椒连同番茄酱汁一起端上。</p><ul class="fn"><li><b>鸡胸肉：</b>大块软嫩的长条，或方便抓握的大块。肉要非常嫩，绝不能干柴。</li><li><b>红椒：</b>煮软后，切成细条，长度和粗细约像成人的手指。</li><li><b>面包：</b>去掉面包皮，加热至柔软，切成约两根成人手指宽的长条，蘸意式猎人鸡的酱汁。不能烤脆。12个月以下只给一小块。</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>幼儿</h3></div>
+<div class="box"><span class="box-tag">幼儿</span><p>把鸡胸肉和红椒连同番茄酱汁一起端上。</p><ul class="fn"><li><b>鸡胸肉：</b>薄片、撕成丝或小块嫩肉。</li><li><b>红椒：</b>煮软后，切成约1厘米的柔软小块。</li><li><b>面包：</b>加热至柔软，切成约2厘米的条或小方块，蘸意式猎人鸡的酱汁。</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>大人</h3></div>
+<div class="box"><span class="box-tag">家人晚餐</span><p>把意式猎人鸡配热面包端上。</p><p class="adult-note">菜谱保持原样，不用改动。</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>示例。应用中的最终文字可能会有所不同。</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">使用方式</p><h2>规划一次，大家都知道晚餐吃什么。</h2></div>
 <ol class="steps">
@@ -373,34 +412,13 @@ html[lang="zh-CN"] .eyebrow, html[lang="zh-CN"] .who-tag, html[lang="zh-CN"] foo
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">与众不同之处</p><h2>一道食谱，适合每个年龄</h2>
-<p>选一道菜，或导入你自己的食谱。NannyPal会挑出每个年龄最重要的部分，让你的帮佣清楚知道该为桌上的每个人怎么做。你不必再解释怎样为小宝宝准备食物。</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>宝宝：更软的质地和更小的块状，附辅食泥和自主进食（BLW）建议</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>幼儿：哪些要避开，以及怎么切、怎么给</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>大人和家庭晚餐：食谱照常</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">与众不同之处</p><h2>不用翻译，也不会问“你是什么意思？”</h2>
-<p>大多数食谱默认你已经会做这道菜，还夹杂着一堆烹饪行话。NannyPal会先用平实简单的语言重写，再翻译成你帮佣的语言。</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">之前</span>
-<p class="step-text" style="color:var(--muted)">将洋葱丁炒至透明，加少许高汤收汁。</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">之后，用简单的话</span>
-<p class="step-text">1. 用油把洋葱煮5分钟。<br/>2. 加一点高汤。<br/>3. 搅拌到汤汁剩一半。</p></div>
+<div class="mini-grid">
+<div class="card"><h3>不用翻译，也不会问“你是什么意思？”</h3><p>菜谱先改写成简单易懂的话，再显示为你的帮手的语言。</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">洋葱切丁炒至透明，再加汤汁溶解锅底。</span><br/>用油把洋葱炒5分钟。加一点汤。</p></div>
+<div class="card"><h3>购物清单自动生成</h3><p>它根据一周计划自动生成。把物品分配给你的帮佣，对方在店里勾选，没有网络也能用。</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>这是应用重写食谱的一个示例。最终应用中的措辞可能不同。</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">与众不同之处</p><h2>购物清单自动生成</h2>
-<p>它根据一周计划自动生成。把物品分配给你的帮佣，对方在店里勾选，没有网络也能用。</p></div>
 </div>
 </section>
 <section class="tint">

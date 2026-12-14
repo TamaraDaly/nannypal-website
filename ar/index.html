@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -352,7 +374,7 @@ html[lang="ar"] .lead, html[lang="ar"] p.lead { line-height: 1.8; }
 <div>
 <p class="eyebrow">تخطيط الوجبات للرضّع والأطفال والأسرة كلها</p>
 <h1 style="margin-top:14px">خطتك، <span class="t">بلغتهم</span>.</h1>
-<p class="lead">نانيبال مُخطِّط وجبات للأسر التي لديها مربٍّ أو مساعد منزلي. تخطّط للأسبوع مرة واحدة. تُكيَّف كل وصفة للرضيع والطفل الصغير والكبار، وتُكتب بكلمات بسيطة وتظهر بلغة مساعدك. لا شرح مطوّل، ولا ترجمة، وقائمة التسوق تُبنى وحدها.</p>
+<p class="lead">NannyPal تطبيق لتخطيط الوجبات للعائلات التي لديها مساعدة منزلية. اختاروا أي وصفة وسيعدّلها التطبيق للرضيع والطفل الصغير والكبار، فيعرف من يساعدكم بالضبط كيف يحضّرها بأمان. تصل الخطوات بكلمات بسيطة وبلغة من يساعدكم، وتُنشأ قائمة التسوق تلقائياً.</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">عنوان البريد الإلكتروني</label>
 <input autocomplete="email" id="email" name="email" placeholder="عنوان بريدك الإلكتروني" type="email"/>
@@ -365,7 +387,24 @@ html[lang="ar"] .lead, html[lang="ar"] p.lead { line-height: 1.8; }
 <p class="caption"><em>للتوضيح فقط. قد تختلف شاشات التطبيق النهائية.</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">ما الذي يميّزه</p><h2>وصفة واحدة، جاهزة لكل عمر</h2>
+<p>اختر طبقاً أو أحضر وصفتك. يلتقط نانيبال ما يهم لكل عمر، فيعرف مساعدك بالضبط ما عليه فعله لكل شخص على المائدة. لا حاجة لأن تشرح كيف تُحضَّر أطعمة الصغار.</p></div>
+<div class="ex-head"><span class="ex-chip">مثال</span><strong>دجاج كاتشياتوري</strong><span class="ex-sub">وصفة واحدة، ثلاث نسخ</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>الرضيع</h3></div>
+<div class="box"><span class="box-tag">هريس</span><p>اخلطوا كل شيء حتى يصبح ناعماً تماماً. إذا كان سميكاً جداً، أضيفوا قليلاً من حليب الأم أو الحليب الصناعي أو الماء، ملعقة في كل مرة. اتركوه يبرد وتحققوا من حرارته قبل التقديم.</p></div>
+<div class="box"><span class="box-tag">الفطام بقيادة الطفل</span><p>قدّموا صدر الدجاج مع الفلفل الأحمر في صلصة الطماطم.</p><ul class="fn"><li><b>صدر الدجاج:</b> شرائح كبيرة طرية أو قطعة كبيرة يمكن إمساكها. لحم طري جداً وليس جافاً أبداً.</li><li><b>الفلفل الأحمر:</b> مطبوخ حتى يلين، ثم يُقطّع إلى أصابع رفيعة بطول وسُمك إصبع شخص بالغ.</li><li><b>الخبز:</b> بدون القشرة، مسخّن حتى يلين، على شكل شرائح بعرض إصبعين من أصابع البالغ، للغمس في دجاج الكاتشياتوري. ليس مقرمشاً أبداً. قبل عمر 12 شهراً أعطوه قطعة صغيرة فقط.</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>الطفل الصغير</h3></div>
+<div class="box"><span class="box-tag">الطفل الصغير</span><p>قدّموا صدر الدجاج مع الفلفل الأحمر في صلصة الطماطم.</p><ul class="fn"><li><b>صدر الدجاج:</b> شرائح رقيقة أو مفتّتة أو قطع صغيرة طرية.</li><li><b>الفلفل الأحمر:</b> مطبوخ حتى يلين، ثم يُقطّع إلى قطع صغيرة طرية بحجم 1 سم تقريباً.</li><li><b>الخبز:</b> مسخّن حتى يلين، على شكل أصابع أو مربعات صغيرة بحجم 2 سم تقريباً، للغمس في دجاج الكاتشياتوري.</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>الكبار</h3></div>
+<div class="box"><span class="box-tag">عشاء العائلة</span><p>قدّموا دجاج الكاتشياتوري مع الخبز الدافئ.</p><p class="adult-note">الوصفة كما هي. لا شيء يحتاج إلى تغيير.</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>مثال. قد يختلف النص النهائي في التطبيق.</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">كيف يعمل</p><h2>خطّط مرة واحدة، ويعرف الجميع ما على العشاء.</h2></div>
 <ol class="steps">
@@ -375,34 +414,13 @@ html[lang="ar"] .lead, html[lang="ar"] p.lead { line-height: 1.8; }
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">ما الذي يميّزه</p><h2>وصفة واحدة، جاهزة لكل عمر</h2>
-<p>اختر طبقاً أو أحضر وصفتك. يلتقط نانيبال ما يهم لكل عمر، فيعرف مساعدك بالضبط ما عليه فعله لكل شخص على المائدة. لا حاجة لأن تشرح كيف تُحضَّر أطعمة الصغار.</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>الرضيع: قوام أنعم وقطع أصغر، مع اقتراحات الهريس والفطام بقيادة الرضيع</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>الطفل الصغير: ما يُستبعد وكيف يُقطَّع ويُقدَّم</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>الكبار وعشاء العائلة: الوصفة كما هي</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">ما الذي يميّزه</p><h2>بلا ترجمة، وبلا سؤال «ماذا قصدت؟»</h2>
-<p>تفترض معظم الوصفات أنك تعرف مسبقاً كيف تُحضَّر الطبخة، وتستخدم مصطلحات الطهي المعقّدة. يعيد نانيبال كتابتها أولاً بلغة بسيطة وواضحة، ثم يعرضها بلغة مساعدك.</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">قبل</span>
-<p class="step-text" style="color:var(--muted)">قلّب البصل المقطّع حتى يصبح شفافاً، ثم أضف رشّة من المرق لتفكّ ما التصق بقاع المقلاة، واتركه حتى يتبخّر ويتركّز.</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">بعد، بكلمات بسيطة</span>
-<p class="step-text">1. اطبخ البصل في الزيت لمدة 5 دقائق.<br/>2. أضف قليلاً من المرق.<br/>3. حرّك حتى ينقص إلى النصف.</p></div>
+<div class="mini-grid">
+<div class="card"><h3>بلا ترجمة، وبلا سؤال «ماذا قصدت؟»</h3><p>تُعاد كتابة الوصفات أولاً بكلمات بسيطة، ثم تظهر بلغة من يساعدكم.</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">قلّبوا البصل المقطع مكعبات حتى يصبح شفافاً، ثم أضيفوا المرق لتفكيك القاع.</span><br/>اطهوا البصل في الزيت لمدة 5 دقائق. أضيفوا قليلاً من المرق.</p></div>
+<div class="card"><h3>قائمة التسوق تُنجز نفسها</h3><p>تُبنى من خطة الأسبوع. أسنِد البنود إلى مساعدك ليشطبها في المتجر، حتى بلا اتصال بالإنترنت.</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>مثال على نوع إعادة الكتابة التي يقوم بها التطبيق. قد تختلف الصياغة في التطبيق النهائي.</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">ما الذي يميّزه</p><h2>قائمة التسوق تُنجز نفسها</h2>
-<p>تُبنى من خطة الأسبوع. أسنِد البنود إلى مساعدك ليشطبها في المتجر، حتى بلا اتصال بالإنترنت.</p></div>
 </div>
 </section>
 <section class="tint">

@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -347,7 +369,7 @@ html[lang="ru"] { --font-display: "Bricolage Grotesque", "Noto Sans", system-ui,
 <div>
 <p class="eyebrow">Планирование питания для малышей, детей и всей семьи</p>
 <h1 style="margin-top:14px">Ваш план — на <span class="t">их</span> языке.</h1>
-<p class="lead">NannyPal — планировщик питания для семей, у которых есть помощь по дому. Вы планируете неделю один раз. Каждый рецепт адаптируется для младенца, малыша и взрослых, переписывается простыми словами и показывается на языке вашего помощника. Никаких инструктажей и переводов, а список покупок собирается сам.</p>
+<p class="lead">NannyPal — планировщик питания для семей, у которых есть помощник по дому. Выберите любой рецепт, и приложение адаптирует его для малыша, ребёнка постарше и взрослых, чтобы помощник точно знал, как безопасно всё приготовить. Шаги приходят простыми словами и на языке помощника, а список покупок собирается сам.</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Адрес электронной почты</label>
 <input autocomplete="email" id="email" name="email" placeholder="Ваш адрес электронной почты" type="email"/>
@@ -360,7 +382,24 @@ html[lang="ru"] { --font-display: "Bricolage Grotesque", "Noto Sans", system-ui,
 <p class="caption"><em>Только для иллюстрации. Финальные экраны приложения могут отличаться.</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">Чем это отличается</p><h2>Один рецепт, готовый для любого возраста</h2>
+<p>Выберите блюдо или добавьте своё. NannyPal выделяет главное для каждого возраста, чтобы ваш помощник точно знал, что делать для каждого за столом. Объяснять, как готовить еду для малышей, вам не нужно.</p></div>
+<div class="ex-head"><span class="ex-chip">Пример</span><strong>Курица по-охотничьи (качиаторе)</strong><span class="ex-sub">Один рецепт, три версии</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>Малыш</h3></div>
+<div class="box"><span class="box-tag">Пюре</span><p>Взбейте всё блендером до полностью гладкой массы. Если получилось слишком густо, добавьте немного грудного молока, смеси или воды, по одной ложке. Дайте остыть и проверьте температуру перед подачей.</p></div>
+<div class="box"><span class="box-tag">Самостоятельное питание</span><p>Подайте куриную грудку с красным перцем в томатном соусе.</p><ul class="fn"><li><b>Куриная грудка:</b> крупные мягкие полоски или большой кусок, чтобы держать в руке. Мясо очень нежное, никогда не сухое.</li><li><b>Красный перец:</b> сварен до мягкости, затем нарезан узкими брусочками длиной и толщиной с палец взрослого.</li><li><b>Хлеб:</b> без корочки, подогрет до мягкости, полосками шириной в два пальца взрослого, чтобы макать в курицу качиаторе. Никогда не хрустящий. До 12 месяцев давайте только маленький кусочек.</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>Ребёнок постарше</h3></div>
+<div class="box"><span class="box-tag">Ребёнок постарше</span><p>Подайте куриную грудку с красным перцем в томатном соусе.</p><ul class="fn"><li><b>Куриная грудка:</b> тонкие ломтики, волокна или маленькие нежные кусочки.</li><li><b>Красный перец:</b> сварен до мягкости, затем нарезан маленькими мягкими кусочками около 1 см.</li><li><b>Хлеб:</b> подогрет до мягкости, полосками или маленькими квадратиками около 2 см, чтобы макать в курицу качиаторе.</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>Взрослые</h3></div>
+<div class="box"><span class="box-tag">Семейный ужин</span><p>Подайте курицу качиаторе с тёплым хлебом.</p><p class="adult-note">Рецепт как есть. Ничего менять не нужно.</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>Пример. Итоговый текст в приложении может отличаться.</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">Как это работает</p><h2>Спланируйте один раз. Все знают, что на ужин.</h2></div>
 <ol class="steps">
@@ -370,34 +409,13 @@ html[lang="ru"] { --font-display: "Bricolage Grotesque", "Noto Sans", system-ui,
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">Чем это отличается</p><h2>Один рецепт, готовый для любого возраста</h2>
-<p>Выберите блюдо или добавьте своё. NannyPal выделяет главное для каждого возраста, чтобы ваш помощник точно знал, что делать для каждого за столом. Объяснять, как готовить еду для малышей, вам не нужно.</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>Младенец: более мягкая текстура и мелкие кусочки, с подсказками по пюре и самостоятельному прикорму</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>Малыш: что исключить и как нарезать и подавать</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>Взрослые и семейные ужины: рецепт как есть</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">Чем это отличается</p><h2>Без переводов и без вопросов «что вы имели в виду?»</h2>
-<p>Большинство рецептов предполагают, что вы уже умеете готовить это блюдо, и пестрят кулинарным жаргоном. NannyPal сначала переписывает их простым и понятным языком, а затем переводит на язык вашего помощника.</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">Было</span>
-<p class="step-text" style="color:var(--muted)">Пассеровать нарезанный лук до прозрачности, деглазировать небольшим количеством бульона и уварить.</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">Стало, простыми словами</span>
-<p class="step-text">1. Жарьте лук в масле 5 минут.<br/>2. Добавьте немного бульона.<br/>3. Помешивайте, пока жидкости не станет вдвое меньше.</p></div>
+<div class="mini-grid">
+<div class="card"><h3>Без переводов и без вопросов «что вы имели в виду?»</h3><p>Рецепты сначала переписываются простыми словами, а затем показываются на языке вашего помощника.</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">Спассеруйте нарезанный кубиками лук до прозрачности, затем деглазируйте.</span><br/>Обжаривайте лук в масле 5 минут. Добавьте немного бульона.</p></div>
+<div class="card"><h3>Список покупок собирается сам</h3><p>Он строится по плану недели. Назначайте продукты помощнику, и он отметит их в магазине, даже без подключения к интернету.</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>Пример того, как приложение переписывает рецепты. Формулировки в финальном приложении могут отличаться.</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">Чем это отличается</p><h2>Список покупок собирается сам</h2>
-<p>Он строится по плану недели. Назначайте продукты помощнику, и он отметит их в магазине, даже без подключения к интернету.</p></div>
 </div>
 </section>
 <section class="tint">

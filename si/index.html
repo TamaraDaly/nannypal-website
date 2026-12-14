@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -350,7 +372,7 @@ html[lang="si"] .eyebrow, html[lang="si"] .who-tag, html[lang="si"] footer h4 { 
 <div>
 <p class="eyebrow">ළදරුවන්, කුඩා දරුවන් සහ මුළු පවුලටම ආහාර සැලසුම්</p>
 <h1 style="margin-top:14px">ඔබේ සැලැස්ම, ඔවුන්ගේ <span class="t">භාෂාවෙන්</span>.</h1>
-<p class="lead">NannyPal යනු ගෘහ සහායකයෙකු සිටින පවුල් සඳහා ආහාර සැලසුම්කරුවෙකි. සතිය ඔබ එක් වරක් සැලසුම් කරයි. සෑම වට්ටෝරුවක්ම ළදරුවාට, කුඩා දරුවාට සහ වැඩිහිටියන්ට ගැලපෙන සේ සකසා, සරල වචනවලින් නැවත ලියා, ඔබේ සහායකයාගේ භාෂාවෙන් පෙන්වයි. උපදෙස් දීමක් නැත, පරිවර්තනයක් නැත, සාප්පු ලැයිස්තුව ඉබේම සැදේ.</p>
+<p class="lead">NannyPal යනු ගෙදර උදව්කරුවෙකු සිටින පවුල් සඳහා ආහාර සැලසුම් කරන යෙදුමකි. ඕනෑම වට්ටෝරුවක් තෝරන්න, යෙදුම එය ළදරුවාට, කුඩා දරුවාට සහ වැඩිහිටියන්ට ගැලපෙන ලෙස සකසයි, එවිට ඔබේ උදව්කරුට එය ආරක්ෂිතව සකස් කරන්නේ කෙසේදැයි හරියටම දැනගත හැකිය. පියවර සරල වචනවලින් සහ ඔබේ උදව්කරුගේ භාෂාවෙන් ලැබෙන අතර, සාප්පු ලැයිස්තුව ඉබේම සෑදේ.</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">ඊමේල් ලිපිනය</label>
 <input autocomplete="email" id="email" name="email" placeholder="ඔබේ ඊමේල් ලිපිනය" type="email"/>
@@ -363,7 +385,24 @@ html[lang="si"] .eyebrow, html[lang="si"] .who-tag, html[lang="si"] footer h4 { 
 <p class="caption"><em>නිදර්ශනයක් පමණි. යෙදුමේ අවසාන තිර වෙනස් විය හැක.</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">මෙය වෙනස් වන්නේ ඇයි</p><h2>එක වට්ටෝරුවක්, සෑම වයසකටම සූදානම්</h2>
+<p>ආහාරයක් තෝරන්න හෝ ඔබේම එකක් ගෙන එන්න. NannyPal සෑම වයසකටම වැදගත් දේ තෝරා ගන්නා නිසා, මේසයේ සිටින සෑම කෙනෙකුටම කළ යුත්තේ කුමක්දැයි ඔබේ සහායකයා හරියටම දනී. කුඩා දරුවන්ගේ ආහාර සකස් කරන හැටි ඔබට පැහැදිලි කිරීමට අවශ්‍ය නැත.</p></div>
+<div class="ex-head"><span class="ex-chip">උදාහරණය</span><strong>චිකන් කාචියටෝරේ</strong><span class="ex-sub">එක් වට්ටෝරුවක්, අනුවාද තුනක්</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>ළදරුවා</h3></div>
+<div class="box"><span class="box-tag">පියුරේ</span><p>සියල්ල සම්පූර්ණයෙන්ම සිනිඳු වන තුරු බ්ලෙන්ඩ් කරන්න. වැඩියෙන් ඝන නම්, මව්කිරි, ෆෝමියුලා හෝ වතුර ටිකක් එක් හැඳි බැගින් එක් කරන්න. සිසිල් වීමට ඉඩ දී, පිරිනැමීමට පෙර උණුසුම පරීක්ෂා කරන්න.</p></div>
+<div class="box"><span class="box-tag">දරුවා විසින්ම කෑම (BLW)</span><p>චිකන් බ්‍රෙස්ට් එක තක්කාලි සෝස් එකේ රතු මිරිස් සමඟ පිරිනමන්න.</p><ul class="fn"><li><b>චිකන් බ්‍රෙස්ට්:</b> ලොකු මෘදු තීරු හෝ අල්ලාගත හැකි ලොකු කෑල්ලක්. මස් ඉතා මෘදුයි, කිසි විටෙකත් වියළි නොවේ.</li><li><b>රතු මිරිස් (බෙල් පෙපර්):</b> මෘදු වන තුරු තම්බා, වැඩිහිටියෙකුගේ ඇඟිල්ලක දිග සහ ඝනකම පමණ සිහින් දිගු කොටස්වලට කපන්න.</li><li><b>පාන්:</b> දාර ඉවත් කර, මෘදු වන තුරු රත් කර, වැඩිහිටියන්ගේ ඇඟිලි දෙකක පළල තීරුවලට, චිකන් කාචියටෝරේ වල ගිල්වා ගැනීමට. කිසි විටෙකත් කුරුකුරු නොවිය යුතුයි. මාස 12ට අඩු නම් කුඩා කෑල්ලක් පමණක් දෙන්න.</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>කුඩා දරුවා</h3></div>
+<div class="box"><span class="box-tag">කුඩා දරුවා</span><p>චිකන් බ්‍රෙස්ට් එක තක්කාලි සෝස් එකේ රතු මිරිස් සමඟ පිරිනමන්න.</p><ul class="fn"><li><b>චිකන් බ්‍රෙස්ට්:</b> තුනී පෙති, කෙඳි හෝ කුඩා මෘදු කෑලි.</li><li><b>රතු මිරිස් (බෙල් පෙපර්):</b> මෘදු වන තුරු තම්බා, සෙන්ටිමීටර් 1ක් පමණ කුඩා මෘදු කෑලිවලට කපන්න.</li><li><b>පාන්:</b> මෘදු වන තුරු රත් කර, සෙන්ටිමීටර් 2ක් පමණ තීරු හෝ කුඩා සතරැස් කෑලිවලට, චිකන් කාචියටෝරේ වල ගිල්වා ගැනීමට.</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>වැඩිහිටියන්</h3></div>
+<div class="box"><span class="box-tag">පවුලේ රාත්‍රී ආහාරය</span><p>චිකන් කාචියටෝරේ උණුසුම් පාන් සමඟ පිරිනමන්න.</p><p class="adult-note">වට්ටෝරුව තිබෙන ලෙසමයි. වෙනස් කරන්න දෙයක් නැත.</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>උදාහරණයකි. යෙදුමේ අවසන් වචන වෙනස් විය හැකිය.</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">එය ක්‍රියා කරන ආකාරය</p><h2>එක් වරක් සැලසුම් කරන්න. රාත්‍රී ආහාරය කුමක්දැයි සැමට දැනේ.</h2></div>
 <ol class="steps">
@@ -373,34 +412,13 @@ html[lang="si"] .eyebrow, html[lang="si"] .who-tag, html[lang="si"] footer h4 { 
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">මෙය වෙනස් වන්නේ ඇයි</p><h2>එක වට්ටෝරුවක්, සෑම වයසකටම සූදානම්</h2>
-<p>ආහාරයක් තෝරන්න හෝ ඔබේම එකක් ගෙන එන්න. NannyPal සෑම වයසකටම වැදගත් දේ තෝරා ගන්නා නිසා, මේසයේ සිටින සෑම කෙනෙකුටම කළ යුත්තේ කුමක්දැයි ඔබේ සහායකයා හරියටම දනී. කුඩා දරුවන්ගේ ආහාර සකස් කරන හැටි ඔබට පැහැදිලි කිරීමට අවශ්‍ය නැත.</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>ළදරුවා: මෘදු වයනය සහ කුඩා කැබලි, පියුරි සහ බේබි-ලෙඩ් වීනිං යෝජනා සමඟ</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>කුඩා දරුවා: මඟ හැරිය යුතු දේ සහ කපා පිළිගන්වන ආකාරය</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>වැඩිහිටියන් සහ පවුලේ රාත්‍රී ආහාරය: වට්ටෝරුව එලෙසම</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">මෙය වෙනස් වන්නේ ඇයි</p><h2>පරිවර්තනයක් නැත, "ඔබ අදහස් කළේ කුමක්ද?" කියා ප්‍රශ්න නැත</h2>
-<p>බොහෝ වට්ටෝරු ඔබට ආහාරය පිළියෙල කිරීමට දැනටමත් දන්නා බව උපකල්පනය කරයි, සියලු අමාරු ඉවුම් පිහුම් වචන සමඟ. NannyPal මුලින්ම එය සරල, පැහැදිලි භාෂාවෙන් නැවත ලියා, ඉන්පසු ඔබේ සහායකයාගේ භාෂාවෙන් ඉදිරිපත් කරයි.</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">පෙර</span>
-<p class="step-text" style="color:var(--muted)">කැපූ ළූණු විනිවිද පෙනෙන තෙක් බැද, ටිකක් ස්ටොක් දමා ඩිග්ලේස් කර තද කරන්න.</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">පසුව, සරල වචනවලින්</span>
-<p class="step-text">1. ළූණු තෙල්වල මිනිත්තු 5ක් පිසින්න.<br/>2. ටිකක් ස්ටොක් එක් කරන්න.<br/>3. භාගයක් වන තෙක් කලවම් කරන්න.</p></div>
+<div class="mini-grid">
+<div class="card"><h3>පරිවර්තනයක් නැත, "ඔබ අදහස් කළේ කුමක්ද?" කියා ප්‍රශ්න නැත</h3><p>වට්ටෝරු මුලින්ම සරල වචනවලින් නැවත ලියා, ඉන්පසු ඔබේ උදව්කරුගේ භාෂාවෙන් පෙන්වයි.</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">කපපු ළූණු විනිවිද පෙනෙන තුරු තම්බා, ඉන්පසු ස්ටොක් දමා අඹරන්න.</span><br/>ළූණු තෙල්වල විනාඩි 5ක් පිසින්න. ස්ටොක් ටිකක් දමන්න.</p></div>
+<div class="card"><h3>සාප්පු ලැයිස්තුව ඉබේම සැදේ</h3><p>එය සතියේ සැලැස්මෙන් සැදේ. අයිතම ඔබේ සහායකයාට පවරන්න; අන්තර්ජාල සම්බන්ධතාවයක් නැතත් ඔවුන් ගබඩාවේදී ඒවා ටික් කරයි.</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>යෙදුම කරන ආකාරයේ නැවත ලිවීමක උදාහරණයකි. අවසාන යෙදුමේ වචන වෙනස් විය හැක.</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">මෙය වෙනස් වන්නේ ඇයි</p><h2>සාප්පු ලැයිස්තුව ඉබේම සැදේ</h2>
-<p>එය සතියේ සැලැස්මෙන් සැදේ. අයිතම ඔබේ සහායකයාට පවරන්න; අන්තර්ජාල සම්බන්ධතාවයක් නැතත් ඔවුන් ගබඩාවේදී ඒවා ටික් කරයි.</p></div>
 </div>
 </section>
 <section class="tint">

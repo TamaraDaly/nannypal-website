@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -350,7 +372,7 @@ html[lang="hi"] .eyebrow, html[lang="hi"] .who-tag, html[lang="hi"] footer h4 { 
 <div>
 <p class="eyebrow">शिशुओं, बच्चों और पूरे परिवार के लिए मील प्लानिंग</p>
 <h1 style="margin-top:14px">आपका प्लान, <span class="t">उनकी</span> भाषा में।</h1>
-<p class="lead">NannyPal उन परिवारों के लिए मील प्लानर है जिनके घर में नैनी, मेड या घरेलू हेल्पर हैं। आप हफ़्ते का प्लान एक बार बनाते हैं। हर रेसिपी बच्चे, छोटे बच्चे और बड़ों के हिसाब से ढलती है, आसान शब्दों में लिखी जाती है और आपके हेल्पर की भाषा में दिखती है। न समझाने की झंझट, न अनुवाद की, और शॉपिंग लिस्ट अपने आप बन जाती है।</p>
+<p class="lead">NannyPal उन परिवारों के लिए भोजन योजना ऐप है जिनके घर में सहायक या आया है। कोई भी रेसिपी चुनिए और ऐप उसे शिशु, छोटे बच्चे और बड़ों के लिए ढाल देता है, ताकि आपके सहायक को ठीक पता हो कि उसे सुरक्षित तरीके से कैसे बनाना है। चरण सरल शब्दों में और आपके सहायक की भाषा में आते हैं, और ख़रीदारी की सूची अपने आप बन जाती है।</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">आपका ईमेल पता</label>
 <input autocomplete="email" id="email" name="email" placeholder="आपका ईमेल पता" type="email"/>
@@ -363,7 +385,24 @@ html[lang="hi"] .eyebrow, html[lang="hi"] .who-tag, html[lang="hi"] footer h4 { 
 <p class="caption"><em>सिर्फ़ उदाहरण के लिए। ऐप की अंतिम स्क्रीन अलग दिख सकती हैं।</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">इसे अलग क्या बनाता है</p><h2>एक रेसिपी, हर उम्र के लिए तैयार</h2>
+<p>कोई डिश चुनें या अपनी रेसिपी लाएँ। NannyPal हर उम्र के लिए ज़रूरी बातें निकाल लेता है, ताकि आपके हेल्पर को पता रहे कि टेबल पर हर इंसान के लिए क्या करना है। छोटों का खाना कैसे बनाएँ, यह आपको समझाना नहीं पड़ता।</p></div>
+<div class="ex-head"><span class="ex-chip">उदाहरण</span><strong>चिकन काचातोरे</strong><span class="ex-sub">एक रेसिपी, तीन रूप</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>शिशु</h3></div>
+<div class="box"><span class="box-tag">प्यूरी</span><p>सब कुछ पूरी तरह चिकना होने तक ब्लेंड करें। अगर बहुत गाढ़ा हो, तो थोड़ा माँ का दूध, फ़ॉर्मूला या पानी एक-एक चम्मच करके डालें। ठंडा होने दें और परोसने से पहले तापमान जाँच लें।</p></div>
+<div class="box"><span class="box-tag">बच्चे के हाथ से खाना (BLW)</span><p>चिकन ब्रेस्ट को टमाटर की ग्रेवी में लाल शिमला मिर्च के साथ परोसें।</p><ul class="fn"><li><b>चिकन ब्रेस्ट:</b> बड़ी नरम पट्टियाँ या पकड़ने लायक बड़ा टुकड़ा। मांस बहुत नरम हो, कभी सूखा नहीं।</li><li><b>लाल शिमला मिर्च:</b> नरम होने तक पकाकर, पतली लंबी फाँकों में काटें, जो बड़े की उँगली जितनी लंबी और मोटी हों।</li><li><b>ब्रेड:</b> किनारे हटाकर, नरम होने तक गरम करें, बड़ों की दो उँगलियों जितनी चौड़ी पट्टियों में, चिकन काचातोरे में डुबोने के लिए। कभी कुरकुरी नहीं। 12 महीने से छोटे बच्चे को सिर्फ़ एक छोटा टुकड़ा दें।</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>छोटा बच्चा</h3></div>
+<div class="box"><span class="box-tag">छोटा बच्चा</span><p>चिकन ब्रेस्ट को टमाटर की ग्रेवी में लाल शिमला मिर्च के साथ परोसें।</p><ul class="fn"><li><b>चिकन ब्रेस्ट:</b> पतले स्लाइस, रेशे या छोटे नरम टुकड़े।</li><li><b>लाल शिमला मिर्च:</b> नरम होने तक पकाकर, लगभग 1 सेमी के छोटे नरम टुकड़ों में काटें।</li><li><b>ब्रेड:</b> नरम होने तक गरम करें, लगभग 2 सेमी की पट्टियों या छोटे चौकोर टुकड़ों में, चिकन काचातोरे में डुबोने के लिए।</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>बड़े</h3></div>
+<div class="box"><span class="box-tag">परिवार का खाना</span><p>चिकन काचातोरे को गरम ब्रेड के साथ परोसें।</p><p class="adult-note">रेसिपी जैसी है वैसी ही। कुछ बदलने की ज़रूरत नहीं।</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>उदाहरण। ऐप में अंतिम शब्द अलग हो सकते हैं।</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">यह कैसे काम करता है</p><h2>एक बार प्लान करें। सबको पता रहे कि डिनर में क्या है।</h2></div>
 <ol class="steps">
@@ -373,34 +412,13 @@ html[lang="hi"] .eyebrow, html[lang="hi"] .who-tag, html[lang="hi"] footer h4 { 
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">इसे अलग क्या बनाता है</p><h2>एक रेसिपी, हर उम्र के लिए तैयार</h2>
-<p>कोई डिश चुनें या अपनी रेसिपी लाएँ। NannyPal हर उम्र के लिए ज़रूरी बातें निकाल लेता है, ताकि आपके हेल्पर को पता रहे कि टेबल पर हर इंसान के लिए क्या करना है। छोटों का खाना कैसे बनाएँ, यह आपको समझाना नहीं पड़ता।</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>शिशु: ज़्यादा नरम बनावट और छोटे टुकड़े, प्यूरी और बेबी-लेड वीनिंग के सुझावों के साथ</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>छोटे बच्चे: क्या नहीं डालना है और कैसे काटकर परोसना है</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>बड़े और पारिवारिक डिनर: रेसिपी जैसी है वैसी</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">इसे अलग क्या बनाता है</p><h2>न अनुवाद की झंझट, न "आपका मतलब क्या था?"</h2>
-<p>ज़्यादातर रेसिपी मान लेती हैं कि आपको डिश बनाना पहले से आता है, और उनमें ढेर सारे भारी-भरकम कुकिंग शब्द होते हैं। NannyPal पहले उन्हें सीधी, आसान भाषा में दोबारा लिखता है, फिर आपके हेल्पर की भाषा में पेश करता है।</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">पहले</span>
-<p class="step-text" style="color:var(--muted)">कटे हुए प्याज़ को ट्रांसलूसेंट होने तक सॉते कीजिए, फिर थोड़ा स्टॉक डालकर डीग्लेज़ कीजिए और रिड्यूस कीजिए।</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">बाद में, आसान शब्दों में</span>
-<p class="step-text">1. प्याज़ को 5 मिनट तेल में पकाइए।<br/>2. थोड़ा स्टॉक डालिए।<br/>3. तब तक चलाइए जब तक वह आधा न रह जाए।</p></div>
+<div class="mini-grid">
+<div class="card"><h3>न अनुवाद की झंझट, न "आपका मतलब क्या था?"</h3><p>रेसिपी पहले सरल शब्दों में दोबारा लिखी जाती हैं, फिर आपके सहायक की भाषा में दिखाई जाती हैं।</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">कटे प्याज़ को पारदर्शी होने तक भूनें, फिर स्टॉक डालकर तली खुरचें।</span><br/>प्याज़ को तेल में 5 मिनट पकाएँ। थोड़ा स्टॉक डालें।</p></div>
+<div class="card"><h3>शॉपिंग लिस्ट अपने आप बन जाती है</h3><p>यह हफ़्ते के प्लान से बनती है। आइटम अपने हेल्पर को सौंपें, जो स्टोर में उन्हें टिक करते हैं, इंटरनेट कनेक्शन के बिना भी।</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>ऐप जिस तरह की रीराइटिंग करता है, उसका एक उदाहरण। अंतिम ऐप में शब्द अलग हो सकते हैं।</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">इसे अलग क्या बनाता है</p><h2>शॉपिंग लिस्ट अपने आप बन जाती है</h2>
-<p>यह हफ़्ते के प्लान से बनती है। आइटम अपने हेल्पर को सौंपें, जो स्टोर में उन्हें टिक करते हैं, इंटरनेट कनेक्शन के बिना भी।</p></div>
 </div>
 </section>
 <section class="tint">

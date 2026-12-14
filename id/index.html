@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -348,7 +370,7 @@ html[lang="id"] body { overflow-wrap: break-word; }
 <div>
 <p class="eyebrow">Perencana menu untuk bayi, anak, dan seluruh rumah tangga</p>
 <h1 style="margin-top:14px">Rencana Anda, dalam <span class="t">bahasa</span> mereka.</h1>
-<p class="lead">NannyPal adalah perencana menu untuk keluarga yang punya asisten rumah tangga atau pengasuh. Anda merencanakan minggu itu satu kali. Setiap resep disesuaikan untuk bayi, balita, dan orang dewasa, ditulis ulang dengan kata-kata sederhana, dan ditampilkan dalam bahasa asisten Anda. Tanpa briefing, tanpa terjemahan, dan daftar belanja tersusun sendiri.</p>
+<p class="lead">NannyPal adalah perencana makanan untuk keluarga yang memiliki asisten rumah tangga. Pilih resep apa saja, dan aplikasi menyesuaikannya untuk bayi, balita, dan orang dewasa, supaya asisten Anda tahu persis cara menyiapkannya dengan aman. Langkah-langkahnya datang dengan kata-kata sederhana dan dalam bahasa asisten Anda, dan daftar belanja tersusun sendiri.</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Alamat email</label>
 <input autocomplete="email" id="email" name="email" placeholder="Alamat email Anda" type="email"/>
@@ -361,7 +383,24 @@ html[lang="id"] body { overflow-wrap: break-word; }
 <p class="caption"><em>Hanya ilustrasi. Tampilan layar aplikasi akhir bisa berbeda.</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">Apa bedanya</p><h2>Satu resep, siap untuk setiap usia</h2>
+<p>Pilih satu hidangan atau bawa resep Anda sendiri. NannyPal memilah hal-hal penting untuk tiap usia, sehingga asisten Anda tahu persis apa yang harus dilakukan untuk setiap orang di meja makan. Anda tidak perlu menjelaskan cara menyiapkan makanan untuk si kecil.</p></div>
+<div class="ex-head"><span class="ex-chip">Contoh</span><strong>Ayam cacciatore</strong><span class="ex-sub">Satu resep, tiga versi</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>Bayi</h3></div>
+<div class="box"><span class="box-tag">Puree</span><p>Blender semuanya sampai benar-benar halus. Jika terlalu kental, tambahkan sedikit ASI, susu formula, atau air, satu sendok setiap kali. Biarkan dingin dan periksa suhunya sebelum disajikan.</p></div>
+<div class="box"><span class="box-tag">Baby-led weaning</span><p>Sajikan dada ayam dengan paprika merah dalam saus tomat.</p><ul class="fn"><li><b>Dada ayam:</b> potongan panjang yang besar dan lunak, atau satu potongan besar untuk dipegang. Daging sangat empuk, tidak pernah kering.</li><li><b>Paprika merah:</b> dimasak sampai lunak, lalu dipotong memanjang tipis seukuran panjang dan tebal jari orang dewasa.</li><li><b>Roti:</b> tanpa kulit, dihangatkan sampai lunak, dipotong selebar dua jari orang dewasa, untuk dicelup ke ayam cacciatore. Jangan sampai renyah. Di bawah 12 bulan, beri hanya sepotong kecil.</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>Balita</h3></div>
+<div class="box"><span class="box-tag">Balita</span><p>Sajikan dada ayam dengan paprika merah dalam saus tomat.</p><ul class="fn"><li><b>Dada ayam:</b> irisan tipis, suwiran, atau potongan kecil yang empuk.</li><li><b>Paprika merah:</b> dimasak sampai lunak, lalu dipotong kecil-kecil yang lunak sekitar 1 cm.</li><li><b>Roti:</b> dihangatkan sampai lunak, dipotong memanjang atau kotak kecil sekitar 2 cm, untuk dicelup ke ayam cacciatore.</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>Dewasa</h3></div>
+<div class="box"><span class="box-tag">Makan malam keluarga</span><p>Sajikan ayam cacciatore dengan roti hangat.</p><p class="adult-note">Resep apa adanya. Tidak ada yang perlu diubah.</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>Contoh. Kata-kata di aplikasi akhir bisa berbeda.</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">Cara kerja</p><h2>Rencanakan sekali. Semua orang tahu menu makan malam.</h2></div>
 <ol class="steps">
@@ -371,34 +410,13 @@ html[lang="id"] body { overflow-wrap: break-word; }
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">Apa bedanya</p><h2>Satu resep, siap untuk setiap usia</h2>
-<p>Pilih satu hidangan atau bawa resep Anda sendiri. NannyPal memilah hal-hal penting untuk tiap usia, sehingga asisten Anda tahu persis apa yang harus dilakukan untuk setiap orang di meja makan. Anda tidak perlu menjelaskan cara menyiapkan makanan untuk si kecil.</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>Bayi: tekstur lebih lembut dan potongan lebih kecil, dengan saran puree dan baby-led weaning</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>Balita: apa yang dihindari serta cara memotong dan menyajikannya</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>Orang dewasa dan makan malam keluarga: resep apa adanya</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">Apa bedanya</p><h2>Tanpa terjemahan, tanpa "maksudnya apa?"</h2>
-<p>Kebanyakan resep menganggap Anda sudah bisa memasak hidangannya, lengkap dengan semua istilah memasak yang sulit. NannyPal menulis ulang dulu dengan bahasa yang sederhana dan jelas, lalu menerjemahkannya ke bahasa asisten Anda.</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">Sebelum</span>
-<p class="step-text" style="color:var(--muted)">Tumis bawang bombai iris sampai bening, deglaze dengan sedikit kaldu lalu kentalkan.</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">Sesudah, dalam kata-kata sederhana</span>
-<p class="step-text">1. Masak bawang dengan minyak selama 5 menit.<br/>2. Tambahkan sedikit kaldu.<br/>3. Aduk sampai tinggal setengah.</p></div>
+<div class="mini-grid">
+<div class="card"><h3>Tanpa terjemahan, tanpa "maksudnya apa?"</h3><p>Resep ditulis ulang dulu dengan kata-kata sederhana, lalu ditampilkan dalam bahasa asisten Anda.</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">Tumis bawang bombai dadu sampai transparan, lalu deglaze.</span><br/>Masak bawang dalam minyak selama 5 menit. Tambahkan sedikit kaldu.</p></div>
+<div class="card"><h3>Daftar belanja tersusun sendiri</h3><p>Daftar ini dibuat dari rencana mingguan. Tugaskan item ke asisten Anda, yang mencentangnya di toko, bahkan tanpa koneksi internet.</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>Contoh jenis penulisan ulang yang dilakukan aplikasi. Kata-katanya di aplikasi akhir bisa berbeda.</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">Apa bedanya</p><h2>Daftar belanja tersusun sendiri</h2>
-<p>Daftar ini dibuat dari rencana mingguan. Tugaskan item ke asisten Anda, yang mencentangnya di toko, bahkan tanpa koneksi internet.</p></div>
 </div>
 </section>
 <section class="tint">

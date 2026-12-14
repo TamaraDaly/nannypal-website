@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -348,7 +370,7 @@ html[lang="tl"] body { overflow-wrap: break-word; }
 <div>
 <p class="eyebrow">Meal planning para sa mga sanggol, bata at buong sambahayan</p>
 <h1 style="margin-top:14px">Ang plano mo, sa <span class="t">wika</span> nila.</h1>
-<p class="lead">Ang NannyPal ay meal planner para sa mga pamilyang may yaya, kasambahay o domestic helper. Minsan lang ang pagpaplano mo ng linggo. Ang bawat recipe ay iniangkop para sa sanggol, sa toddler at sa mga matatanda, isinulat muli sa simpleng salita at ipinapakita sa wika ng kasambahay mo. Walang paliwanag, walang pagsasalin, at kusang nabubuo ang shopping list.</p>
+<p class="lead">Ang NannyPal ay meal planner para sa mga pamilyang may katulong sa bahay. Pumili ng kahit anong recipe at iaangkop ito ng app para sa sanggol, toddler at mga matatanda, para alam na alam ng katulong ninyo kung paano ito ihahanda nang ligtas. Dumarating ang mga hakbang sa simpleng salita at sa wika ng katulong ninyo, at kusang nabubuo ang listahan ng pamimili.</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>
 <input autocomplete="email" id="email" name="email" placeholder="Ang email address mo" type="email"/>
@@ -361,7 +383,24 @@ html[lang="tl"] body { overflow-wrap: break-word; }
 <p class="caption"><em>Ilustrasyon lamang. Maaaring iba ang hitsura ng mga huling screen ng app.</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">Ano ang nagpapaiba rito</p><h2>Isang recipe, handa para sa bawat edad</h2>
+<p>Pumili ng putahe o dalhin ang sarili mo. Kinukuha ng NannyPal ang mahalaga para sa bawat edad, kaya alam ng kasambahay mo kung ano mismo ang gagawin para sa bawat kasama sa mesa. Hindi mo na kailangang ipaliwanag kung paano ihanda ang pagkain ng maliliit.</p></div>
+<div class="ex-head"><span class="ex-chip">Halimbawa</span><strong>Chicken cacciatore</strong><span class="ex-sub">Isang recipe, tatlong bersyon</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>Sanggol</h3></div>
+<div class="box"><span class="box-tag">Purée</span><p>I-blend ang lahat hanggang sa tuluyang pino. Kung masyadong malapot, dagdagan ng kaunting gatas ng ina, formula o tubig, isang kutsara bawat beses. Palamigin at tingnan ang init bago ihain.</p></div>
+<div class="box"><span class="box-tag">Baby-led</span><p>Ihain ang chicken breast na may pulang bell pepper sa tomato sauce.</p><ul class="fn"><li><b>Chicken breast:</b> malalaki at malambot na piraso o isang malaking piraso na mahahawakan. Napakalambot ng karne, hindi kailanman tuyo.</li><li><b>Pulang bell pepper:</b> lutuin hanggang lumambot, saka hiwain nang pahaba at manipis, kasinghaba at kasingkapal ng daliri ng matanda.</li><li><b>Tinapay:</b> alisin ang gilid, initin hanggang lumambot, hiwain nang kasinglapad ng dalawang daliri ng matanda, isawsaw sa chicken cacciatore. Hindi kailanman malutong. Bago mag-12 buwan, maliit na piraso lang ang ibigay.</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>Toddler</h3></div>
+<div class="box"><span class="box-tag">Toddler</span><p>Ihain ang chicken breast na may pulang bell pepper sa tomato sauce.</p><ul class="fn"><li><b>Chicken breast:</b> manipis na hiwa, hibla o maliliit na malambot na piraso.</li><li><b>Pulang bell pepper:</b> lutuin hanggang lumambot, saka hiwain sa maliliit at malambot na piraso na mga 1 cm.</li><li><b>Tinapay:</b> initin hanggang lumambot, hiwain sa mga piraso o maliliit na parisukat na mga 2 cm, isawsaw sa chicken cacciatore.</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>Mga matatanda</h3></div>
+<div class="box"><span class="box-tag">Hapunan ng pamilya</span><p>Ihain ang chicken cacciatore na may mainit na tinapay.</p><p class="adult-note">Ang recipe ay gaya ng dati. Walang babaguhin.</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>Halimbawa. Maaaring iba ang huling wording sa app.</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">Paano ito gumagana</p><h2>Magplano nang isang beses. Alam ng lahat kung ano ang hapunan.</h2></div>
 <ol class="steps">
@@ -371,34 +410,13 @@ html[lang="tl"] body { overflow-wrap: break-word; }
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">Ano ang nagpapaiba rito</p><h2>Isang recipe, handa para sa bawat edad</h2>
-<p>Pumili ng putahe o dalhin ang sarili mo. Kinukuha ng NannyPal ang mahalaga para sa bawat edad, kaya alam ng kasambahay mo kung ano mismo ang gagawin para sa bawat kasama sa mesa. Hindi mo na kailangang ipaliwanag kung paano ihanda ang pagkain ng maliliit.</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>Sanggol: mas malambot na texture at mas maliliit na piraso, may mungkahi sa purée at baby-led weaning</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>Toddler: ano ang iiwasan at paano hihiwain at ihahain</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>Matatanda at hapunan ng pamilya: ang recipe kung ano ito</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">Ano ang nagpapaiba rito</p><h2>Walang pagsasalin, walang "ano'ng ibig mong sabihin?"</h2>
-<p>Karamihan ng recipe ay inaakalang marunong ka nang magluto ng putahe, kasama ang lahat ng mahihirap na salita sa pagluluto. Isinusulat muna ito ng NannyPal sa simple at malinaw na wika, saka inilalagay sa wika ng kasambahay mo.</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">Dati</span>
-<p class="step-text" style="color:var(--muted)">Igisa ang hiniwang sibuyas hanggang maging transparent, i-deglaze ng kaunting stock at i-reduce.</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">Pagkatapos, sa simpleng salita</span>
-<p class="step-text">1. Lutuin ang sibuyas sa mantika nang 5 minuto.<br/>2. Magdagdag ng kaunting stock.<br/>3. Haluin hanggang maging kalahati na lang.</p></div>
+<div class="mini-grid">
+<div class="card"><h3>Walang pagsasalin, walang "ano'ng ibig mong sabihin?"</h3><p>Isinusulat muna ang mga recipe sa simpleng salita, saka ipinapakita sa wika ng katulong ninyo.</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">Igisa ang tinadtad na sibuyas hanggang maging transparent, saka i-deglaze.</span><br/>Lutuin ang sibuyas sa mantika nang 5 minuto. Dagdagan ng kaunting sabaw.</p></div>
+<div class="card"><h3>Kusang nabubuo ang shopping list</h3><p>Nabubuo ito mula sa plano ng linggo. Mag-assign ng mga item sa kasambahay mo, na magtitick nito sa tindahan, kahit walang internet connection.</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>Isang halimbawa ng uri ng pagsusulat muli na ginagawa ng app. Maaaring iba ang mga salita sa huling app.</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">Ano ang nagpapaiba rito</p><h2>Kusang nabubuo ang shopping list</h2>
-<p>Nabubuo ito mula sa plano ng linggo. Mag-assign ng mga item sa kasambahay mo, na magtitick nito sa tindahan, kahit walang internet connection.</p></div>
 </div>
 </section>
 <section class="tint">

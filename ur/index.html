@@ -217,6 +217,28 @@ section.tint { background: var(--surface); margin-inline: -20px; padding-inline:
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
 :root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
 @media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
+.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
+.ex-sub { color: var(--muted); font-size: 0.95rem; }
+.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
+.age-top { display: flex; align-items: center; gap: 14px; }
+.age-top h3 { margin: 0; }
+.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
+.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
+.age-card.a3 .box-tag { color: #A66A06; }
+.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
+.adult-note { color: var(--muted); }
+.age-card .box .adult-note { font-weight: 500; }
+.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.mini-grid .card { display: grid; gap: 10px; align-content: start; }
+.mini-grid h3 { margin: 0; }
+.mini-ex { font-size: 0.95rem; }
+@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
 .steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
 .steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
@@ -352,7 +374,7 @@ html[lang="ur"] .lead, html[lang="ur"] p.lead { line-height: 1.8; }
 <div>
 <p class="eyebrow">بچوں، ننھے بچوں اور پورے گھر کے لیے میل پلاننگ</p>
 <h1 style="margin-top:14px">آپ کا پلان، ان کی <span class="t">زبان</span> میں۔</h1>
-<p class="lead">NannyPal ان خاندانوں کے لیے میل پلانر ہے جن کے گھر میں گھریلو مددگار ہے۔ ہفتے کا منصوبہ آپ ایک بار بناتے ہیں۔ ہر ترکیب شیرخوار، چھوٹے بچے اور بڑوں کے مطابق ڈھل جاتی ہے، آسان الفاظ میں دوبارہ لکھی جاتی ہے اور آپ کے مددگار کی زبان میں دکھائی جاتی ہے۔ نہ سمجھانے کا جھنجھٹ، نہ ترجمے کا، اور خریداری کی فہرست خود بن جاتی ہے۔</p>
+<p class="lead">NannyPal ان گھرانوں کے لیے کھانے کی منصوبہ بندی کی ایپ ہے جن کے ہاں گھر میں مدد کرنے والا یا والی ہو۔ کوئی بھی ترکیب چنیں اور ایپ اسے شیرخوار، چھوٹے بچے اور بڑوں کے لیے ڈھال دیتی ہے، تاکہ آپ کے مددگار کو بالکل معلوم ہو کہ اسے محفوظ طریقے سے کیسے بنانا ہے۔ مراحل آسان الفاظ میں اور آپ کے مددگار کی زبان میں آتے ہیں، اور خریداری کی فہرست خود بخود بن جاتی ہے۔</p>
 <form class="signup" id="waitlist" novalidate="">
 <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">ای میل ایڈریس</label>
 <input autocomplete="email" id="email" name="email" placeholder="آپ کا ای میل ایڈریس" type="email"/>
@@ -365,7 +387,24 @@ html[lang="ur"] .lead, html[lang="ur"] p.lead { line-height: 1.8; }
 <p class="caption"><em>صرف مثال کے لیے۔ ایپ کی حتمی اسکرینیں مختلف ہو سکتی ہیں۔</em></p>
 </div>
 </div>
-<section class="tint" id="how">
+<section class="tint">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">یہ مختلف کیوں ہے</p><h2>ایک ترکیب، ہر عمر کے لیے تیار</h2>
+<p>کوئی ڈش چنیں یا اپنی ترکیب لائیں۔ NannyPal ہر عمر کے لیے ضروری باتیں نکال لیتا ہے، تاکہ آپ کے مددگار کو معلوم ہو کہ میز پر ہر فرد کے لیے کیا کرنا ہے۔ چھوٹوں کا کھانا کیسے بنانا ہے، یہ آپ کو سمجھانا نہیں پڑتا۔</p></div>
+<div class="ex-head"><span class="ex-chip">مثال</span><strong>چکن کاچیاتورے</strong><span class="ex-sub">ایک ترکیب، تین صورتیں</span></div>
+<div class="age-grid ex">
+<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>شیرخوار</h3></div>
+<div class="box"><span class="box-tag">پیوری</span><p>سب کچھ بالکل ہموار ہونے تک بلینڈ کریں۔ اگر بہت گاڑھا ہو تو تھوڑا ماں کا دودھ، فارمولا یا پانی ایک ایک چمچ کر کے ڈالیں۔ ٹھنڈا ہونے دیں اور پیش کرنے سے پہلے درجۂ حرارت جانچ لیں۔</p></div>
+<div class="box"><span class="box-tag">بچے کے خود کھانے کا طریقہ (BLW)</span><p>چکن بریسٹ کو ٹماٹر کی چٹنی میں لال شملہ مرچ کے ساتھ پیش کریں۔</p><ul class="fn"><li><b>چکن بریسٹ:</b> بڑی نرم پٹیاں یا پکڑنے کے لیے بڑا ٹکڑا۔ گوشت بہت نرم ہو، کبھی سوکھا نہیں۔</li><li><b>لال شملہ مرچ:</b> نرم ہونے تک پکائیں، پھر باریک لمبی قاشوں میں کاٹیں، جو بڑے کی انگلی جتنی لمبی اور موٹی ہوں۔</li><li><b>ڈبل روٹی:</b> کنارے ہٹا کر، نرم ہونے تک گرم کریں، بڑے کی دو انگلیوں جتنی چوڑی پٹیوں میں، چکن کاچیاتورے میں ڈبونے کے لیے۔ کبھی کرارا نہیں۔ 12 ماہ سے کم عمر کو صرف ایک چھوٹا ٹکڑا دیں۔</li></ul></div></div>
+<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>چھوٹا بچہ</h3></div>
+<div class="box"><span class="box-tag">چھوٹا بچہ</span><p>چکن بریسٹ کو ٹماٹر کی چٹنی میں لال شملہ مرچ کے ساتھ پیش کریں۔</p><ul class="fn"><li><b>چکن بریسٹ:</b> پتلے قتلے، ریشے یا چھوٹے نرم ٹکڑے۔</li><li><b>لال شملہ مرچ:</b> نرم ہونے تک پکائیں، پھر تقریباً 1 سینٹی میٹر کے چھوٹے نرم ٹکڑوں میں کاٹیں۔</li><li><b>ڈبل روٹی:</b> نرم ہونے تک گرم کریں، تقریباً 2 سینٹی میٹر کی پٹیوں یا چھوٹے چوکور ٹکڑوں میں، چکن کاچیاتورے میں ڈبونے کے لیے۔</li></ul></div></div>
+<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>بڑے</h3></div>
+<div class="box"><span class="box-tag">خاندان کا کھانا</span><p>چکن کاچیاتورے کو گرم ڈبل روٹی کے ساتھ پیش کریں۔</p><p class="adult-note">ترکیب جیسی ہے ویسی ہی۔ کچھ بدلنے کی ضرورت نہیں۔</p></div></div>
+</div>
+<p class="caption" style="margin-top:14px"><em>مثال۔ ایپ میں حتمی الفاظ مختلف ہو سکتے ہیں۔</em></p>
+</div>
+</section>
+<section id="how">
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">یہ کیسے کام کرتا ہے</p><h2>ایک بار منصوبہ بنائیں۔ سب کو معلوم ہو کہ رات کا کھانا کیا ہے۔</h2></div>
 <ol class="steps">
@@ -375,34 +414,13 @@ html[lang="ur"] .lead, html[lang="ur"] p.lead { line-height: 1.8; }
 </ol>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">یہ مختلف کیوں ہے</p><h2>ایک ترکیب، ہر عمر کے لیے تیار</h2>
-<p>کوئی ڈش چنیں یا اپنی ترکیب لائیں۔ NannyPal ہر عمر کے لیے ضروری باتیں نکال لیتا ہے، تاکہ آپ کے مددگار کو معلوم ہو کہ میز پر ہر فرد کے لیے کیا کرنا ہے۔ چھوٹوں کا کھانا کیسے بنانا ہے، یہ آپ کو سمجھانا نہیں پڑتا۔</p></div>
-<div class="age-grid">
-<div class="age-card a1"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><p>شیرخوار: نرم ساخت اور چھوٹے ٹکڑے، پیوری اور بیبی لیڈ ویننگ کی تجاویز کے ساتھ</p></div>
-<div class="age-card a2"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><p>چھوٹا بچہ: کیا نہیں ڈالنا اور کیسے کاٹ کر پیش کرنا ہے</p></div>
-<div class="age-card a3"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><p>بڑے اور خاندانی ڈنر: ترکیب جیسی ہے ویسی</p></div>
-</div>
-</div>
-</section>
 <section class="tint">
 <div class="wrap">
-<div class="section-head"><p class="eyebrow">یہ مختلف کیوں ہے</p><h2>نہ ترجمے کی فکر، نہ "آپ کا مطلب کیا تھا؟"</h2>
-<p>زیادہ تر ترکیبیں فرض کر لیتی ہیں کہ آپ کو ڈش پکانی آتی ہے، پکانے کے تمام مشکل الفاظ سمیت۔ NannyPal پہلے اسے سادہ اور صاف زبان میں دوبارہ لکھتا ہے، پھر آپ کے مددگار کی زبان میں پیش کرتا ہے۔</p></div>
-<div class="two-col">
-<div class="card"><span class="who-tag" style="justify-self:start;background:var(--line);color:var(--muted)">پہلے</span>
-<p class="step-text" style="color:var(--muted)">کٹے ہوئے پیاز کو شفاف ہونے تک بھونیں، تھوڑے اسٹاک سے ڈی گلیز کریں اور گاڑھا کریں۔</p></div>
-<div class="card helper-c"><span class="who-tag" style="justify-self:start;background:var(--teal-soft);color:var(--teal-ink)">پھر، سادہ الفاظ میں</span>
-<p class="step-text">1. پیاز کو تیل میں 5 منٹ پکائیں۔<br/>2. تھوڑا سا اسٹاک ڈالیں۔<br/>3. آدھا رہ جانے تک ہلائیں۔</p></div>
+<div class="mini-grid">
+<div class="card"><h3>نہ ترجمے کی فکر، نہ "آپ کا مطلب کیا تھا؟"</h3><p>ترکیبیں پہلے آسان الفاظ میں دوبارہ لکھی جاتی ہیں، پھر آپ کے مددگار کی زبان میں دکھائی جاتی ہیں۔</p>
+<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">کٹے ہوئے پیاز کو شفاف ہونے تک بھونیں، پھر شوربہ ڈال کر کھرچ لیں۔</span><br/>پیاز کو تیل میں 5 منٹ پکائیں۔ تھوڑا شوربہ ڈالیں۔</p></div>
+<div class="card"><h3>خریداری کی فہرست خود بن جاتی ہے</h3><p>یہ ہفتے کے منصوبے سے بنتی ہے۔ اشیا اپنے مددگار کو سونپیں، جو دکان میں انہیں ٹک کرتے ہیں، انٹرنیٹ کنکشن کے بغیر بھی۔</p></div>
 </div>
-<p class="caption" style="margin-top:14px"><em>اس طرح کی دوبارہ تحریر کی ایک مثال جو ایپ کرتی ہے۔ حتمی ایپ میں الفاظ مختلف ہو سکتے ہیں۔</em></p>
-</div>
-</section>
-<section>
-<div class="wrap" style="max-width:720px">
-<div class="section-head" style="margin:0"><p class="eyebrow">یہ مختلف کیوں ہے</p><h2>خریداری کی فہرست خود بن جاتی ہے</h2>
-<p>یہ ہفتے کے منصوبے سے بنتی ہے۔ اشیا اپنے مددگار کو سونپیں، جو دکان میں انہیں ٹک کرتے ہیں، انٹرنیٹ کنکشن کے بغیر بھی۔</p></div>
 </div>
 </section>
 <section class="tint">
