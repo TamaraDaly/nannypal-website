@@ -53,7 +53,7 @@ h1,h2,h3,.screen h3{font-family:"Bricolage Grotesque",Figtree,-apple-system,sans
 .card ul{list-style:none;padding:0}.card li{position:relative;padding-left:22px;margin-bottom:9px;color:var(--mut);line-height:1.4;font-size:16px}.card li:before{content:"";position:absolute;left:2px;top:.32em;width:6px;height:10px;border:solid var(--p);border-width:0 2px 2px 0;transform:rotate(45deg) scale(.8)}.card.hl li{color:#fff}.card.hl li:before{border-color:#fff}
 .fl{font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;font-size:17px;line-height:1;font-weight:400}
 /* STORY */
-.story{position:relative;height:954vh;background:linear-gradient(180deg,var(--lav) 0,var(--lav) 60%,#fff 100%)}
+.story{position:relative;height:640vh;background:linear-gradient(180deg,var(--lav) 0,var(--lav) 60%,#fff 100%)}
 .story .stick{position:sticky;top:0;height:100vh;padding-top:76px!important;box-sizing:border-box;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;padding:0 7vw;gap:4vw}
 .txt{position:relative;height:68vh}
 .step{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(30px);transition:.7s ease}
@@ -135,6 +135,7 @@ body[data-tr=glide] .screen.past{transform:translate3d(0,-56px,0)}
 body[data-tr=glide] .screen.on{transform:translate3d(0,0,0);transition:opacity .5s ease .08s,transform .75s cubic-bezier(.22,.8,.2,1)}
 .dots i{transition:width .45s cubic-bezier(.22,.8,.2,1),background-color .45s ease}
 @media(prefers-reduced-motion:reduce){body[data-tr=glide] .screen,.step,.it{will-change:auto}}
+.screen{padding-top:calc(64px/var(--k,1))!important}.sub2{margin:14px 0 18px!important}@media(max-width:760px){.pt .cs{display:block;max-width:5.2em;margin:0 auto}}
 
 /* ---- shared site additions (header menu, form, inner pages, languages) ---- */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -218,3 +219,4 @@ html[lang=ar] .pt th,html[lang=ur] .pt th,html[lang=ar] .cols h4,html[lang=ur] .
 .screen .tag .fli{width:11px;height:8px;margin-right:4px;vertical-align:-1px;box-shadow:none;border-radius:1.5px}
 @media(min-width:801px) and (max-height:640px){.stage .phone{min-width:0}.step h2{font-size:clamp(28px,6.2vh,44px);margin-bottom:10px}.step .k{margin-bottom:8px}.step p{font-size:clamp(14px,2.7vh,18px)}.step ul{margin-top:12px}.step li{font-size:clamp(13px,2.4vh,16px);margin-bottom:6px}.dots{bottom:3vh}}
 nav{background:rgba(255,255,255,.96)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transform:translateZ(0)}
+nav{background:#fbfaff!important}
