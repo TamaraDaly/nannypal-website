@@ -147,18 +147,20 @@ scs.forEach(function(sc){
 function tick(){const y=scrollY,vh=innerHeight,pw=ph.offsetWidth,bb=bbg.parentElement.getBoundingClientRect();
  hbg.style.transform=`translate3d(0,${y*.25}px,0) scale(${1+y/vh*.08})`;
  const r=story.getBoundingClientRect(),tot=r.height-vh,p=Math.min(1,Math.max(0,(-r.top)/tot));
- let si=Math.min(7,Math.floor(p*8));if(cur>=0&&si!==cur&&p*8>cur-.1&&p*8<cur+1.1)si=cur;set(si);const q=Math.min(1,p*8-si);
+ let si=Math.min(7,Math.floor(p*8));if(cur>=0&&si!==cur&&p*8>cur-.1&&p*8<cur+1.1)si=cur;set(si);const q=Math.max(0,Math.min(1,p*8-si));
  if(si===2){setDay(Math.min(4,Math.floor(q*5)))}
- const sc=scr[si],its=[...sc.querySelectorAll('.sh,.row,.box,.tr,.sl,.btnp')];if(si===1){document.getElementById('pEgg').classList.toggle('on',q>.2);document.getElementById('pNuts').classList.toggle('on',q>.5);document.getElementById('pCheck').classList.toggle('v',q>.2)}
- if(si===6){const sls=[...sc.querySelectorAll('.sl')];const n=Math.min(sls.length,Math.floor(q*(sls.length+1.2)));sls.forEach((e,i)=>e.classList.toggle('d',i<n))}
- if(si===7){const ci=Math.min(2,Math.floor(q*3));[...document.querySelectorAll('#cwrap .cp')].forEach((e,j)=>e.classList.toggle('on',j===ci));[...document.querySelectorAll('#cchips i')].forEach((c,j)=>c.classList.toggle('a',j===ci));document.getElementById('cbtn').textContent=ci===1?'Import this text':'Read the recipe'}
- if(si===0||si===4||si===5){its.forEach(e=>e.classList.add('it'));
- const vis=Math.min(its.length,3+Math.floor(q*its.length/0.4));its.forEach((e,i)=>e.classList.toggle('v',i<vis));}
+ const sc=scr[si],its=[...sc.querySelectorAll('.sh,.row,.box,.tr,.sl,.btnp')];
+ 
+ 
+ 
  if(si===3){const vb=[...document.querySelectorAll('#vwrap .vb')],idx=Math.min(2,Math.floor(q*3)),lq=q*3-idx;
   vb.forEach((e,j)=>e.classList.toggle('on',j===idx));
   [...document.querySelectorAll('#vchips i')].forEach((c,j)=>c.classList.toggle('a',j===idx));}
+ if(si===7){const ci=Math.min(2,Math.floor(q*3));[...document.querySelectorAll('#cwrap .cp')].forEach((e,j)=>e.classList.toggle('on',j===ci));[...document.querySelectorAll('#cchips i')].forEach((c,j)=>c.classList.toggle('a',j===ci));document.getElementById('cbtn').textContent=ci===1?'Import this text':'Read the recipe'}
  if(ph._pw!==pw){ph._pw=pw;ph.style.setProperty('--z',pw/265)}
  bbg.style.transform=`translate3d(0,${(bb.top)*-.2}px,0)`}
+document.getElementById('pEgg').classList.add('on');document.getElementById('pNuts').classList.add('on');document.getElementById('pCheck').classList.add('v');
+{const sl=[...document.querySelectorAll('.stage .sl')];sl.forEach((e,i)=>e.classList.toggle('d',i<Math.ceil(sl.length/2)))}
 let _raf=0;addEventListener('scroll',function(){if(!_raf)_raf=requestAnimationFrame(function(){_raf=0;tick()})},{passive:true});tick();
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.3});$('.rv').forEach(e=>io.observe(e));
 (function(){var t=document.querySelector('.pt'),h=t.querySelector('th');function f(){var nav=document.querySelector('nav').offsetHeight;t.style.setProperty('--nav',nav+'px');t.parentNode.style.setProperty('--nav',nav+'px');var r=h.getBoundingClientRect(),b=t.getBoundingClientRect();t.classList.toggle('sc',r.top<=nav+1&&b.bottom>nav+r.height+20)}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();(function(){var mq=matchMedia('(max-width:800px)'),st=document.querySelector('.story .stick'),txt=document.querySelector('.txt'),ph=document.querySelector('.stage .phone'),sp=[].slice.call(document.querySelectorAll('.step'));

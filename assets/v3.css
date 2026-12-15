@@ -53,7 +53,7 @@ h1,h2,h3,.screen h3{font-family:"Bricolage Grotesque",Figtree,-apple-system,sans
 .card ul{list-style:none;padding:0}.card li{position:relative;padding-left:22px;margin-bottom:9px;color:var(--mut);line-height:1.4;font-size:16px}.card li:before{content:"";position:absolute;left:2px;top:.32em;width:6px;height:10px;border:solid var(--p);border-width:0 2px 2px 0;transform:rotate(45deg) scale(.8)}.card.hl li{color:#fff}.card.hl li:before{border-color:#fff}
 .fl{font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;font-size:17px;line-height:1;font-weight:400}
 /* STORY */
-.story{position:relative;height:1040vh;background:linear-gradient(180deg,var(--lav) 0,var(--lav) 60%,#fff 100%)}
+.story{position:relative;height:720vh;background:linear-gradient(180deg,var(--lav) 0,var(--lav) 60%,#fff 100%)}
 .story .stick{position:sticky;top:0;height:100vh;padding-top:76px!important;box-sizing:border-box;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;padding:0 7vw;gap:4vw}
 .txt{position:relative;height:68vh}
 .step{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(30px);transition:.7s ease}
