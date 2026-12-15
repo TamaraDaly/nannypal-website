@@ -29,6 +29,7 @@ def seg_elements(soup):
             if isinstance(ch, (Comment,)) or isinstance(ch, NavigableString): continue
             if ch.name in SKIP_TAGS: continue
             if "lang-menu" in (ch.get("class") or []): continue
+            if ch.get("translate") == "no": continue
             cls = set(ch.get("class") or [])
             txt = ch.get_text(" ", strip=True)
             if not txt: continue
@@ -49,6 +50,7 @@ def attr_targets(soup):
     out = []
     for el in soup.body.find_all(True):
         if el.name in SKIP_TAGS: continue
+        if el.get("translate") == "no" or el.find_parent(attrs={"translate": "no"}): continue
         for a in ATTRS:
             v = el.get(a)
             if v and LATIN.search(v) and "@" not in v: out.append((el, a, v.strip()))

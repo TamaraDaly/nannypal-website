@@ -2,6 +2,7 @@
 <html dir="rtl" lang="ar">
 <head>
 <meta charset="utf-8"/>
+<meta content="light" name="color-scheme"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>نانيبال | مُخطِّط وجبات للأسر ومساعديهم المنزليين</title>
 <meta content="نانيبال مُخطِّط وجبات للرضّع والأطفال والعائلة كلها، مصمَّم للأسر التي لديها مربٍّ أو مساعد منزلي. تُكيَّف الوصفات للرضّع والأطفال الصغار والكبار وتُكتب بكلمات بسيطة بلغة مساعدك. انضم إلى قائمة انتظار آيفون." name="description"/>
@@ -86,274 +87,11 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "نانيبال", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS", "description": "مُخطِّط وجبات للرضّع والأطفال والأسرة كلها، للبيوت التي فيها مربٍّ أو مساعد منزلي. يخطّط أحد الوالدين للأسبوع، ويحصل المساعدون على وصفات مبسّطة بكلمات بسيطة مع قوائم التسوق، بالإنجليزية ولغتهم.", "url": "https://getnannypal.app/ar/", "inLanguage": ["en", "ar", "fr", "es", "hi", "ur", "ru"]}</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=Figtree:wght@400;500;600&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<style>
-/* Layout: left-aligned editorial pages on a lavender-tinted ground. Lavender = parent, teal = helper, used the same way the app uses them. */
-:root {
-  --bg: #FBFAFE;
-  --surface: #FFFFFF;
-  --ink: #1F1B2E;
-  --muted: #5F5A75;
-  --line: #E4E0F0;
-  --lav: #5B4BB0;
-  --lav-soft: #ECE8F9;
-  --lav-ink: #43378A;
-  --teal: #13756E;
-  --teal-soft: #DDF1EE;
-  --teal-ink: #0E5B55;
-  --sun: #F0B44C;
-  --btn-ink: #FFFFFF; --bar-shadow: rgba(31, 27, 46, 0.22);
-  --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-arabic: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", system-ui, sans-serif;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #14121F; --surface: #1D1A2C; --ink: #F1EEFA; --muted: #A9A4C2; --line: #2E2A45;
-    --lav: #7666D8; --lav-soft: #2A2450; --lav-ink: #C9C1F6;
-    --teal: #2FA79D; --teal-soft: #163A38; --teal-ink: #8EDDD4;
-    --sun: #F0B44C; --btn-ink: #FFFFFF; --bar-shadow: rgba(0, 0, 0, 0.6);
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #14121F; --surface: #1D1A2C; --ink: #F1EEFA; --muted: #A9A4C2; --line: #2E2A45;
-  --lav: #7666D8; --lav-soft: #2A2450; --lav-ink: #C9C1F6;
-  --teal: #2FA79D; --teal-soft: #163A38; --teal-ink: #8EDDD4;
-  --sun: #F0B44C; --btn-ink: #FFFFFF; --bar-shadow: rgba(0, 0, 0, 0.6);
-  color-scheme: dark;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-body {
-  margin: 0; background: var(--bg); color: var(--ink);
-  font-family: var(--font-body); font-size: 17px; line-height: 1.6;
-  padding-inline: 20px;
-}
-h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
-h1 { font-size: clamp(2.4rem, 7vw, 4.1rem); font-weight: 700; }
-h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 700; }
-h3 { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em; }
-p { margin: 0; }
-a { color: var(--lav-ink); text-underline-offset: 3px; }
-a:hover { color: var(--lav); }
-:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
-.wrap { max-width: 1080px; margin-inline: auto; }
-.narrow { max-width: 700px; }
-.eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-
-/* header */
-.site-bar { position: sticky; top: 0; z-index: 50; margin-inline: -20px; padding-inline: 20px; background: var(--bg); background: color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter: saturate(1.4) blur(12px); backdrop-filter: saturate(1.4) blur(12px); transition: box-shadow .2s ease; }
-.site-bar.is-stuck { box-shadow: 0 1px 0 var(--line), 0 8px 18px -8px var(--bar-shadow); }
-.site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-block: 14px; }
-.brand { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; text-decoration: none; color: var(--ink); letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; }
-.brand:hover { color: var(--ink); }
-.brand-logo { display: block; height: 40px; width: auto; }
-footer .brand-logo { height: 34px; }
-@media (max-width: 420px) { .brand-logo { height: 34px; } }
-.nav { display: flex; gap: 6px 22px; flex-wrap: wrap; align-items: center; font-size: 0.95rem; }
-.nav a { color: var(--ink); text-decoration: none; padding-block: 6px; border-bottom: 2px solid transparent; }
-.nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--lav); color: var(--ink); }
-.nav .pill { background: var(--lav); color: var(--btn-ink); border-radius: 999px; padding: 8px 16px; border: 0; }
-.nav details.lang-menu { position: relative; border: 0; padding: 0; max-width: none; }
-.lang-menu summary { list-style: none; cursor: pointer; display: inline-flex; justify-content: flex-start; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-family: var(--font-body); font-weight: 400; font-size: 0.9rem; color: var(--ink); user-select: none; }
-.lang-menu summary::-webkit-details-marker { display: none; }
-.lang-menu summary::after, .lang-menu[open] summary::after { content: ""; flex: none; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-inline-start: 2px; color: inherit; font-size: 0; }
-.lang-menu summary:hover, .lang-menu[open] summary { border-color: var(--lav); }
-.lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); z-index: 30; display: grid; grid-template-columns: repeat(2, max-content); gap: 2px 4px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 30px rgba(40,30,100,.14); }
-.nav .lang-list a { padding: 9px 12px; border-bottom: 0; border-radius: 9px; white-space: nowrap; display: flex; align-items: center; gap: 9px; }
-.lang-menu .lf { width: 20px; height: 14px; object-fit: cover; border-radius: 2px; flex: none; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
-.nav .lang-list a:hover, .nav .lang-list a[aria-current="true"] { background: var(--lav-soft); }
-.nav .pill:hover { background: var(--lav-ink); color: var(--btn-ink); }
-
-/* hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 40px 72px; }
-.hero p.lead { font-size: 1.2rem; color: var(--muted); margin-top: 20px; max-width: 34em; }
-.hero h1 span.t { color: var(--teal); }
-.hero h1 span.l { color: var(--lav); }
-.signup { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
-.signup input[type="email"] { flex: 1 1 220px; min-width: 0; font: inherit; padding: 14px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); }
-.signup input[type="email"]::placeholder { color: var(--muted); }
-.btn { font: inherit; font-weight: 600; background: var(--lav); color: var(--btn-ink); border: 0; padding: 14px 22px; border-radius: 12px; cursor: pointer; text-decoration: none; display: inline-block; }
-.btn:hover { background: var(--lav-ink); color: var(--btn-ink); }
-.btn.ghost { background: transparent; color: var(--lav-ink); border: 1.5px solid var(--line); }
-.btn.ghost:hover { background: var(--lav-soft); color: var(--lav-ink); }
-.form-note { font-size: 0.9rem; color: var(--muted); margin-top: 10px; min-height: 1.4em; }
-.badge-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
-.chip { font-size: 0.85rem; padding: 5px 12px; border-radius: 999px; background: var(--lav-soft); color: var(--lav-ink); font-weight: 500; }
-.chip.teal { background: var(--teal-soft); color: var(--teal-ink); }
-
-/* demo cards */
-.demo { display: grid; gap: 14px; }
-.step-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: 20px; padding: 20px 22px; }
-.step-card .who { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
-.who-tag { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
-.parent .who-tag { background: var(--lav-soft); color: var(--lav-ink); }
-.helper .who-tag { background: var(--teal-soft); color: var(--teal-ink); }
-.parent { border-top: 5px solid var(--lav); }
-.helper { border-top: 5px solid var(--teal); }
-.dish { font-size: 0.85rem; color: var(--muted); }
-.step-text { font-size: 1.15rem; line-height: 1.5; }
-.step-text[dir="rtl"] { font-family: var(--font-arabic); font-size: 1.25rem; text-align: right; }
-.lang-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
-.lang-tabs button { font: inherit; font-size: 0.85rem; padding: 5px 12px; border-radius: 999px; border: 1.5px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
-.lang-tabs button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
-.caption { font-size: 0.82rem; color: var(--muted); }
-
-/* sections */
-section { padding-block: 64px; }
-section.tint { background: var(--surface); margin-inline: -20px; padding-inline: 20px; border-block: 1px solid var(--line); }
-.section-head { max-width: 640px; margin-bottom: 36px; display: grid; gap: 12px; }
-.section-head p { color: var(--muted); }
-.age-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 28px; }
-.age-card { --c: var(--lav); --bgc: var(--lav-soft); background: var(--surface); border: 1.5px solid var(--line); border-top: 5px solid var(--c); border-radius: 20px; padding: 24px; display: grid; gap: 14px; align-content: start; }
-.age-card.a2 { --c: var(--teal); --bgc: var(--teal-soft); }
-.age-card.a3 { --c: var(--sun); --bgc: rgba(240, 180, 76, 0.2); }
-.age-ico svg { width: 38px; height: 38px; flex: none; }
-.age-card p { margin: 0; color: var(--ink); font-weight: 500; }
-.age-ico { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: var(--bgc); color: var(--c); }
-.age-card.a3 .age-ico { color: #A66A06; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .age-card.a3 .age-ico { color: var(--sun); } }
-:root[data-theme="dark"] .age-card.a3 .age-ico { color: var(--sun); }
-@media (max-width: 820px) { .age-grid { grid-template-columns: minmax(0, 1fr); } }
-
-.ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
-.ex-head strong { font-family: var(--font-display); font-size: 1.25rem; }
-.ex-chip { font-size: 0.72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lav-soft); color: var(--lav-ink); padding: 4px 10px; border-radius: 999px; }
-.ex-sub { color: var(--muted); font-size: 0.95rem; }
-.age-grid.ex { grid-template-columns: 1.35fr 1fr 0.8fr; align-items: stretch; }
-.age-top { display: flex; align-items: center; gap: 14px; }
-.age-top h3 { margin: 0; }
-.age-card .box { background: var(--bgc); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
-.age-card .box p { font-weight: 400; font-size: 0.95rem; line-height: 1.5; }
-.box-tag { justify-self: start; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--c); }
-.age-card.a3 .box-tag { color: #A66A06; }
-.fn { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
-.fn li { padding-left: 12px; border-left: 3px solid var(--c); }
-.adult-note { color: var(--muted); }
-.age-card .box .adult-note { font-weight: 500; }
-.mini-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
-.mini-grid .card { display: grid; gap: 10px; align-content: start; }
-.mini-grid h3 { margin: 0; }
-.mini-ex { font-size: 0.95rem; }
-@media (max-width: 980px) { .age-grid.ex { grid-template-columns: minmax(0,1fr); } }
-@media (max-width: 720px) { .mini-grid { grid-template-columns: minmax(0,1fr); } }
-.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
-.steps li { list-style: none; counter-increment: s; display: grid; gap: 8px; align-content: start; }
-.steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lav-soft); color: var(--lav-ink); }
-.steps { margin: 0; padding: 0; }
-.steps p, .card p { color: var(--muted); }
-.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.card { background: var(--surface); border: 1.5px solid var(--line); border-radius: 20px; padding: 26px; display: grid; gap: 10px; align-content: start; }
-section.tint .card { background: var(--bg); }
-.card.parent-c { border-top: 5px solid var(--lav); }
-.card.helper-c { border-top: 5px solid var(--teal); }
-ul.tick { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
-ul.tick li { padding-inline-start: 26px; position: relative; color: var(--ink); }
-ul.tick li::before { content: ""; position: absolute; inset-inline-start: 4px; top: 0.55em; width: 10px; height: 6px; border-left: 2.5px solid var(--teal); border-bottom: 2.5px solid var(--teal); transform: rotate(-45deg); }
-.lang-grid { display: flex; flex-wrap: wrap; gap: 10px; }
-.lang-grid span { padding: 8px 16px; border-radius: 12px; background: var(--teal-soft); color: var(--teal-ink); font-weight: 500; }
-.lang-grid.parent-l span { background: var(--lav-soft); color: var(--lav-ink); }
-.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.plan { border: 1.5px solid var(--line); border-radius: 20px; padding: 24px; background: var(--surface); display: grid; gap: 8px; align-content: start; }
-.plan h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-.plan p { color: var(--muted); font-size: 0.97rem; }
-
-/* guides */
-.guide-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
-.guide-item { display: grid; gap: 6px; padding-block: 24px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
-.guide-item:hover h3 { color: var(--lav); }
-.guide-item p { color: var(--muted); max-width: 46em; }
-.guide-item .meta { font-size: 0.82rem; color: var(--muted); }
-article { padding-block: 24px 72px; }
-article h1 { font-size: clamp(2rem, 5.5vw, 3.1rem); margin-bottom: 18px; }
-article .lead { font-size: 1.2rem; color: var(--muted); margin-bottom: 28px; }
-article h2 { font-size: clamp(1.35rem, 3vw, 1.7rem); margin-top: 42px; margin-bottom: 12px; }
-article p { margin-bottom: 16px; max-width: 42em; }
-article ul, article ol { max-width: 42em; padding-inline-start: 22px; margin: 0 0 18px; display: grid; gap: 8px; }
-.table-scroll { overflow-x: auto; margin-block: 16px 24px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--surface); }
-table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.95rem; }
-th, td { text-align: start; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { font-family: var(--font-display); font-weight: 600; background: var(--lav-soft); color: var(--lav-ink); }
-tr:last-child td { border-bottom: 0; }
-.note { background: var(--teal-soft); color: var(--teal-ink); border-radius: 14px; padding: 16px 20px; margin-block: 24px; max-width: 42em; }
-.cta-band { background: var(--lav-soft); border-radius: 24px; padding: 32px; display: grid; gap: 14px; margin-top: 48px; }
-.cta-band p { color: var(--lav-ink); margin: 0; }
-.crumbs { font-size: 0.88rem; color: var(--muted); padding-top: 12px; }
-.crumbs a { color: var(--muted); }
-
-/* faq */
-details { border-bottom: 1px solid var(--line); padding-block: 18px; max-width: 46em; }
-details:first-of-type { border-top: 1px solid var(--line); }
-summary { cursor: pointer; font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--lav); }
-details[open] summary::after { content: "\2212"; }
-details p { margin-top: 10px; color: var(--muted); }
-
-footer { border-top: 1px solid var(--line); padding-block: 40px 56px; margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; font-size: 0.95rem; }
-footer h4 { font-family: var(--font-display); margin: 0 0 8px; font-size: 1rem; }
-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-footer a { color: var(--muted); text-decoration: none; }
-footer a:hover { color: var(--lav); text-decoration: underline; }
-footer p { color: var(--muted); }
-.legal { grid-column: 1 / -1; font-size: 0.82rem; color: var(--muted); }
-
-@media (max-width: 860px) {
-  .hero { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 24px 48px; }
-  .steps, .plans { grid-template-columns: minmax(0, 1fr); }
-  .two-col { grid-template-columns: minmax(0, 1fr); }
-  footer { grid-template-columns: minmax(0, 1fr); }
-  section { padding-block: 48px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
-
-/* hero image, flags, quieter guides band, footer icons */
-.hero-img { justify-self: center; text-align: center; }
-.hero-img img { width: 100%; max-width: 460px; height: auto; display: block; margin-inline: auto; filter: drop-shadow(0 18px 24px rgba(60,45,130,.20)) drop-shadow(0 4px 8px rgba(60,45,130,.12)); }
-.hero-img .caption { margin-top: 4px; }
-.flag { width: 22px; height: auto; border-radius: 3px; margin-inline-end: 8px; flex: none; }
-.lang-grid span { display: inline-flex; align-items: center; }
-.disclaimer-line { font-size: 0.88rem; color: var(--muted); }
-.guides-quiet { padding-block: 44px; }
-.guides-quiet .section-head { margin-bottom: 18px; gap: 6px; }
-.guides-quiet h2 { font-size: 1.3rem; }
-.guides-quiet .section-head p:not(.eyebrow) { font-size: 0.95rem; }
-.guides-quiet .guide-item { padding-block: 14px; gap: 2px; }
-.guides-quiet .guide-item h3 { font-size: 1.05rem; }
-.guides-quiet .guide-item p { font-size: 0.92rem; }
-.more-link { margin-top: 16px; font-size: 0.95rem; }
-.social { display: flex; gap: 10px; margin-top: 16px; }
-.social a, .social span { width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; color: var(--muted); }
-.social a:hover { color: var(--lav); border-color: var(--lav); }
-.social span[aria-disabled="true"] { opacity: 0.55; cursor: default; }
-.legal a { color: var(--muted); }
-
-/* mobile menu */
-.nav-toggle { display: none; background: none; border: 1.5px solid var(--line); border-radius: 12px; width: 44px; height: 44px; padding: 0; cursor: pointer; color: var(--ink); align-items: center; justify-content: center; }
-.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { display: block; width: 20px; height: 2px; background: currentColor; border-radius: 2px; content: ""; position: relative; transition: transform .2s, top .2s, background .2s; }
-.nav-toggle span::before { position: absolute; top: -6px; }
-.nav-toggle span::after { position: absolute; top: 6px; }
-.site-header.open .nav-toggle span { background: transparent; }
-.site-header.open .nav-toggle span::before { top: 0; transform: rotate(45deg); }
-.site-header.open .nav-toggle span::after { top: 0; transform: rotate(-45deg); }
-@media (max-width: 640px) {
-  .site-header { position: relative; flex-wrap: nowrap; }
-  .nav-toggle { display: inline-flex; }
-  .nav { display: none; position: absolute; top: calc(100% - 4px); left: 20px; right: 20px; z-index: 20; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 14px 30px rgba(40,30,100,.14); font-size: 1.05rem; }
-  .site-header.open .nav { display: flex; }
-  .nav a { padding: 12px 14px; border-bottom: 0; border-radius: 10px; }
-  .lang-menu summary { display: flex; border: 0; border-radius: 10px; padding: 12px 14px; font-size: inherit; }
-  .lang-menu summary::after { margin-inline-start: auto; }
-  .lang-list { position: static; grid-template-columns: 1fr 1fr; box-shadow: none; border: 0; background: transparent; padding: 0; padding-inline: 14px 0; }
-  .lang-list { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
-  .nav .lang-list a { padding: 12px 10px; gap: 8px; min-width: 0; white-space: normal; }
-  .nav a:hover, .nav a[aria-current="page"] { background: var(--lav-soft); }
-  .nav .pill { margin-top: 6px; text-align: center; padding: 13px 16px; }
-  .nav .pill:hover { background: var(--lav-ink); }
-}
-
+<link as="font" crossorigin="" href="/assets/fonts/figtree-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/assets/fonts/bricolage-grotesque-latin-700-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/v3.css" rel="stylesheet"/>
+<style>/* language overrides */
 /* العربية */
 html[lang="ar"] { --font-display: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", system-ui, sans-serif; --font-body: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", system-ui, sans-serif; }
 html[lang="ar"] body { line-height: 1.85; }
@@ -363,149 +101,75 @@ html[lang="ar"] .step-text[dir="rtl"] { font-size: 1.15rem; }
 html[lang="ar"] .lead, html[lang="ar"] p.lead { line-height: 1.8; }
 </style>
 </head>
-<body id="top">
-<div class="site-bar"><header class="site-header wrap">
-<a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/logo-header-dark.svg"/><img alt="نانيبال" class="brand-logo" height="40" src="../assets/logo-header.svg" width="210"/></picture></a>
-<button aria-controls="site-nav" aria-expanded="false" aria-label="القائمة" class="nav-toggle" type="button"><span></span></button>
-<nav aria-label="التنقل الرئيسي" class="nav" id="site-nav"><a aria-current="page" href="index.html">الرئيسية</a><a href="guides.html">الأدلة</a><a href="faq.html">الأسئلة الشائعة</a><details class="lang-menu"><summary aria-label="اللغة"><img alt="" class="lf" height="14" src="../assets/flags/ae.svg" width="20"/><span lang="ar">العربية</span></summary><div class="lang-list"><a href="../index.html" hreflang="en" lang="en"><img alt="" class="lf" height="14" src="../assets/flags/gb.svg" width="20"/><span>English</span></a><a aria-current="true" href="../ar/index.html" hreflang="ar" lang="ar"><img alt="" class="lf" height="14" src="../assets/flags/ae.svg" width="20"/><span>العربية</span></a><a href="../hi/index.html" hreflang="hi" lang="hi"><img alt="" class="lf" height="14" src="../assets/flags/in.svg" width="20"/><span>हिन्दी</span></a><a href="../fr/index.html" hreflang="fr" lang="fr"><img alt="" class="lf" height="14" src="../assets/flags/fr.svg" width="20"/><span>Français</span></a><a href="../es/index.html" hreflang="es" lang="es"><img alt="" class="lf" height="14" src="../assets/flags/es.svg" width="20"/><span>Español</span></a><a href="../ru/index.html" hreflang="ru" lang="ru"><img alt="" class="lf" height="14" src="../assets/flags/ru.svg" width="20"/><span>Русский</span></a><a href="../zh/index.html" hreflang="zh-CN" lang="zh-CN"><img alt="" class="lf" height="14" src="../assets/flags/cn.svg" width="20"/><span>中文</span></a><a href="../tl/index.html" hreflang="tl" lang="tl"><img alt="" class="lf" height="14" src="../assets/flags/ph.svg" width="20"/><span>Tagalog</span></a><a href="../id/index.html" hreflang="id" lang="id"><img alt="" class="lf" height="14" src="../assets/flags/id.svg" width="20"/><span>Bahasa Indonesia</span></a><a href="../ur/index.html" hreflang="ur" lang="ur"><img alt="" class="lf" height="14" src="../assets/flags/pk.svg" width="20"/><span>اردو</span></a><a href="../ne/index.html" hreflang="ne" lang="ne"><img alt="" class="lf" height="14" src="../assets/flags/np.svg" width="20"/><span>नेपाली</span></a><a href="../si/index.html" hreflang="si" lang="si"><img alt="" class="lf" height="14" src="../assets/flags/lk.svg" width="20"/><span>සිංහල</span></a><a href="../th/index.html" hreflang="th" lang="th"><img alt="" class="lf" height="14" src="../assets/flags/th.svg" width="20"/><span>ไทย</span></a><a href="../lg/index.html" hreflang="lg" lang="lg"><img alt="" class="lf" height="14" src="../assets/flags/ug.svg" width="20"/><span>Luganda</span></a></div></details><a class="pill" href="index.html#waitlist">انضم إلى قائمة الانتظار</a></nav>
-</header></div>
-<main>
-<div class="wrap hero">
-<div>
-<p class="eyebrow">تخطيط الوجبات للرضّع والأطفال والأسرة كلها</p>
-<h1 style="margin-top:14px">خطتك، <span class="t">بلغتهم</span>.</h1>
-<p class="lead">NannyPal تطبيق لتخطيط الوجبات للعائلات التي لديها مساعدة منزلية. اختاروا أي وصفة وسيعدّلها التطبيق للرضيع والطفل الصغير والكبار، فيعرف من يساعدكم بالضبط كيف يحضّرها بأمان. تصل الخطوات بكلمات بسيطة وبلغة من يساعدكم، وتُنشأ قائمة التسوق تلقائياً.</p>
-<form class="signup" id="waitlist" novalidate="">
-<label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">عنوان البريد الإلكتروني</label>
-<input autocomplete="email" id="email" name="email" placeholder="عنوان بريدك الإلكتروني" type="email"/>
-<button class="btn" type="submit">انضم إلى قائمة الانتظار</button>
-</form>
-<p class="form-note" data-default="No spam. One email at launch." id="form-note">بلا رسائل مزعجة. رسالة واحدة عند الإطلاق.</p>
+<body data-tr="glide">
+<nav aria-label="التنقل الرئيسي" class="top" id="site-nav"><a class="lg" href="index.html"><img alt="نانيبال" height="40" src="/assets/logo-header.svg" width="210"/></a><div class="nl"><a class="gl-link" href="guides.html">الأدلة</a><details class="lang-menu"><summary aria-label="اللغة"><img alt="" class="lf" height="14" src="../assets/flags/ae.svg" width="20"/><span lang="ar">العربية</span></summary><div class="lang-list"><a href="../index.html" hreflang="en" lang="en"><img alt="" class="lf" height="14" src="../assets/flags/gb.svg" width="20"/><span>English</span></a><a aria-current="true" href="../ar/index.html" hreflang="ar" lang="ar"><img alt="" class="lf" height="14" src="../assets/flags/ae.svg" width="20"/><span>العربية</span></a><a href="../hi/index.html" hreflang="hi" lang="hi"><img alt="" class="lf" height="14" src="../assets/flags/in.svg" width="20"/><span>हिन्दी</span></a><a href="../fr/index.html" hreflang="fr" lang="fr"><img alt="" class="lf" height="14" src="../assets/flags/fr.svg" width="20"/><span>Français</span></a><a href="../es/index.html" hreflang="es" lang="es"><img alt="" class="lf" height="14" src="../assets/flags/es.svg" width="20"/><span>Español</span></a><a href="../ru/index.html" hreflang="ru" lang="ru"><img alt="" class="lf" height="14" src="../assets/flags/ru.svg" width="20"/><span>Русский</span></a><a href="../zh/index.html" hreflang="zh-CN" lang="zh-CN"><img alt="" class="lf" height="14" src="../assets/flags/cn.svg" width="20"/><span>中文</span></a><a href="../tl/index.html" hreflang="tl" lang="tl"><img alt="" class="lf" height="14" src="../assets/flags/ph.svg" width="20"/><span>Tagalog</span></a><a href="../id/index.html" hreflang="id" lang="id"><img alt="" class="lf" height="14" src="../assets/flags/id.svg" width="20"/><span>Bahasa Indonesia</span></a><a href="../ur/index.html" hreflang="ur" lang="ur"><img alt="" class="lf" height="14" src="../assets/flags/pk.svg" width="20"/><span>اردو</span></a><a href="../ne/index.html" hreflang="ne" lang="ne"><img alt="" class="lf" height="14" src="../assets/flags/np.svg" width="20"/><span>नेपाली</span></a><a href="../si/index.html" hreflang="si" lang="si"><img alt="" class="lf" height="14" src="../assets/flags/lk.svg" width="20"/><span>සිංහල</span></a><a href="../th/index.html" hreflang="th" lang="th"><img alt="" class="lf" height="14" src="../assets/flags/th.svg" width="20"/><span>ไทย</span></a><a href="../lg/index.html" hreflang="lg" lang="lg"><img alt="" class="lf" height="14" src="../assets/flags/ug.svg" width="20"/><span>Luganda</span></a></div></details><a class="btn" href="#join">انضم إلى قائمة الانتظار</a></div></nav>
+<section class="hero"><div class="stick">
+<div class="bg" id="hbg"></div><div class="tint"></div>
+<div class="in"><h1>وجبات مخطَّطة<br/><span>للجميع.</span></h1>
+<p>خطِّط للأسبوع مرة واحدة. كل طبق يُحضَّر للرضيع والطفل الصغير متى كان ذلك مناسباً، وكل وصفة بلغة مساعدك.</p>
+<a class="cta" href="#join">انضم إلى قائمة الانتظار</a></div>
+</div></section>
+<section class="story" id="story"><div class="stick">
+<div class="txt"><div class="step on"><div class="k">الأسرة</div><h2>ابدأ بأسرتك.</h2><p>أضف الأطفال والكبار الذين تطبخ لهم. ثم ادعُ مساعدك.</p><ul><li>العمر والحساسية لكل طفل</li><li>الكبار ضمن الخطة نفسها</li><li>ملف مستقل لمساعدك، بلغته</li></ul></div><div class="step"><div class="k">الحماية</div><h2>أضف الحساسية مرة واحدة.</h2><p>الوجبات التي تحتوي على مسبّب حساسية لدى طفل تبقى خارج خطته، وكل وصفة تحمل وسوماً واضحة للحساسية.</p><ul><li>قائمة حساسية منفصلة لكل طفل</li><li>وسوم واضحة للحساسية على كل وصفة</li><li>خيار لإخفاء الوصفات المطابقة تماماً</li></ul></div><div class="step"><div class="k">الخطة</div><h2>وجبات أسبوع كامل في دقائق.</h2><p>يقترح الملء التلقائي كل وجبة، من الفطور حتى وجبة المساء الخفيفة. احتفظ بما يعجبك وبدّل الباقي.</p><ul><li>عرض يومي وأسبوعي وشهري</li><li>كل وجبة موسومة لمن هي</li><li>أسابيعك المفضلة محفوظة للمرة القادمة</li></ul></div><div class="step"><div class="k">التكييف</div><h2>وصفة واحدة، محضَّرة للرضيع والطفل الصغير.</h2><p>عندما يسمح الطبق بذلك، يوضح NannyPal كيف يُحضَّر لكل مرحلة: مهروساً، أو ليأكله الرضيع بنفسه، أو بقطع مناسبة للطفل الصغير. إرشاداتنا مبنية على نصائح NHS.</p><ul><li>مقاسات قطع دقيقة بدل التخمين</li><li>ملاحظات السلامة مكتوبة ضمن الخطوات</li><li>لا شيء لتشرحه لمساعدك</li></ul></div><div class="step"><div class="k">المشاركة</div><h2>لغتهم. خطوات بسيطة.</h2><p>اكتب باللغة التي تختارها. يقرأ مساعدك كل وصفة بلغته، بخطوات واضحة وبسيطة.</p><ul><li>عشر لغات للمساعدين</li><li>المكوّنات وطريقة التحضير تُترجم معاً</li><li>الوصفة الأصلية على بُعد لمسة</li></ul></div><div class="step"><div class="k">المساعد</div><h2>رمزه الخاص. عرضه الخاص.</h2><p>يفتح مساعدك NannyPal برمز ورقم PIN تشاركهما معه. بلا بريد إلكتروني ولا كلمة مرور، وبتطبيق أبسط صُمِّم للمطبخ.</p><ul><li>عرض بسيط للخطة والوصفات والتسوّق</li><li>مشتريات للتأشير عليها، وأسئلة يرسلها إليك</li><li>الإعدادات والفواتير تبقى معك</li></ul></div><div class="step"><div class="k">التسوّق</div><h2>القائمة تُبنى وحدها.</h2><p>كل خطة تضيف مكوّناتها إلى قائمة التسوّق. أسنِد العناصر إلى نفسك أو إلى مساعدك، ثم أشّر عليها عند شرائها.</p><ul><li>الكميات مجموعة على مدار الأسبوع</li><li>عناصر مسنَدة إليك أو إلى مساعدك</li><li>إضافاتك الخاصة متى احتجتها</li></ul></div><div class="step"><div class="k">كتاب الوصفات</div><h2>أحضر وصفاتك الخاصة.</h2><p>اكتب وصفتك، أو استوردها من رابط أو نص أو صورة.</p><ul><li>تحضير للرضيع والطفل الصغير متى سمح الطبق</li><li>تُترجم لمساعدك كأي وصفة أخرى</li><li>محفوظة مع بقية وصفاتك</li></ul></div></div>
+<div class="stage"><div class="phone" id="ph" translate="no"><div class="scr">
+<div class="screen wt on"><h3>Household</h3><div class="sh">FAMILY</div><div class="row"><div class="t">👧</div><div><b>Mia</b><br/><span class="tag">3 years</span></div></div><div class="row"><div class="t">👶</div><div><b>Noah</b><br/><span class="tag">9 months</span></div></div><div class="row"><div class="t">🧑</div><div><b>Adults</b><br/><span class="tag">2 people</span></div></div><div class="sh">HELPERS</div><div class="row"><div class="t" style="background:#e7f5f1">🧑‍🍳</div><div><b>Maria</b><br/><span class="tag" style="background:#e7f5f1;color:#2f7d6e">Tagalog</span></div></div><div class="btnp g">+ Add a person</div></div><div class="screen wt"><h3>Children</h3><div class="row sel"><div class="t">👧</div><div><b>Mia</b><br/><span class="tag">3 years</span></div></div><div class="row"><div class="t">👶</div><div><b>Noah</b><br/><span class="tag">9 months</span></div></div><div class="tr"><em>MIA’S ALLERGIES</em><div class="pills"><span id="pEgg">Egg</span><span id="pNuts">Nuts</span><span>Milk</span><span>Soy</span><span>Wheat</span><span>Fish</span><span>Sesame</span></div></div><div class="box b2 pc wbox" id="pCheck" style="margin-top:auto;margin-bottom:8px"><svg class="ic wi" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M449.07 399.08L278.64 82.58c-12.08-22.44-44.26-22.44-56.35 0L51.87 399.08A32 32 0 0080 446.25h340.89a32 32 0 0028.18-47.17zm-198.6-1.83a20 20 0 1120-20 20 20 0 01-20 20zm21.72-201.15l-5.74 122a16 16 0 01-32 0l-5.74-121.95a21.73 21.73 0 0121.5-22.69h.21a21.74 21.74 0 0121.73 22.7z"></path></svg><div><em>PLAN CHECK</em>Shakshuka contains egg, so it is left out of Mia’s plan. Another dinner is suggested instead.</div></div></div><div class="screen wt"><h3>Plan</h3><div class="chips" id="daychips"><i class="a">M</i><i>T</i><i>W</i><i>T</i><i>F</i></div><div id="daylist"></div><div class="btnp">☆ Save this week</div></div>
+<div class="screen wt"><h3>Chicken cacciatore</h3><div class="chips" id="vchips"><i class="a">Purée</i><i>Baby-led</i><i>Toddler</i></div>
+<div id="vwrap">
+<div class="vb b1 on"><em>PURÉE</em><p class="ln">Blend everything until completely smooth.</p><p class="ln">If it is too thick, add a little breast milk, formula or water, one spoonful at a time.</p><p class="ln">Let it cool and check the temperature before serving.</p></div>
+<div class="vb b2"><em>BABY-LED</em><p class="ln"><b>Chicken breast:</b> large soft strips or a large piece to hold. Meat very tender, never dry.</p><p class="ln"><b>Red pepper:</b> cooked soft, then cut into narrow batons about the length and thickness of an adult finger.</p><p class="ln"><b>Bread:</b> crusts off, warmed until soft, in strips about two adult fingers wide. Never crisp.</p></div>
+<div class="vb b3"><em>TODDLER</em><p class="ln"><b>Chicken breast:</b> thin slices, shreds or small tender pieces.</p><p class="ln"><b>Red pepper:</b> small soft pieces, about 1 cm.</p><p class="ln"><b>Bread:</b> fingers or small squares, about 2 cm.</p></div>
 </div>
-<div class="hero-img">
-<picture><source srcset="../assets/hero-phones.webp" type="image/webp"/><img alt="هاتفا iPhone: الخطة الأسبوعية للوجبات مع صور الوصفات، وخطوة من وصفة معروضة بالإنجليزية للأب أو الأم وبالتاغالوغية للمساعد" height="983" src="../assets/hero-phones.png" width="770"/></picture>
-<p class="caption"><em>للتوضيح فقط. قد تختلف شاشات التطبيق النهائية.</em></p>
-</div>
-</div>
-<section class="tint">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">ما الذي يميّزه</p><h2>وصفة واحدة، جاهزة لكل عمر</h2>
-<p>اختر طبقاً أو أحضر وصفتك. يلتقط نانيبال ما يهم لكل عمر، فيعرف مساعدك بالضبط ما عليه فعله لكل شخص على المائدة. لا حاجة لأن تشرح كيف تُحضَّر أطعمة الصغار.</p></div>
-<div class="ex-head"><span class="ex-chip">مثال</span><strong>دجاج كاتشياتوري</strong><span class="ex-sub">وصفة واحدة، ثلاث نسخ</span></div>
-<div class="age-grid ex">
-<div class="age-card a1"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M9 3h6v2l1 2v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V7l1-2V3z"></path><path d="M8 12h8M8 16h8"></path></svg></span><h3>الرضيع</h3></div>
-<div class="box"><span class="box-tag">هريس</span><p>اخلطوا كل شيء حتى يصبح ناعماً تماماً. إذا كان سميكاً جداً، أضيفوا قليلاً من حليب الأم أو الحليب الصناعي أو الماء، ملعقة في كل مرة. اتركوه يبرد وتحققوا من حرارته قبل التقديم.</p></div>
-<div class="box"><span class="box-tag">الفطام بقيادة الطفل</span><p>قدّموا صدر الدجاج مع الفلفل الأحمر في صلصة الطماطم.</p><ul class="fn"><li><b>صدر الدجاج:</b> شرائح كبيرة طرية أو قطعة كبيرة يمكن إمساكها. لحم طري جداً وليس جافاً أبداً.</li><li><b>الفلفل الأحمر:</b> مطبوخ حتى يلين، ثم يُقطّع إلى أصابع رفيعة بطول وسُمك إصبع شخص بالغ.</li><li><b>الخبز:</b> بدون القشرة، مسخّن حتى يلين، على شكل شرائح بعرض إصبعين من أصابع البالغ، للغمس في دجاج الكاتشياتوري. ليس مقرمشاً أبداً. قبل عمر 12 شهراً أعطوه قطعة صغيرة فقط.</li></ul></div></div>
-<div class="age-card a2"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><ellipse cx="12" cy="7.5" rx="3.6" ry="5"></ellipse><path d="M12 12.5V21"></path></svg></span><h3>الطفل الصغير</h3></div>
-<div class="box"><span class="box-tag">الطفل الصغير</span><p>قدّموا صدر الدجاج مع الفلفل الأحمر في صلصة الطماطم.</p><ul class="fn"><li><b>صدر الدجاج:</b> شرائح رقيقة أو مفتّتة أو قطع صغيرة طرية.</li><li><b>الفلفل الأحمر:</b> مطبوخ حتى يلين، ثم يُقطّع إلى قطع صغيرة طرية بحجم 1 سم تقريباً.</li><li><b>الخبز:</b> مسخّن حتى يلين، على شكل أصابع أو مربعات صغيرة بحجم 2 سم تقريباً، للغمس في دجاج الكاتشياتوري.</li></ul></div></div>
-<div class="age-card a3"><div class="age-top"><span class="age-ico"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="26"><path d="M6 3v6a3 3 0 0 0 3 3v9M9 3v6M17 3c-2 2-2.5 5-2.5 9H17v9"></path></svg></span><h3>الكبار</h3></div>
-<div class="box"><span class="box-tag">عشاء العائلة</span><p>قدّموا دجاج الكاتشياتوري مع الخبز الدافئ.</p><p class="adult-note">الوصفة كما هي. لا شيء يحتاج إلى تغيير.</p></div></div>
-</div>
-<p class="caption" style="margin-top:14px"><em>مثال. قد يختلف النص النهائي في التطبيق.</em></p>
-</div>
-</section>
-<section id="how">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">كيف يعمل</p><h2>خطّط مرة واحدة، ويعرف الجميع ما على العشاء.</h2></div>
-<ol class="steps">
-<li><h3>أنت تخطّط للأسبوع</h3><p>اختر وصفات أو دع التطبيق يقترحها، أو أضف وصفاتك. تُستبعد مسببات الحساسية تلقائياً.</p></li>
-<li><h3>التطبيق يكيّف كل وصفة</h3><p>نسخ للرضيع والطفل الصغير والكبار، بكلمات بسيطة وبلغة مساعدك.</p></li>
-<li><h3>مساعدك يطبخ ويتسوّق</h3><p>تُتَّبع الخطوات وتُشطب بنود قائمة التسوق. ولا تعود إلا إذا تغيّر شيء.</p></li>
-</ol>
-</div>
-</section>
-<section class="tint">
-<div class="wrap">
-<div class="mini-grid">
-<div class="card"><h3>بلا ترجمة، وبلا سؤال «ماذا قصدت؟»</h3><p>تُعاد كتابة الوصفات أولاً بكلمات بسيطة، ثم تظهر بلغة من يساعدكم.</p>
-<p class="step-text mini-ex"><span style="color:var(--muted);text-decoration:line-through">قلّبوا البصل المقطع مكعبات حتى يصبح شفافاً، ثم أضيفوا المرق لتفكيك القاع.</span><br/>اطهوا البصل في الزيت لمدة 5 دقائق. أضيفوا قليلاً من المرق.</p></div>
-<div class="card"><h3>قائمة التسوق تُنجز نفسها</h3><p>تُبنى من خطة الأسبوع. أسنِد البنود إلى مساعدك ليشطبها في المتجر، حتى بلا اتصال بالإنترنت.</p></div>
-</div>
-</div>
-</section>
-<section class="tint">
-<div class="wrap two-col" style="align-items:start">
-<div class="section-head" style="margin:0"><p class="eyebrow">لمن هو</p><h2>الرضّع والأطفال أولاً. والكبار أيضاً.</h2>
-<p>يبدأ نانيبال بأصغر أفراد بيتك: ماذا يأكلون، ومتى يأكلون، وما الذي لا يجوز لهم. ثم تشمل الخطة نفسها بقية من على المائدة.</p>
-<p class="disclaimer-line">إرشادات الرضّع والأطفال الصغار مبنية على نصائح NHS. قد يخطئ الذكاء الاصطناعي، لذا يُرجى التحقّق من مسبّبات الحساسية والمكوّنات. <a href="#disclaimer">المزيد في الأسفل.</a></p></div>
-<div class="card"><ul class="tick">
-<li>مسبّبات حساسية الأسرة تُحفظ مرة واحدة وتُستبعد من الاقتراحات</li>
-<li>فترات وجبات تحدّدها بنفسك، بما فيها الوجبات الخفيفة</li>
-<li>وجبات الكبار وعشاء العائلة في الخطة الأسبوعية نفسها</li>
-</ul></div>
-</div>
-</section>
-<section>
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">نمطان، وخطة واحدة</p><h2>مصمَّم لمن يطبخ ولمن يخطّط</h2></div>
-<div class="two-col">
-<div class="card parent-c"><h3>واجهتك</h3><p>كل شيء في مكان واحد: أنت المسؤول عن الخطة والوصفات ومسبّبات الحساسية وتوزيع مهام التسوق.</p></div>
-<div class="card helper-c"><h3>واجهتهم</h3><p>نسخة أبسط فيها ما يلزم فقط: وجبات اليوم، ووصفات مبسّطة خطوة بخطوة، وقائمة التسوق، بلا فوضى. ويمكنهم شطب البنود (ويعمل ذلك دون اتصال بالإنترنت ويُحدَّث عند عودتهم إلى الاتصال)، وتحديد الوجبات التي أعجبتهم أو لم تعجبهم، وإرسال ملاحظة قصيرة إليك.</p></div>
-</div>
-</div>
-</section>
-<section class="tint" id="languages">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">اللغات</p><h2>عشر لغات للمساعدين عند الإطلاق</h2>
-<p>يحصل كل مساعد على الإنجليزية ولغة واحدة أخرى، تُختار مرة واحدة عند إنشاء ملفه.</p></div>
-<div aria-label="لغات المساعدين" class="lang-grid"><span><img alt="" class="flag" height="15" src="../assets/flags/gb.svg" width="22"/>الإنجليزية English</span><span><img alt="" class="flag" height="15" src="../assets/flags/ph.svg" width="22"/>التاغالوغية Tagalog</span><span><img alt="" class="flag" height="15" src="../assets/flags/ae.svg" width="22"/>العربية</span><span><img alt="" class="flag" height="15" src="../assets/flags/in.svg" width="22"/>हिन्दी الهندية</span><span><img alt="" class="flag" height="15" src="../assets/flags/lk.svg" width="22"/>සිංහල السنهالية</span><span><img alt="" class="flag" height="15" src="../assets/flags/np.svg" width="22"/>नेपाली النيبالية</span><span><img alt="" class="flag" height="15" src="../assets/flags/pk.svg" width="22"/>اردو الأردية</span><span><img alt="" class="flag" height="15" src="../assets/flags/ug.svg" width="22"/>اللوغندية Luganda</span><span><img alt="" class="flag" height="15" src="../assets/flags/id.svg" width="22"/>الإندونيسية Bahasa Indonesia</span><span><img alt="" class="flag" height="15" src="../assets/flags/th.svg" width="22"/>ไทย التايلاندية</span></div>
-<p style="margin:26px 0 12px;color:var(--muted)">وبالنسبة لك، يتوفر التطبيق بـ:</p>
-<div class="lang-grid parent-l"><span><img alt="" class="flag" height="15" src="../assets/flags/gb.svg" width="22"/>الإنجليزية English</span><span><img alt="" class="flag" height="15" src="../assets/flags/ae.svg" width="22"/>العربية</span><span><img alt="" class="flag" height="15" src="../assets/flags/fr.svg" width="22"/>الفرنسية Français</span><span><img alt="" class="flag" height="15" src="../assets/flags/es.svg" width="22"/>الإسبانية Español</span><span><img alt="" class="flag" height="15" src="../assets/flags/in.svg" width="22"/>हिन्दी الهندية</span><span><img alt="" class="flag" height="15" src="../assets/flags/pk.svg" width="22"/>اردو الأردية</span><span><img alt="" class="flag" height="15" src="../assets/flags/ru.svg" width="22"/>Русский الروسية</span><span><img alt="" class="flag" height="15" src="../assets/flags/lk.svg" width="22"/>සිංහල السنهالية</span><span><img alt="" class="flag" height="15" src="../assets/flags/ph.svg" width="22"/>التاغالوغية Tagalog</span><span><img alt="" class="flag" height="15" src="../assets/flags/cn.svg" width="22"/>中文 الصينية</span></div>
-</div>
-</section>
-<section>
-<div class="wrap two-col" style="align-items:start">
-<div class="section-head" style="margin:0"><p class="eyebrow">كتاب وصفاتك الخاص</p><h2>أدخل الوصفات التي تحبها أصلاً</h2>
-<p>وجدت طبخة على موقع إلكتروني أو حفظت وصفاً أعجبك؟ أضفها إلى كتاب وصفات بيتك، وسيعيد نانيبال كتابتها بخطوات قصيرة وواضحة يستطيع مساعدك اتباعها.</p></div>
-<div class="card"><ul class="tick">
-<li>استيراد من رابط أو وصف أو لقطة شاشة</li>
-<li>تُعاد كتابتها بخطوات بسيطة، ولا تُنسخ أبداً</li>
-<li>يُذكر صاحب الوصفة الأصلي مع رابطه، ولبيتك فقط</li></ul></div>
-</div>
-</section>
-<section id="plans">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">الخطط</p><h2>جرّب كل شيء مجاناً لمدة 3 أيام</h2>
-<p>تفتح التجربة المجانية كل الميزات، ولا تتطلب بيانات دفع، ولا تتجدد من تلقاء نفسها. الخطط أسبوعية أو شهرية، وسيُعلن عن الأسعار عند الإطلاق.</p></div>
-<div class="plans">
-<div class="plan"><h3>أساسي</h3><p>وصفات مقترحة بالذكاء الاصطناعي للرضّع والأطفال الصغار والكبار، مبسّطة ومترجمة لمساعدك. خطط يومية وأسبوعية وشهرية، وقائمة تسوق مع المخزن. مساعد واحد.</p></div>
-<div class="plan"><h3>بلس</h3><p>كل ما في «أساسي»، إضافة إلى كتابة وصفاتك الخاصة، والأسابيع المحفوظة، والمزيد من المطابخ المفضلة، والملاحظات بينك وبين مساعدك.</p></div>
-<div class="plan"><h3>برو</h3><p>كل ما في «بلس»، إضافة إلى استيراد الوصفات من الروابط ولقطات الشاشة، وكل أنواع المطابخ، والمزيد من الأسابيع المحفوظة. حتى مساعدَين.</p></div>
-</div>
-<div class="cta-band">
-<h2>كن أول من يعرف عندما يصبح جاهزاً</h2>
-<p>اترك بريدك الإلكتروني وسنرسل لك رسالة واحدة عند الإطلاق.</p>
-<form class="signup" novalidate="" style="margin-top:6px">
-<label for="email2" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">عنوان البريد الإلكتروني</label>
-<input autocomplete="email" id="email2" name="email" placeholder="عنوان بريدك الإلكتروني" type="email"/>
-<button class="btn" type="submit">انضم إلى قائمة الانتظار</button>
-</form>
-<p class="form-note" style="margin:0"></p>
-</div>
-</div>
-</section>
-<section class="tint guides-quiet" id="guides">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">قراءة مجانية، ولا حاجة إلى التطبيق</p><h2>أدلة مجانية بينما تنتظر</h2>
-<p>قراءة عملية للأسر التي تطبخ بمساعدة، سواء استخدمت التطبيق يوماً أم لا.</p></div>
-<div class="guide-list">
-<a class="guide-item" href="first-bites-what-to-feed-your-baby.html"><h3>أولى اللقيمات: ماذا تُطعم طفلك وما الذي يجب تجنّبه</h3><p>متى تبدأ، وأي القوامات تأتي أولاً، والأطعمة التي يجب تجنّبها، وكيف تُدخل مسبّبات الحساسية بحذر.</p><span class="meta">5 دقائق للقراءة</span></a><a class="guide-item" href="cooking-for-a-toddler-who-says-no.html"><h3>الطبخ لطفل صغير يرفض كل شيء</h3><p>لماذا يرفض الطفل الطعام، وما الذي ينفع على المائدة، وكيف تُرشد مساعدك حتى لا تتحول الوجبات إلى معركة.</p><span class="meta">5 دقائق للقراءة</span></a><a class="guide-item" href="weekly-meal-plan-with-a-helper.html"><h3>كيف تخطّط لوجبات أسبوع كامل مع مساعد منزلي</h3><p>روتين أسبوعي في 20 دقيقة، وأسبوع نموذجي من وجبات العشاء، وكيف تمنع قائمة التسوق من أن تتحول إلى تخمين.</p><span class="meta">6 دقائق للقراءة</span></a><a class="guide-item" href="cooking-instructions-for-a-helper.html"><h3>كيف تشرح طريقة الطبخ لمساعد لا يقرأ الإنجليزية جيداً</h3><p>لماذا تفشل الوصفات المكتوبة بالإنجليزية غالباً، وسبعة تغييرات صغيرة تجعل الطبق يخرج كما تخيّلته.</p><span class="meta">6 دقائق للقراءة</span></a><a class="guide-item" href="allergies-and-helpers-in-the-kitchen.html"><h3>حساسية الطعام والمساعد في المطبخ: روتين بسيط لوضع الملصقات</h3><p>قائمة مشتركة بمسبّبات الحساسية، وأوعية عليها ملصقات، وعادة واحدة تمنع معظم الأخطاء. إرشادات عامة وليست نصيحة طبية.</p><span class="meta">5 دقائق للقراءة</span></a>
-</div>
-<p class="more-link"><a href="guides.html">كل الأدلة ←</a></p>
-</div>
-</section>
-</main>
-<footer class="wrap">
-<div><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/logo-header-dark.svg"/><img alt="نانيبال" class="brand-logo" height="40" src="../assets/logo-header.svg" width="210"/></picture></a>
-<p style="margin-top:10px">خطتك، بلغتهم.</p>
-<div class="social">
-<a aria-label="راسل support@getnannypal.app" href="mailto:support@getnannypal.app" title="support@getnannypal.app"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18"><rect height="14" rx="3" width="18" x="3" y="5"></rect><path d="m4 7.5 8 6 8-6"></path></svg></a>
-<span aria-disabled="true" aria-label="إنستغرام (قريباً)" title="إنستغرام، قريباً"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="18"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r="1" stroke="none"></circle></svg></span>
-</div></div>
-<div><h4>اقرأ</h4><ul><li><a href="first-bites-what-to-feed-your-baby.html">أولى اللقيمات: ماذا تُطعم طفلك وما الذي يجب تجنّبه</a></li><li><a href="cooking-for-a-toddler-who-says-no.html">الطبخ لطفل صغير يرفض كل شيء</a></li><li><a href="weekly-meal-plan-with-a-helper.html">كيف تخطّط لوجبات أسبوع كامل مع مساعد منزلي</a></li><li><a href="cooking-instructions-for-a-helper.html">كيف تشرح طريقة الطبخ لمساعد لا يقرأ الإنجليزية جيداً</a></li><li><a href="allergies-and-helpers-in-the-kitchen.html">حساسية الطعام والمساعد في المطبخ</a></li><li><a href="guides.html">كل الأدلة</a></li></ul></div>
-<div><h4>التطبيق</h4><ul><li><a href="index.html#how">كيف يعمل</a></li><li><a href="index.html#languages">اللغات</a></li><li><a href="faq.html">الأسئلة الشائعة</a></li><li><a href="index.html#waitlist">انضم إلى قائمة الانتظار</a></li></ul></div>
-<p class="legal" id="disclaimer">سيصدر أولاً على iPhone. إرشاداتنا الخاصة بالرضّع والأطفال الصغار مبنية على نصائح هيئة الخدمات الصحية البريطانية (NHS)، لكن نانيبال غير تابع لـ NHS ولا معتمد منها. الوصفات والاقتراحات تُعدّ بمساعدة الذكاء الاصطناعي، وقد يخطئ الذكاء الاصطناعي. يُرجى التحقّق من أي معلومة مهمة، وخصوصاً مسبّبات الحساسية والمكوّنات وقوام الطعام للرضّع، عبر موقع NHS أو مع طبيب الأسرة أو الزائرة الصحية. الأدلة معلومات عامة للأسر وليست نصيحة طبية. ستُنشر سياسة الخصوصية وشروط الاستخدام قبل الإطلاق. هل لديك سؤال أو لاحظت خطأً؟ <a href="mailto:support@getnannypal.app"><bdi>support@getnannypal.app</bdi></a></p>
-</footer>
+<div class="foot">✓ Based on NHS Start4Life guidance</div></div>
+<div class="screen wt"><h3>Shakshuka</h3><div class="chips"><i class="a">Step 3 of 7</i></div><div class="tr"><em>ORIGINAL</em>Slice the onion thinly. Cook on medium heat for 5 minutes.</div><div class="tr g"><em>MARIA SEES · TAGALOG</em>Hiwain nang manipis ang sibuyas. Lutuin sa katamtamang apoy sa loob ng 5 minuto.</div><div class="tr"><em>INGREDIENTS · TAGALOG</em>1 sibuyas<br/>2 pulang paminta<br/>400 g kamatis<br/>4 itlog</div><div class="btnp g" style="border-style:solid">Show original</div></div><div class="screen wt"><h3>Add a helper</h3><div class="row"><div class="t" style="background:#e7f5f1">🧑‍🍳</div><div><b>Maria</b><br/><span class="tag" style="background:#e7f5f1;color:#2f7d6e"><img alt="" class="fli" height="11" src="/assets/flags/ph.svg" style="margin-right:5px;vertical-align:-1px" width="15"/>Tagalog</span></div></div><div class="acc"><em>HELPER CODE</em><b class="cd">NP7 K4X</b><div class="ln"></div><em>PIN</em><div class="pn"><i>4</i><i>8</i><i>2</i><i>9</i><i>1</i><i>6</i></div></div><div class="sub2">Share this code with your helper. They’ll enter it the first time they open NannyPal.</div><div class="btnp">Share the code with Maria</div></div><div class="screen wt"><h3>Shopping</h3><div class="sh">PRODUCE</div><div class="sl"><u></u><span>Red peppers · 3</span><i class="as">Maria</i></div><div class="sl"><u></u><span>Carrots · 500 g</span><i class="as">Maria</i></div><div class="sl"><u></u><span>Basil · 1 bunch</span><i class="as me">You</i></div><div class="sh">MEAT</div><div class="sl"><u></u><span>Chicken · 600 g</span><i class="as">Maria</i></div><div class="sh">BAKERY</div><div class="sl"><u></u><span>Sourdough loaf</span><i class="as me">You</i></div><div class="btnp g">+ Add an item</div></div><div class="screen wt"><h3>Add a recipe</h3><div class="chips ic3" id="cchips"><i class="a"><svg class="ic" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M208 352h-64a96 96 0 010-192h64M304 160h64a96 96 0 010 192h-64M163.29 256h187.42" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="36"></path></svg>Link</i><i><svg class="ic" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 221.25V416a48 48 0 01-48 48H144a48 48 0 01-48-48V96a48 48 0 0148-48h98.75a32 32 0 0122.62 9.37l141.26 141.26a32 32 0 019.37 22.62z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"></path><path d="M256 56v120a32 32 0 0032 32h120M176 288h160M176 368h160" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></path></svg>Text</i><i><svg class="ic" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="352" rx="48" ry="48" stroke="currentColor" stroke-linejoin="round" stroke-width="32" width="416" x="48" y="80"></rect><circle cx="336" cy="176" fill="none" r="32" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"></circle><path d="M304 335.79l-90.66-90.49a32 32 0 00-43.87-1.3L48 352M224 432l123.34-123.34a32 32 0 0143.11-2L464 368" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></path></svg>Photo</i></div><div id="cwrap"><div class="cp on"><div class="tr"><em>SOURCE LINK</em>kitchen-blog.com/garlic-lemon-chicken</div></div><div class="cp"><div class="tr"><em>RECIPE TEXT</em>Garlic lemon chicken legs. Rub 4 chicken legs with spices, add the juice of 2 lemons and bake for 40 minutes.</div></div><div class="cp"><div class="tr"><em>PHOTO OR SCREENSHOT</em><div class="ph3"><i><u>1</u><span style="display:flex;gap:4px;align-items:center"><b class="av"></b><b class="t"></b></span><b class="img"></b><b class="w9"></b><b class="w8"></b><b class="w9"></b><b class="w6"></b></i><i><u>2</u><b class="t"></b><b class="w9"></b><b class="w8"></b><b class="w9"></b><b class="w9"></b><b class="w6"></b><b class="w8"></b><b class="w9"></b></i><i class="add">+</i></div></div></div></div><div class="tr"><em>HOW MANY PEOPLE DOES THIS RECIPE SERVE?</em><div class="stp"><i>−</i><b>4</b><i>+</i></div></div><div class="btnp" id="cbtn">Read the recipe</div><div class="btnp g" style="margin-top:8px;border-style:solid">Create your own recipe</div></div><div class="tab" id="ptab"><span><svg class="o" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><rect fill="none" height="384" rx="48" stroke="currentColor" stroke-linejoin="round" stroke-width="32" width="416" x="48" y="80"></rect><circle cx="296" cy="232" r="24"></circle><circle cx="376" cy="232" r="24"></circle><circle cx="296" cy="312" r="24"></circle><circle cx="376" cy="312" r="24"></circle><circle cx="136" cy="312" r="24"></circle><circle cx="216" cy="312" r="24"></circle><circle cx="136" cy="392" r="24"></circle><circle cx="216" cy="392" r="24"></circle><circle cx="296" cy="392" r="24"></circle><path d="M128 48v32M384 48v32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></path><path d="M464 160H48" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"></path></svg><svg class="f" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M480 128a64 64 0 00-64-64h-16V48.45c0-8.61-6.62-16-15.23-16.43A16 16 0 00368 48v16H144V48.45c0-8.61-6.62-16-15.23-16.43A16 16 0 00112 48v16H96a64 64 0 00-64 64v12a4 4 0 004 4h440a4 4 0 004-4zM32 416a64 64 0 0064 64h320a64 64 0 0064-64V179a3 3 0 00-3-3H35a3 3 0 00-3 3zm344-208a24 24 0 11-24 24 24 24 0 0124-24zm0 80a24 24 0 11-24 24 24 24 0 0124-24zm-80-80a24 24 0 11-24 24 24 24 0 0124-24zm0 80a24 24 0 11-24 24 24 24 0 0124-24zm0 80a24 24 0 11-24 24 24 24 0 0124-24zm-80-80a24 24 0 11-24 24 24 24 0 0124-24zm0 80a24 24 0 11-24 24 24 24 0 0124-24zm-80-80a24 24 0 11-24 24 24 24 0 0124-24zm0 80a24 24 0 11-24 24 24 24 0 0124-24z"></path></svg>Plan</span><span><svg class="o" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M57.49 47.74l368.43 368.43a37.28 37.28 0 010 52.72h0a37.29 37.29 0 01-52.72 0l-90-91.55a32 32 0 01-9.2-22.43v-5.53a32 32 0 00-9.52-22.78l-11.62-10.73a32 32 0 00-29.8-7.44h0a48.53 48.53 0 01-46.56-12.63l-85.43-85.44C40.39 159.68 21.74 83.15 57.49 47.74z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32"></path><path d="M400 32l-77.25 77.25A64 64 0 00304 154.51v14.86a16 16 0 01-4.69 11.32L288 192M320 224l11.31-11.31a16 16 0 0111.32-4.69h14.86a64 64 0 0045.26-18.75L480 112M440 72l-80 80M200 368l-99.72 100.28a40 40 0 01-56.56 0h0a40 40 0 010-56.56L128 328" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></path></svg><svg class="f" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M357.57 223.94a79.48 79.48 0 0056.58-23.44l77-76.95c6.09-6.09 6.65-16 .85-22.39a16 16 0 00-23.17-.56l-68.63 68.58a12.29 12.29 0 01-17.37 0c-4.79-4.78-4.53-12.86.25-17.64l68.33-68.33a16 16 0 00-.56-23.16A15.62 15.62 0 00440.27 56a16.71 16.71 0 00-11.81 4.9l-68.27 68.26a12.29 12.29 0 01-17.37 0c-4.78-4.78-4.53-12.86.25-17.64l68.33-68.31a16 16 0 00-.56-23.16A15.62 15.62 0 00400.26 16a16.73 16.73 0 00-11.81 4.9L311.5 97.85a79.49 79.49 0 00-23.44 56.59v8.23a16 16 0 01-4.69 11.33l-35.61 35.62a4 4 0 01-5.66 0L68.82 36.33a16 16 0 00-22.58-.06C31.09 51.28 23 72.47 23 97.54c-.1 41.4 21.66 89 56.79 124.08l85.45 85.45A64.79 64.79 0 00211 326a64 64 0 0016.21-2.08 16.24 16.24 0 014.07-.53 15.93 15.93 0 0110.83 4.25l11.39 10.52a16.12 16.12 0 014.6 11.23v5.54a47.73 47.73 0 0013.77 33.65l90.05 91.57.09.1a53.29 53.29 0 0075.36-75.37L302.39 269.9a4 4 0 010-5.66L338 228.63a16 16 0 0111.32-4.69z"></path><path d="M211 358a97.32 97.32 0 01-68.36-28.25l-13.86-13.86a8 8 0 00-11.3 0l-85 84.56c-15.15 15.15-20.56 37.45-13.06 59.29a30.63 30.63 0 001.49 3.6C31 484 50.58 496 72 496a55.68 55.68 0 0039.64-16.44L225 365.66a4.69 4.69 0 001.32-3.72v-.26a4.63 4.63 0 00-5.15-4.27A97.09 97.09 0 01211 358z"></path></svg>Recipes</span><span><svg class="o" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><circle cx="176" cy="416" fill="none" r="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></circle><circle cx="400" cy="416" fill="none" r="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></circle><path d="M48 80h64l48 272h256" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></path><path d="M160 288h249.44a8 8 0 007.85-6.43l28.8-144a8 8 0 00-7.85-9.57H128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"></path></svg><svg class="f" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><circle cx="176" cy="416" r="32"></circle><circle cx="400" cy="416" r="32"></circle><path d="M456.8 120.78a23.92 23.92 0 00-18.56-8.78H133.89l-6.13-34.78A16 16 0 00112 64H48a16 16 0 000 32h50.58l45.66 258.78A16 16 0 00160 368h256a16 16 0 000-32H173.42l-5.64-32h241.66A24.07 24.07 0 00433 284.71l28.8-144a24 24 0 00-5-19.93z"></path></svg>Shopping</span></div>
+</div></div></div>
+<div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div></section>
+<section class="band"><div class="bg" id="bbg"></div><h2 class="rv">العشاء، همٌّ <span style="white-space:nowrap">أقل في بالك.</span></h2></section>
+<section class="who"><h2 class="rv">صُمِّم للأسر المشغولة.</h2><div class="three"><div class="card rv"><div class="k">الرضّع والأطفال الصغار</div><h3>محضَّرة لهم.</h3><p>عندما يسمح الطبق بذلك، تُظهر كل وصفة كيف تُحضَّر للرضيع والطفل الصغير، مع مقاسات قطع دقيقة وملاحظات سلامة. إرشاداتنا مبنية على نصائح NHS.</p></div>
+<div class="card rv" style="--d:.12s"><div class="k">الوالدان</div><h3>خطِّط مرة واحدة. بلا متابعة مرهقة.</h3><p>حدّد الأسبوع ويتولى NannyPal الباقي: التحضير للرضيع والطفل الصغير، ووصفات بلغة مساعدك، وقائمة تسوّق يمكنك مشاركتها. لا شيء لتشرحه. لا شيء لتترجمه.</p></div>
+<div class="card rv" style="--d:.24s"><div class="k">المساعدون</div><h3>واضح وبسيط وبلغتهم.</h3><p>رمز شخصي يفتح عرضاً بسيطاً لوجبات اليوم والوصفات خطوة بخطوة وحصتهم من قائمة التسوّق، كل ذلك باللغة التي يقرؤونها بأريحية.</p></div></div></section>
+<section class="langs"><h2 class="rv">عشر لغات للمساعدين.</h2><div class="chipsl rv" translate="no"><span><img alt="" class="fli" height="14" src="/assets/flags/gb.svg" width="20"/>English</span><span><img alt="" class="fli" height="14" src="/assets/flags/ph.svg" width="20"/>Tagalog</span><span><img alt="" class="fli" height="14" src="/assets/flags/ae.svg" width="20"/>العربية</span><span><img alt="" class="fli" height="14" src="/assets/flags/in.svg" width="20"/>हिन्दी</span><span><img alt="" class="fli" height="14" src="/assets/flags/lk.svg" width="20"/>සිංහල</span><span><img alt="" class="fli" height="14" src="/assets/flags/np.svg" width="20"/>नेपाली</span><span><img alt="" class="fli" height="14" src="/assets/flags/pk.svg" width="20"/>اردو</span><span><img alt="" class="fli" height="14" src="/assets/flags/ug.svg" width="20"/>Luganda</span><span><img alt="" class="fli" height="14" src="/assets/flags/id.svg" width="20"/>Bahasa Indonesia</span><span><img alt="" class="fli" height="14" src="/assets/flags/th.svg" width="20"/>ไทย</span></div><p class="rv">كل وصفة متاحة بالإنجليزية وبلغة واحدة تختارها لكل مساعد.</p></section>
+<section class="plans"><h2 class="rv">جرّب كل ميزات Pro مجاناً لمدة 3 أيام.</h2><p class="sub rv">لا حاجة إلى الدفع. اختر خطة أسبوعية أو شهرية عندما تكون جاهزاً.</p><div class="ptw rv"><table class="pt"><colgroup><col class="c1"/><col/><col/><col/></colgroup><thead><tr><th></th><th translate="no">BASIC</th><th class="pl" translate="no">PLUS</th><th translate="no">PRO</th></tr></thead><tbody><tr><td>وصفات يقترحها الذكاء الاصطناعي للرضّع والصغار والكبار</td><td><span class="t"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>كل وصفة مبسّطة ومترجمة إلى لغة مساعدك</td><td><span class="t"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>خطط وجبات أسبوعية ويومية وشهرية</td><td><span class="t"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>قائمة تسوّق مع تتبّع المخزن</td><td><span class="t"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>حسابات مستقلة للمساعدين</td><td><b class="v">1</b></td><td class="pl"><b class="v">1</b></td><td><b class="v">2</b></td></tr><tr><td>المطابخ المفضلة</td><td><b class="v">2</b></td><td class="pl"><b class="v">5</b></td><td><b class="v">الكل</b></td></tr><tr><td>اكتب وصفاتك الخاصة</td><td><span class="d"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>أضف صورك الخاصة إلى أي وصفة</td><td><span class="d"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>احفظ أسابيعك المفضلة وأعد استخدامها</td><td><span class="d"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>ملاحظات بينك وبين مساعدك</td><td><span class="d"></span></td><td class="pl"><span class="t"></span></td><td><span class="t"></span></td></tr><tr><td>استيراد الوصفات من الروابط ولقطات الشاشة</td><td><span class="d"></span></td><td class="pl"><span class="d"></span></td><td><span class="t"></span></td></tr></tbody><tfoot><tr class="ft"><td>الأسعار</td><td><span class="cs">قريباً</span></td><td class="pl"><span class="cs">قريباً</span></td><td><span class="cs">قريباً</span></td></tr></tfoot></table></div></section>
+<section class="guides" id="guides"><p class="gk rv">أدلة مجانية</p><h2 class="rv">أدلة مجانية بينما تنتظر.</h2><p class="sub rv">قراءة عملية للأسر التي تطبخ بمساعدة، سواء استخدمت التطبيق يوماً أم لا.</p><div class="gl rv"><a class="gi" href="#"><div><h3>أولى اللقيمات: ماذا تُطعم طفلك وما الذي يجب تجنّبه</h3><p>متى تبدأ، وأي القوامات تأتي أولاً، والأطعمة التي يجب تجنّبها، وكيف تُدخل مسبّبات الحساسية بحذر.</p></div><span class="mt">5 دقائق للقراءة</span><i aria-hidden="true">→</i></a><a class="gi" href="#"><div><h3>الطبخ لطفل صغير يرفض كل شيء</h3><p>لماذا يرفض الطفل الطعام، وما الذي ينفع على المائدة، وكيف تُرشد مساعدك حتى لا تتحول الوجبات إلى معركة.</p></div><span class="mt">5 دقائق للقراءة</span><i aria-hidden="true">→</i></a><a class="gi" href="#"><div><h3>كيف تخطّط لوجبات أسبوع كامل مع مساعد منزلي</h3><p>روتين أسبوعي في 20 دقيقة، وأسبوع نموذجي من وجبات العشاء، وكيف تمنع قائمة التسوق من أن تتحول إلى تخمين.</p></div><span class="mt">6 دقائق للقراءة</span><i aria-hidden="true">→</i></a><a class="gi" href="#"><div><h3>كيف تشرح طريقة الطبخ لمساعد لا يقرأ الإنجليزية جيداً</h3><p>لماذا تفشل الوصفات المكتوبة بالإنجليزية غالباً، وسبعة تغييرات صغيرة تجعل الطبق يخرج كما تخيّلته.</p></div><span class="mt">6 دقائق للقراءة</span><i aria-hidden="true">→</i></a><a class="gi" href="#"><div><h3>حساسية الطعام والمساعد في المطبخ: روتين بسيط لوضع الملصقات</h3><p>قائمة مشتركة بمسبّبات الحساسية، وأوعية عليها ملصقات، وعادة واحدة تمنع معظم الأخطاء. إرشادات عامة وليست نصيحة طبية.</p></div><span class="mt">5 دقائق للقراءة</span><i aria-hidden="true">→</i></a></div><a class="gall rv" href="#">كل الأدلة ←</a></section>
+<section class="end" id="join"><h2 class="rv">كن أول من يعلم.</h2><p class="rv">NannyPal قادم إلى iPhone.</p><form class="signup rv" id="waitlist" novalidate=""><label class="sr" for="email">عنوان البريد الإلكتروني</label><input autocomplete="email" id="email" name="email" placeholder="عنوان بريدك الإلكتروني" type="email"/><button class="cta" type="submit">انضم إلى قائمة الانتظار</button></form><p class="form-note" id="form-note">بلا رسائل مزعجة. رسالة واحدة عند الإطلاق.</p></section>
+<footer class="legal ft"><div class="cols"><div><img alt="نانيبال" class="flg" height="40" src="/assets/logo-header-dark.svg" width="210"/><p class="ftag">خطتك، بلغتهم.</p></div><div><h4>اقرأ</h4><a href="guides.html">كل الأدلة</a></div><div><h4>قانوني</h4><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a></div></div><p class="dis" id="disclaimer">سيصدر أولاً على iPhone. إرشاداتنا الخاصة بالرضّع والأطفال الصغار مبنية على نصائح هيئة الخدمات الصحية البريطانية (NHS)، لكن نانيبال غير تابع لـ NHS ولا معتمد منها. الوصفات والاقتراحات تُعدّ بمساعدة الذكاء الاصطناعي، وقد يخطئ الذكاء الاصطناعي. يُرجى التحقّق من أي معلومة مهمة، وخصوصاً مسبّبات الحساسية والمكوّنات وقوام الطعام للرضّع، عبر موقع NHS أو مع طبيب الأسرة أو الزائرة الصحية. الأدلة معلومات عامة للأسر وليست نصيحة طبية. هل لديك سؤال أو لاحظت خطأً؟ <a href="mailto:support@getnannypal.app"><bdi>support@getnannypal.app</bdi></a></p></footer>
+<script>
+const $=s=>[...document.querySelectorAll(s)],steps=$('.step'),scr=$('.screen'),dots=$('.dots i'),story=document.getElementById('story'),ph=document.getElementById('ph'),hbg=hbg_=document.getElementById('hbg'),bbg=document.getElementById('bbg');
+const DAYS=[[["🥣", "BREAKFAST · 8:00", "Pear oat porridge", ["Mia", "Noah · 9m"]], ["🍝", "LUNCH · 12:30", "Tomato veg pasta", ["Everyone"]], ["🍌", "SNACK · 15:30", "Banana slices", ["Mia"]], ["🐟", "DINNER · 18:00", "Salmon with rice", ["Everyone"]]], [["🍓", "BREAKFAST · 8:00", "Yoghurt with berries", ["Mia", "Noah · 9m"]], ["🍗", "LUNCH · 12:30", "Chicken cacciatore", ["Everyone"]], ["🍎", "SNACK · 15:30", "Apple slices", ["Mia"]], ["🍲", "DINNER · 18:00", "Lentil soup", ["Everyone"]]], [["🥞", "BREAKFAST · 8:00", "Banana oat pancakes", ["Mia", "Noah · 9m"]], ["🥙", "LUNCH · 12:30", "Hummus wraps", ["Everyone"]], ["🥕", "SNACK · 15:30", "Carrot sticks", ["Mia"]], ["🍳", "DINNER · 18:00", "Shakshuka", ["Everyone", "Egg"]]], [["🍞", "BREAKFAST · 8:00", "Toast with avocado", ["Mia", "Noah · 9m"]], ["🍚", "LUNCH · 12:30", "Chicken and rice", ["Everyone"]], ["🍐", "SNACK · 15:30", "Pear slices", ["Mia"]], ["🥦", "DINNER · 18:00", "Broccoli cheese bake", ["Everyone"]]], [["🥣", "BREAKFAST · 8:00", "Mango chia pudding", ["Mia", "Noah · 9m"]], ["🍅", "LUNCH · 12:30", "Lentil pasta", ["Everyone"]], ["🍌", "SNACK · 15:30", "Banana slices", ["Mia"]], ["🥘", "DINNER · 18:00", "Veg curry with rice", ["Everyone"]]]];let curDay=-1;
+function setDay(d){if(d===curDay)return;curDay=d;
+ [...document.querySelectorAll('#daychips i')].forEach((c,j)=>c.classList.toggle('a',j===d));
+ document.getElementById('daylist').innerHTML=DAYS[d].map((m,i)=>`<div class="row drow" style="animation-delay:${i*60}ms"><div class="t">${m[0]}</div><div><small>${m[1]}</small><b>${m[2]}</b><br>${m[3].map(t=>`<span class="tag"${t==='Egg'?' style="background:#fff1e4;color:#b8651b"':''}>${t}</span>`).join('')}</div></div>`).join('')}
+setDay(0);
+const ACT=[-1,-1,0,1,1,-1,2,1];let cur=-1;function set(i){if(i===cur)return;cur=i;scr.forEach((e,j)=>e.classList.toggle('past',j<i));[...document.querySelectorAll('#ptab span')].forEach((e,j)=>e.classList.toggle('on',j===ACT[i]));[steps,scr,dots].forEach(a=>a.forEach((e,j)=>e.classList.toggle('on',j===i)))}
+function tick(){const y=scrollY,vh=innerHeight;
+ hbg.style.transform=`translateY(${y*.25}px) scale(${1+y/vh*.08})`;
+ const r=story.getBoundingClientRect(),tot=r.height-vh,p=Math.min(1,Math.max(0,(-r.top)/tot));
+ const si=Math.min(7,Math.floor(p*8));set(si);const q=Math.min(1,p*8-si);
+ if(si===2){setDay(Math.min(4,Math.floor(q*5)))}
+ const sc=scr[si],its=[...sc.querySelectorAll('.sh,.row,.box,.tr,.sl,.btnp')];if(si===1){document.getElementById('pEgg').classList.toggle('on',q>.2);document.getElementById('pNuts').classList.toggle('on',q>.5);document.getElementById('pCheck').classList.toggle('v',q>.2)}
+ if(si===6){const sls=[...sc.querySelectorAll('.sl')];const n=Math.min(sls.length,Math.floor(q*(sls.length+1.2)));sls.forEach((e,i)=>e.classList.toggle('d',i<n))}
+ if(si===7){const ci=Math.min(2,Math.floor(q*3));[...document.querySelectorAll('#cwrap .cp')].forEach((e,j)=>e.classList.toggle('on',j===ci));[...document.querySelectorAll('#cchips i')].forEach((c,j)=>c.classList.toggle('a',j===ci));document.getElementById('cbtn').textContent=ci===1?'Import this text':'Read the recipe'}
+ if(si===0||si===4||si===5){its.forEach(e=>e.classList.add('it'));
+ const vis=Math.min(its.length,3+Math.floor(q*its.length/0.4));its.forEach((e,i)=>e.classList.toggle('v',i<vis));}
+ if(si===3){const vb=[...document.querySelectorAll('#vwrap .vb')],idx=Math.min(2,Math.floor(q*3)),lq=q*3-idx;
+  vb.forEach((e,j)=>e.classList.toggle('on',j===idx));
+  [...document.querySelectorAll('#vchips i')].forEach((c,j)=>c.classList.toggle('a',j===idx));}
+ ph.style.setProperty('--z',ph.offsetWidth/265);
+ const b=bbg.parentElement.getBoundingClientRect();bbg.style.transform=`translateY(${(b.top)*-.2}px)`}
+addEventListener('scroll',tick,{passive:true});tick();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.3});$('.rv').forEach(e=>io.observe(e));
+(function(){var t=document.querySelector('.pt'),h=t.querySelector('th');function f(){var nav=document.querySelector('nav').offsetHeight;t.style.setProperty('--nav',nav+'px');t.parentNode.style.setProperty('--nav',nav+'px');var r=h.getBoundingClientRect(),b=t.getBoundingClientRect();t.classList.toggle('sc',r.top<=nav+1&&b.bottom>nav+r.height+20)}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();(function(){var mq=matchMedia('(max-width:800px)'),st=document.querySelector('.story .stick'),txt=document.querySelector('.txt'),ph=document.querySelector('.stage .phone'),sp=[].slice.call(document.querySelectorAll('.step'));
+function need(){st.style.setProperty('--txth','0px');var n=0;sp.forEach(function(s){n=Math.max(n,s.scrollHeight)});n=Math.ceil(n)+4;st.style.setProperty('--txth',n+'px');return n}
+function fit(){if(!mq.matches){['--txth','--phw','--tz'].forEach(function(p){st.style.removeProperty(p)});return}
+var H=st.clientHeight,w0=Math.max(150,Math.min(innerWidth*.72,H*.28)),w=w0,tz=1;
+st.style.setProperty('--phw',w+'px');st.style.setProperty('--tz',tz);
+var r=2.07;try{ph.style.setProperty('--z',ph.offsetWidth/265);r=ph.offsetHeight/ph.offsetWidth||2.07}catch(e){}
+var reserve=H*.025+4+22;
+for(var i=0;i<10;i++){var n=need(),sb=st.getBoundingClientRect(),of=(txt.getBoundingClientRect().top+n)-(sb.bottom-reserve);if(of<=0)break;
+ if(tz>.85)tz=Math.max(.85,tz*(n-of)/n);else if(w>130)w=Math.max(130,w-of/r);else if(tz>.7)tz=Math.max(.7,tz*(n-of)/n);else break;
+ st.style.setProperty('--tz',tz.toFixed(3));st.style.setProperty('--phw',Math.floor(w)+'px')}
+need();ph.style.setProperty('--z',ph.offsetWidth/265)}
+addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);fit()})();</script>
 <script>
 (function () {
   // Waitlist, sent through Web3Forms (free). Paste your access key between the quotes below.
@@ -531,13 +195,6 @@ html[lang="ar"] .lead, html[lang="ar"] p.lead { line-height: 1.8; }
   });
 })();
 </script>
-<script>
-(function(){var h=document.querySelector(".site-header"),b=h&&h.querySelector(".nav-toggle");if(!b)return;
-b.addEventListener("click",function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o);});
-h.querySelectorAll(".nav a").forEach(function(a){a.addEventListener("click",function(){h.classList.remove("open");b.setAttribute("aria-expanded","false");});});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"){h.classList.remove("open");b.setAttribute("aria-expanded","false");}});})();
-</script>
-<script>(function(){var b=document.querySelector(".site-bar");if(!b)return;function f(){b.classList.toggle("is-stuck",window.scrollY>8);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 <script>document.addEventListener("click",function(e){document.querySelectorAll(".lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll(".lang-menu[open]").forEach(function(d){d.removeAttribute("open");});});</script>
 </body>
 </html>
